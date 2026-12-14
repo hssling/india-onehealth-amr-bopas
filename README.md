@@ -2,7 +2,7 @@
 
 Code and data: a Bayesian One Health Priority-Action Score (BOPAS) linking open-access intervention evidence with ICMR-AMRSN surveillance trajectories, India, 2017-2024.
 
-Version 1.0.0 · DOI: [DOI_PLACEHOLDER](https://doi.org/DOI_PLACEHOLDER) · Licence: CC BY 4.0
+Version 1.0.0 · DOI: [10.5281/zenodo.25176810](https://doi.org/10.5281/zenodo.25176810) · Licence: CC BY 4.0
 
 Code, data and outputs behind the One Health Bulletin manuscript ohbl_25_26, "A Bayesian framework linking
 open-access intervention evidence with ICMR-AMRSN surveillance trajectories to inform One Health antimicrobial
@@ -88,7 +88,7 @@ source reports.
 
 ## Citation
 
-Siddalingaiah H S, Chandrakala D. Code and data: a Bayesian One Health Priority-Action Score (BOPAS) linking open-access intervention evidence with ICMR-AMRSN surveillance trajectories, India, 2017-2024. Version 1.0.0. Zenodo; 2026. doi: DOI_PLACEHOLDER.
+Siddalingaiah H S, Chandrakala D. Code and data: a Bayesian One Health Priority-Action Score (BOPAS) linking open-access intervention evidence with ICMR-AMRSN surveillance trajectories, India, 2017-2024. Version 1.0.0. Zenodo; 2026. doi: 10.5281/zenodo.25176810.
 
 Related: Siddalingaiah HS. Resistance gene patterns and reserve-agent susceptibility in Indian clinical
 isolates: a One Health analysis of ICMR-AMRSN surveillance data, 2017–2024. One Health Bull 2026; 6(4):
