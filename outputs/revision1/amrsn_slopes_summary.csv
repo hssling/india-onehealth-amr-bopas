@@ -1,0 +1,33 @@
+pathogen,drug_class,n_years,year_min,year_max,mean_2017_2024,slope_pct_per_year,ci95_lo,ci95_hi,trajectory_label
+A. baumannii,3GC/4GC cephalosporins,7,2017,2024,23.38,-7.93,-15.4,0.4,flat/uncertain
+A. baumannii,Aminoglycosides,7,2017,2024,30.57,-6.75,-11.78,-0.9,declining
+A. baumannii,Carbapenems,7,2017,2024,27.6,-7.24,-11.31,-1.89,declining
+A. baumannii,Fluoroquinolones,7,2017,2024,26.6,-4.88,-8.4,0.25,flat/uncertain
+A. baumannii,Pip-tazo,7,2017,2024,25.73,-7.03,-13.7,-0.22,declining
+A. baumannii,Polymyxins,6,2019,2024,15.04,-6.33,-9.78,-2.91,declining
+E. coli,3GC/4GC cephalosporins,6,2019,2024,24.63,-1.19,-5.58,1.85,flat/uncertain
+E. coli,Aminoglycosides,6,2019,2024,42.9,4.14,-9.49,11.26,flat/uncertain
+E. coli,Carbapenems,6,2019,2024,60.36,-0.25,-3.28,2.77,flat/uncertain
+E. coli,Fluoroquinolones,6,2019,2024,38.41,-7.19,-17.1,0.6,flat/uncertain
+E. coli,Pip-tazo,5,2019,2024,41.54,-5.3,-10.25,1.05,flat/uncertain
+E. coli,Polymyxins,6,2019,2024,40.22,2.53,-6.72,8.28,flat/uncertain
+E. coli,Tigecycline,4,2021,2024,29.04,-4.79,-22.34,2.84,flat/uncertain
+E. faecium,Aminoglycosides,6,2019,2024,34.94,3.06,0.37,8.3,rising
+E. faecium,Fluoroquinolones,6,2019,2024,6.99,-0.0,-0.89,1.37,flat/uncertain
+E. faecium,Glycopeptides,6,2019,2024,21.29,1.41,0.95,2.51,rising
+E. faecium,Linezolid,6,2019,2024,7.96,1.85,0.11,6.22,rising
+K. pneumoniae,3GC/4GC cephalosporins,5,2020,2024,23.41,0.55,-2.76,4.97,flat/uncertain
+K. pneumoniae,Aminoglycosides,5,2020,2024,44.59,1.53,-3.52,6.66,flat/uncertain
+K. pneumoniae,Carbapenems,5,2020,2024,45.1,0.52,-4.81,6.19,flat/uncertain
+K. pneumoniae,Fluoroquinolones,5,2020,2024,35.49,-4.14,-12.83,5.15,flat/uncertain
+K. pneumoniae,Polymyxins,4,2021,2024,20.64,-20.64,-69.01,0.47,flat/uncertain
+P. aeruginosa,3GC/4GC cephalosporins,7,2017,2024,58.12,1.83,-1.94,3.86,flat/uncertain
+P. aeruginosa,Aminoglycosides,7,2017,2024,61.36,2.65,0.37,4.26,rising
+P. aeruginosa,Carbapenems,7,2017,2024,58.56,2.63,-1.27,6.19,flat/uncertain
+P. aeruginosa,Fluoroquinolones,7,2017,2024,53.51,-1.37,-7.07,0.8,flat/uncertain
+P. aeruginosa,Pip-tazo,5,2017,2023,58.05,6.38,-1.33,14.99,flat/uncertain
+P. aeruginosa,Polymyxins,7,2017,2024,21.97,-11.94,-21.88,0.45,flat/uncertain
+S. aureus,Fluoroquinolones,6,2019,2024,35.14,-4.67,-10.55,6.09,flat/uncertain
+S. aureus,Glycopeptides,7,2017,2024,26.31,-9.88,-19.02,3.31,flat/uncertain
+S. aureus,Linezolid,6,2019,2024,9.96,-1.04,-5.37,4.47,flat/uncertain
+S. aureus,Tigecycline,7,2017,2024,26.46,-9.0,-21.36,6.55,flat/uncertain

@@ -1,0 +1,1280 @@
+year,organism,antimicrobial,specimen_type,geography_level,geography_name,time_unit,time_period,n_tested,n_resistant,pct_resistant,interpretation_standard,source_pdf,source_page,notes
+2019,Escherichia coli,Amikacin,,national,India,annual,2019,,,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Amikacin,,national,India,annual,2019,,,33.33,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Amikacin,,national,India,annual,2019,,,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Cefotaxime,,national,India,annual,2019,0,0,24.97,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Cefotaxime,,national,India,annual,2019,8,0,23.49,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Cefotaxime,,national,India,annual,2019,6,2,23.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Cefotaxime,,national,India,annual,2019,1,0,19.97,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Ceftazidime,,national,India,annual,2019,928,165,20.27,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Ceftazidime,,national,India,annual,2019,5747,879,19.15,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Ceftazidime,,national,India,annual,2019,7817,1274,22.36,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Ceftazidime,,national,India,annual,2019,10569,1531,20.79,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Ciprofloxacin,,national,India,annual,2019,977,244,24.97,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Ciprofloxacin,,national,India,annual,2019,5513,1295,99.20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Ciprofloxacin,,national,India,annual,2019,5956,1398,98.92,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Ciprofloxacin,,national,India,annual,2019,7492,1496,99.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Colistin,,national,India,annual,2019,745,151,72.91,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Colistin,,national,India,annual,2019,5368,1028,67.40,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Colistin,,national,India,annual,2019,8450,1889,65.84,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Colistin,,national,India,annual,2019,11613,2414,71.03,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Ertapenem,,national,India,annual,2019,0,0,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Ertapenem,,national,India,annual,2019,498,494,71.43,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Ertapenem,,national,India,annual,2019,833,824,66.67,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Ertapenem,,national,India,annual,2019,1595,1589,99.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Imipenem,,national,India,annual,2019,0,0,50.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Imipenem,,national,India,annual,2019,7,5,15.75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Imipenem,,national,India,annual,2019,3,2,17.18,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Imipenem,,national,India,annual,2019,0,0,19.01,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Levofloxacin,,national,India,annual,2019,814,699,80.73,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Levofloxacin,,national,India,annual,2019,5773,4699,73.23,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Levofloxacin,,national,India,annual,2019,8873,6453,69.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Levofloxacin,,national,India,annual,2019,10158,6433,74.88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Meropenem,,national,India,annual,2019,4,2,33.33,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Meropenem,,national,India,annual,2019,889,140,85.71,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Meropenem,,national,India,annual,2019,3493,600,78.26,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Meropenem,,national,India,annual,2019,5987,1138,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Piperacillin-tazobactam,,national,India,annual,2019,3,1,33.33,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Piperacillin-tazobactam,,national,India,annual,2019,14,12,40.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Piperacillin-tazobactam,,national,India,annual,2019,23,18,50.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Piperacillin-tazobactam,,national,India,annual,2019,2,2,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,Escherichia coli,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,1009,607,60.16,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by MA; derived from ratio
+2019,Escherichia coli,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,6030,3424,56.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 0; derived from ratio
+2019,Escherichia coli,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,8960,4857,54.21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Year-2016; derived from ratio
+2019,Escherichia coli,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,12030,6580,54.70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,33,stratified by Unnamed: 1; derived from ratio
+2019,,Amikacin,,national,India,annual,2019,,,46.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Amikacin,,national,India,annual,2019,,,48.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Amikacin,,national,India,annual,2019,,,50.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Amikacin,,national,India,annual,2019,,,50.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Cefotaxime,,national,India,annual,2019,0,0,20.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016; derived from ratio
+2019,,Cefotaxime,,national,India,annual,2019,3,0,21.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017; derived from ratio
+2019,,Cefotaxime,,national,India,annual,2019,0,0,22,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018; derived from ratio
+2019,,Cefotaxime,,national,India,annual,2019,1,0,21.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Ceftazidime,,national,India,annual,2019,,,27.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Ceftazidime,,national,India,annual,2019,,,27,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Ceftazidime,,national,India,annual,2019,,,25.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Ciprofloxacin,,national,India,annual,2019,,,29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Ciprofloxacin,,national,India,annual,2019,,,32,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Ciprofloxacin,,national,India,annual,2019,,,36,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Ciprofloxacin,,national,India,annual,2019,,,36,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Colistin,,national,India,annual,2019,,,29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Colistin,,national,India,annual,2019,,,90.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Colistin,,national,India,annual,2019,,,91.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Colistin,,national,India,annual,2019,,,93.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Ertapenem,,national,India,annual,2019,,,45.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Ertapenem,,national,India,annual,2019,,,45.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Ertapenem,,national,India,annual,2019,,,47.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Ertapenem,,national,India,annual,2019,,,45.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Imipenem,,national,India,annual,2019,0,0,64.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016; derived from ratio
+2019,,Imipenem,,national,India,annual,2019,0,0,58.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017; derived from ratio
+2019,,Imipenem,,national,India,annual,2019,0,0,51.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018; derived from ratio
+2019,,Imipenem,,national,India,annual,2019,0,0,45.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,,,64.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Levofloxacin,,national,India,annual,2019,,,28.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Levofloxacin,,national,India,annual,2019,,,29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Levofloxacin,,national,India,annual,2019,,,35,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Meropenem,,national,India,annual,2019,,,51.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Meropenem,,national,India,annual,2019,,,48.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Meropenem,,national,India,annual,2019,,,50.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Meropenem,,national,India,annual,2019,,,49.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,,Piperacillin-tazobactam,,national,India,annual,2019,4,0,41.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016; derived from ratio
+2019,,Piperacillin-tazobactam,,national,India,annual,2019,5,0,42.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017; derived from ratio
+2019,,Piperacillin-tazobactam,,national,India,annual,2019,6,1,39.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018; derived from ratio
+2019,,Piperacillin-tazobactam,,national,India,annual,2019,1,0,38.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,41.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2016
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,42.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2017
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,39.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2018
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,38.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,34,stratified by Year-2019
+2019,Citrobacter,Amikacin,,national,India,annual,2019,,,53.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Amikacin,,national,India,annual,2019,,,66.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Amikacin,,national,India,annual,2019,,,68.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Amikacin,,national,India,annual,2019,,,66.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Cefotaxime,,national,India,annual,2019,0,0,10.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016; derived from ratio
+2019,Citrobacter,Cefotaxime,,national,India,annual,2019,0,0,30.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017; derived from ratio
+2019,Citrobacter,Cefotaxime,,national,India,annual,2019,0,0,34.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018; derived from ratio
+2019,Citrobacter,Cefotaxime,,national,India,annual,2019,0,0,34.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019; derived from ratio
+2019,Citrobacter,Ceftazidime,,national,India,annual,2019,,,27.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Ceftazidime,,national,India,annual,2019,,,38.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Ceftazidime,,national,India,annual,2019,,,35.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Ceftazidime,,national,India,annual,2019,,,34.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Ciprofloxacin,,national,India,annual,2019,,,36.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Ciprofloxacin,,national,India,annual,2019,,,46.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Ciprofloxacin,,national,India,annual,2019,,,54.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Ciprofloxacin,,national,India,annual,2019,,,58,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Colistin,,national,India,annual,2019,,,36.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Colistin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Colistin,,national,India,annual,2019,,,97.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Colistin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Ertapenem,,national,India,annual,2019,,,54.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Ertapenem,,national,India,annual,2019,,,61.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Ertapenem,,national,India,annual,2019,,,64.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Ertapenem,,national,India,annual,2019,,,63.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Imipenem,,national,India,annual,2019,0,0,84.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016; derived from ratio
+2019,Citrobacter,Imipenem,,national,India,annual,2019,0,0,65.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017; derived from ratio
+2019,Citrobacter,Imipenem,,national,India,annual,2019,0,0,62.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018; derived from ratio
+2019,Citrobacter,Imipenem,,national,India,annual,2019,0,0,59.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019; derived from ratio
+2019,Citrobacter,Levofloxacin,,national,India,annual,2019,,,84.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Levofloxacin,,national,India,annual,2019,,,51.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Levofloxacin,,national,India,annual,2019,,,45.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Levofloxacin,,national,India,annual,2019,,,57.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Meropenem,,national,India,annual,2019,,,67.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Meropenem,,national,India,annual,2019,,,65.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Meropenem,,national,India,annual,2019,,,68.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Meropenem,,national,India,annual,2019,,,65.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Citrobacter,Piperacillin-tazobactam,,national,India,annual,2019,0,0,64.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016; derived from ratio
+2019,Citrobacter,Piperacillin-tazobactam,,national,India,annual,2019,3,1,57.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017; derived from ratio
+2019,Citrobacter,Piperacillin-tazobactam,,national,India,annual,2019,2,2,60.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018; derived from ratio
+2019,Citrobacter,Piperacillin-tazobactam,,national,India,annual,2019,0,0,60.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019; derived from ratio
+2019,Citrobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,64.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2016
+2019,Citrobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,57.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2017
+2019,Citrobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,60.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2018
+2019,Citrobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,60.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,35,stratified by Year-2019
+2019,Enterobacter,Amikacin,,national,India,annual,2019,,,72,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Amikacin,,national,India,annual,2019,,,69.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Amikacin,,national,India,annual,2019,,,71.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Amikacin,,national,India,annual,2019,,,73.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Cefotaxime,,national,India,annual,2019,0,0,25.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016; derived from ratio
+2019,Enterobacter,Cefotaxime,,national,India,annual,2019,0,0,28.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017; derived from ratio
+2019,Enterobacter,Cefotaxime,,national,India,annual,2019,0,0,31.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018; derived from ratio
+2019,Enterobacter,Cefotaxime,,national,India,annual,2019,0,0,36.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019; derived from ratio
+2019,Enterobacter,Ceftazidime,,national,India,annual,2019,,,32.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Ceftazidime,,national,India,annual,2019,,,35.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Ceftazidime,,national,India,annual,2019,,,36.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Ceftazidime,,national,India,annual,2019,,,37.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Ciprofloxacin,,national,India,annual,2019,,,46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Ciprofloxacin,,national,India,annual,2019,,,53.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Ciprofloxacin,,national,India,annual,2019,,,61.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Ciprofloxacin,,national,India,annual,2019,,,62.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Colistin,,national,India,annual,2019,,,46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Colistin,,national,India,annual,2019,,,97.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Colistin,,national,India,annual,2019,,,89.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Colistin,,national,India,annual,2019,,,94.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Ertapenem,,national,India,annual,2019,,,62.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Ertapenem,,national,India,annual,2019,,,66,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Ertapenem,,national,India,annual,2019,,,73.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Ertapenem,,national,India,annual,2019,,,74.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Imipenem,,national,India,annual,2019,0,0,79.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016; derived from ratio
+2019,Enterobacter,Imipenem,,national,India,annual,2019,0,0,75.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017; derived from ratio
+2019,Enterobacter,Imipenem,,national,India,annual,2019,0,0,70.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018; derived from ratio
+2019,Enterobacter,Imipenem,,national,India,annual,2019,0,0,67.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019; derived from ratio
+2019,Enterobacter,Levofloxacin,,national,India,annual,2019,,,79.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Levofloxacin,,national,India,annual,2019,,,62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Levofloxacin,,national,India,annual,2019,,,52.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Levofloxacin,,national,India,annual,2019,,,61.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Meropenem,,national,India,annual,2019,,,69.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Meropenem,,national,India,annual,2019,,,69.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Meropenem,,national,India,annual,2019,,,71.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Meropenem,,national,India,annual,2019,,,75.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Enterobacter,Piperacillin-tazobactam,,national,India,annual,2019,0,0,56.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016; derived from ratio
+2019,Enterobacter,Piperacillin-tazobactam,,national,India,annual,2019,1,1,62.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017; derived from ratio
+2019,Enterobacter,Piperacillin-tazobactam,,national,India,annual,2019,1,1,61.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018; derived from ratio
+2019,Enterobacter,Piperacillin-tazobactam,,national,India,annual,2019,0,0,65.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019; derived from ratio
+2019,Enterobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,56.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2016
+2019,Enterobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,62.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2017
+2019,Enterobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,61.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2018
+2019,Enterobacter,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,65.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,36,stratified by Year-2019
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,940,93,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella; count only
+2019,Salmonella Typhi,Ampicillin,blood,national,India,annual,2019,,147,90.6,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,count only
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,91.3,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,710,93.8,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella; count only
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,96.4,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Azithromycin,blood,national,India,annual,2019,,,90.6,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,91.3,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,96.4,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,97.9,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ceftriaxone,blood,national,India,annual,2019,,,97.9,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,97.3,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,98,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,96.5,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Chloramphenicol,blood,national,India,annual,2019,,,100,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,98.7,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,95.4,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,7.9,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ciprofloxacin,blood,national,India,annual,2019,,,1.2,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,21.2,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,7.2,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,5.2,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Levofloxacin,blood,national,India,annual,2019,,,0,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,21.2,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,9.1,CLSI,Final_AMRSN_Annual_Report_2019_29072020.pdf,45,stratified by Salmonella
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by National
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by North
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,89.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Central
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,97.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by West
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by South
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,96.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by National
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,98.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by North
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,96,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Central
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,97.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by West
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,93.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by South
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,95.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by National
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,96.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by North
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,8,83.3,86.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Central; counts inferred
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,96.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by West
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,95.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by South
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,93.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by National
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,93.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by North
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,86.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Central; counts inferred
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,92.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by West
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,95.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by South
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,9.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by National
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,9.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by North
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,20.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by West
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,15,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by South
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,7.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by National
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,2.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by North
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,3.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Central
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,6.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by West
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,8.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by South
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,91.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2017
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,95.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2018
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,93.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2019
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,95.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2017
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,98.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2018
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,,,96.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2019
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,98.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2017
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,98.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2018
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,,,98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2019
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,96,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2017
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,96.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2018
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,,,95.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2019
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,11.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2017
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,6.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2018
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,,,7.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2019
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,11.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2017
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,6.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2018
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,,,9.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,46,stratified by Year-2019
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by MA; derived from ratio
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,99.61,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Unnamed: 0; derived from ratio
+2019,Salmonella Typhi,Ampicillin,,national,India,annual,2019,,,99.40,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Year-2017; derived from ratio
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,142,135,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by MA; derived from ratio
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,255,246,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Unnamed: 0; derived from ratio
+2019,Salmonella Typhi,Azithromycin,,national,India,annual,2019,384,310,99.74,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Year-2017; derived from ratio
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,142,142,95.07,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by MA; derived from ratio
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,256,256,96.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Unnamed: 0; derived from ratio
+2019,Salmonella Typhi,Ceftriaxone,,national,India,annual,2019,381,380,94.43,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Year-2017; derived from ratio
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,142,142,19.01,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by MA; derived from ratio
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,256,256,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Unnamed: 0; derived from ratio
+2019,Salmonella Typhi,Chloramphenicol,,national,India,annual,2019,381,380,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Year-2017; derived from ratio
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,142,135,48.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by MA; derived from ratio
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,255,246,12.20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Unnamed: 0; derived from ratio
+2019,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2019,413,390,7.93,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Year-2017; derived from ratio
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,142,27,9.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by MA; derived from ratio
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,256,0,1.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Unnamed: 0; derived from ratio
+2019,Salmonella Typhi,Levofloxacin,,national,India,annual,2019,375,0,5.34,,Final_AMRSN_Annual_Report_2019_29072020.pdf,47,stratified by Year-2017; derived from ratio
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by National
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by North
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by West
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by South
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,97.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by National
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by North
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,93.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by West
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,97.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by South
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,90.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by National
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,83.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by North
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by West
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,97.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by South
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,1.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by National
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,3.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by West
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by South
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,95,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,97.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,90.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019
+2019,Salmonella Paratyphi,Azithromycin,,national,India,annual,2019,,,96.30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017; derived from ratio
+2019,Salmonella Paratyphi,Azithromycin,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018; derived from ratio
+2019,Salmonella Paratyphi,Azithromycin,,national,India,annual,2019,,,98.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019; derived from ratio
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,95,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,97.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,97.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,10,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,0.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,1.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019
+2019,Salmonella Paratyphi,Levofloxacin,,national,India,annual,2019,,,10,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017
+2019,Salmonella Paratyphi,Levofloxacin,,national,India,annual,2019,,,0.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018
+2019,Salmonella Paratyphi,Levofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019
+2019,Salmonella Paratyphi,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2017
+2019,Salmonella Paratyphi,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2018
+2019,Salmonella Paratyphi,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,99.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,48,stratified by Year-2019
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,85.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2017
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,79.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2018
+2019,Salmonella Paratyphi,Ampicillin,,national,India,annual,2019,,,62.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2019
+2019,Salmonella Paratyphi,Azithromycin,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2017; derived from ratio
+2019,Salmonella Paratyphi,Azithromycin,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2018; derived from ratio
+2019,Salmonella Paratyphi,Azithromycin,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2019; derived from ratio
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2017
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2018
+2019,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2019
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2017
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2018
+2019,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2019
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,4.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2017
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2018
+2019,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2019
+2019,Salmonella Paratyphi,Levofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2017
+2019,Salmonella Paratyphi,Levofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2018
+2019,Salmonella Paratyphi,Levofloxacin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,49,stratified by Year-2019
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,12.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,34.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,13.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,4.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,12.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,30.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,14.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,5.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,15.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,37.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,18.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,6.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,15.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,34,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,18.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,7.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,20.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,45.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,22.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,11.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,20.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,45.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,22.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,10.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,19.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,41.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,21.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,10.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,60.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Total
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,74.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by OPD
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,66.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Ward
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,49.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by ICU
+2019,Acinetobacter baumannii,Ceftazidime,blood,national,India,annual,2019,,1428,20.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,count only
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,3386,8.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT; count only
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,1756,10.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial; count only
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,617,9.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep; count only
+2019,Acinetobacter baumannii,Ceftazidime,CSF,national,India,annual,2019,,130,5.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,count only
+2019,Acinetobacter baumannii,Ceftazidime,urine,national,India,annual,2019,,305,26.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,count only
+2019,Acinetobacter baumannii,Cefepime,blood,national,India,annual,2019,,,22.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,8.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,10.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,11.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep
+2019,Acinetobacter baumannii,Cefepime,CSF,national,India,annual,2019,,,16.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Cefepime,urine,national,India,annual,2019,,,30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Imipenem,blood,national,India,annual,2019,,,25.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,9.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,14.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,13.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep
+2019,Acinetobacter baumannii,Imipenem,CSF,national,India,annual,2019,,,15.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Imipenem,urine,national,India,annual,2019,,,41.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Meropenem,blood,national,India,annual,2019,,,30.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,14.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,15.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep
+2019,Acinetobacter baumannii,Meropenem,CSF,national,India,annual,2019,,,20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Meropenem,urine,national,India,annual,2019,,,49.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Amikacin,blood,national,India,annual,2019,,,29.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,15,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,19.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,21.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep
+2019,Acinetobacter baumannii,Amikacin,CSF,national,India,annual,2019,,,22.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Amikacin,urine,national,India,annual,2019,,,42.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Levofloxacin,blood,national,India,annual,2019,,,30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,13.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,18.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,14.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep
+2019,Acinetobacter baumannii,Levofloxacin,CSF,national,India,annual,2019,,,20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Levofloxacin,urine,national,India,annual,2019,,,45.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Colistin,blood,national,India,annual,2019,,,66.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,50.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by LRT
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,68.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Superficial
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,70.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,stratified by Deep
+2019,Acinetobacter baumannii,Colistin,CSF,national,India,annual,2019,,,54.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Colistin,urine,national,India,annual,2019,,,78.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,65,
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,17.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,11.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,13.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2019,,,12.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,21.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,11.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,13.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Cefepime,,national,India,annual,2019,,,12.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,28.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,15.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,16.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2019,,,15.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,31.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,15,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,18.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Imipenem,,national,India,annual,2019,,,15.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,30.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,18.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,22.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Meropenem,,national,India,annual,2019,,,20.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,29.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,19.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,23.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Amikacin,,national,India,annual,2019,,,20.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,33.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2016
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,29.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,23.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2019,,,19.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,67.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2017
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,64.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2018
+2019,Acinetobacter baumannii,Colistin,,national,India,annual,2019,,,60.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,66,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,63.70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,73.83,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,61.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,49.92,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,11852,7476,73.73,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,3665,2682,82.58,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,6389,3906,72.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,1798,888,61.41,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,11913,7588,62.88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,3646,2692,74.08,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,6426,3977,60.98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,1841,919,47.97,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,11303,8334,67.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,3525,2911,78.92,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,6029,4349,65.53,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,1749,1074,51.97,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,10108,6356,67.87,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,3079,2281,77.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,5403,3295,65.39,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,1626,780,57.48,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,12115,8185,62.18,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,3715,2932,71.48,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,6547,4290,60.49,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,1853,963,49.70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,12205,8283,68.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,3813,2941,80.73,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,6548,4282,65.22,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,1844,1060,55.75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,6664,4569,56.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,1972,1592,65.26,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,3813,2487,54.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,879,490,47.38,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,10823,6239,92.88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,3371,2209,90.75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,5905,3276,93.39,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,1547,754,94.07,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,10800,6104,56.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,3368,2198,65.26,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 0; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,5697,3084,54.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Total; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,1735,822,47.38,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Unnamed: 1; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,868,67.90,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; count only; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,blood,national,India,annual,2019,,3549,71.64,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,count only; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,blood,national,India,annual,2019,,3867,63.44,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,count only; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,955,62.98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; count only; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,102,55.45,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; count only; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,1754,46.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; count only; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,846,571,74.29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,blood,national,India,annual,2019,3418,2443,78.76,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,blood,national,India,annual,2019,3646,2285,75.44,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,929,583,70.02,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,100,53,67.02,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,1579,679,59.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,835,567,67.87,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,blood,national,India,annual,2019,3368,2413,65.90,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,blood,national,India,annual,2019,3695,2344,65.28,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,894,563,68.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,101,56,53.76,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,1655,769,50.22,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,805,598,71.70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,blood,national,India,annual,2019,3262,2569,72.93,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,blood,national,India,annual,2019,3420,2580,69.85,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,854,598,68.30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,94,63,54.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,1622,966,49.82,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,635,431,72.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,blood,national,India,annual,2019,2463,1623,78.13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,blood,national,India,annual,2019,3410,2226,65.72,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,706,481,67.05,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,93,50,48.81,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,1623,815,51.11,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,855,613,71.22,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,blood,national,India,annual,2019,3395,2476,71.36,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,blood,national,India,annual,2019,3785,2644,60.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,940,642,65.48,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,101,55,37.18,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,1682,838,48.34,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,850,616,71.50,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,blood,national,India,annual,2019,3493,2729,80.64,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,blood,national,India,annual,2019,3787,2489,64.66,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,950,637,62.38,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,84,41,56.45,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,1708,873,46.60,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,428,306,66.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,blood,national,India,annual,2019,2149,1733,67.50,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,blood,national,India,annual,2019,2244,1451,54.68,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,420,262,55.25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,62,35,45.98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,691,322,37.49,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,644,425,92.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,blood,national,India,annual,2019,2695,1814,95.65,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,blood,national,India,annual,2019,3587,2076,90.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,921,543,97.32,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,82,34,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,1676,692,94.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,758,505,66.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by MA; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,blood,national,India,annual,2019,3212,2168,67.50,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,blood,national,India,annual,2019,3325,1818,54.68,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,753,416,55.25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,87,40,45.98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by LRT.1; derived from ratio
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,1451,544,37.49,,Final_AMRSN_Annual_Report_2019_29072020.pdf,68,stratified by Superficial Infection; derived from ratio
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,60.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,65.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,65.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2019,,,63.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,,,59.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,,,61.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,,,63.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2019,,,63.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,,,68.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,,,68.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,,,71,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2019,,,73.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,,,79.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,,,73.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,,,67.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2019,,,62.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,,,67.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,,,68.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,,,69.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2019,,,67.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,,,67.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,,,68.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,,,68.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2019,,,67.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,,,51.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,,,59.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,,,63.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2019,,,62.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,,,51.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,,,57.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,,,60,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2019,,,57.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,,,55.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,,,60.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,,,58.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2019,,,56.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2016
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,,,99.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2017
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,,,91.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2018
+2019,Pseudomonas aeruginosa,Colistin,,national,India,annual,2019,,,92.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,69,stratified by Year-2019
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Total; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Burkholderia cepacia; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,177,155,56.45,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,52,48,65.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Total; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,80,72,61.02,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Burkholderia cepacia; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,45,35,39.39,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,88.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,2,2,88.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Total; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,1,1,90.12,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Burkholderia cepacia; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,86.67,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,124,70,76.30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,32,21,84.31,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Total; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,59,36,75.95,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Burkholderia cepacia; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,33,13,67.44,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,102,36,35.29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,26,8,30.77,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Total; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,46,25,54.35,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Burkholderia cepacia; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,30,3,10.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,180,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; count only; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,84,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Infection; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,28,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by All Specimens; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,14,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Ceftazidime,blood,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Ceftazidime,blood,national,India,annual,2019,,,19,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,177,155,56.45,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,83,74,66.07,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Infection; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,28,21,31.25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by All Specimens; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,13,12,54.55,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Chloramphenicol,blood,national,India,annual,2019,11,11,77.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Chloramphenicol,blood,national,India,annual,2019,19,18,64.71,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,88.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,85.71,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Infection; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,89.29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by All Specimens; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,85.71,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Levofloxacin,blood,national,India,annual,2019,2,2,91.67,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Levofloxacin,blood,national,India,annual,2019,0,0,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Meropenem,,national,India,annual,2019,124,70,76.30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by MA; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,56,37,76.54,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Infection; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,16,5,67.86,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by All Specimens; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,11,6,71.43,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,stratified by Unnamed: 1; derived from ratio
+2019,,Meropenem,blood,national,India,annual,2019,9,7,72.73,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Meropenem,blood,national,India,annual,2019,17,11,93.75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,71,derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,72.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2017
+2019,,Ceftazidime,,national,India,annual,2019,,,71.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2018
+2019,,Ceftazidime,,national,India,annual,2019,,,87.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2019
+2019,,Chloramphenicol,,national,India,annual,2019,,,30.77,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2017; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,,,51.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2018; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,,,56.45,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2019; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2016; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2017; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,1,1,51.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2018; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,56.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2019; derived from ratio
+2019,,Meropenem,,national,India,annual,2019,,,74.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2017
+2019,,Meropenem,,national,India,annual,2019,,,81.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2018
+2019,,Meropenem,,national,India,annual,2019,,,88.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2019
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,77.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2017
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,93.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2018
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,92.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,72,stratified by Year-2019
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Stenotrophomonas maltophilia; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,73,46,85.83,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,32,19,91.36,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Total; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,20,12,85.22,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Stenotrophomonas maltophilia; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,21,15,79.31,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Unnamed: 1; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,94.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,95.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Total; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,95.19,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Stenotrophomonas maltophilia; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,91.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Unnamed: 1; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,68,59,86.76,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,29,27,93.10,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Total; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,21,15,71.43,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Stenotrophomonas maltophilia; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,18,17,94.44,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Unnamed: 1; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,366,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; count only; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,114,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Infection; count only; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,141,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by All Specimens; count only; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Unnamed: 1; derived from ratio
+2019,,Ceftazidime,blood,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,derived from ratio
+2019,,Ceftazidime,blood,national,India,annual,2019,,,14,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,72,45,85.77,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,15,6,90.28,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Infection; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,34,24,82.83,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by All Specimens; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,7,2,80.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Unnamed: 1; derived from ratio
+2019,,Chloramphenicol,blood,national,India,annual,2019,1,1,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,derived from ratio
+2019,,Chloramphenicol,blood,national,India,annual,2019,5,3,78.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,94.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by MA; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,1,1,96.33,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Infection; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,94.29,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by All Specimens; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,1,1,86.67,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,stratified by Unnamed: 1; derived from ratio
+2019,,Levofloxacin,blood,national,India,annual,2019,1,1,88.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,derived from ratio
+2019,,Levofloxacin,blood,national,India,annual,2019,0,0,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,73,derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,50.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Year-2016; derived from ratio
+2019,,Ceftazidime,,national,India,annual,2019,,,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Unnamed: 1; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,0,0,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by MA; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,27,15,82.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Total; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,63,42,87.50,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Year-2016; derived from ratio
+2019,,Chloramphenicol,,national,India,annual,2019,73,46,85.83,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Unnamed: 1; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,91.30,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by MA; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,0,0,94.70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Total; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,2,1,90.94,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Year-2016; derived from ratio
+2019,,Levofloxacin,,national,India,annual,2019,3,3,94.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Unnamed: 1; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,0,0,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by MA; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,26,19,73.08,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Total; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,60,45,75.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Year-2016; derived from ratio
+2019,,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,68,59,86.76,,Final_AMRSN_Annual_Report_2019_29072020.pdf,74,stratified by Unnamed: 1; derived from ratio
+2019,Shigella,Ciprofloxacin,,national,India,annual,2019,,,11.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by All Specimens
+2019,Shigella,Imipenem,,national,India,annual,2019,,,75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by All Specimens
+2019,Shigella,Meropenem,,national,India,annual,2019,,,84.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by All Specimens
+2019,Shigella,Ciprofloxacin,,national,India,annual,2019,,,10.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2017
+2019,Shigella,Ciprofloxacin,,national,India,annual,2019,,,9.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2018
+2019,Shigella,Ciprofloxacin,,national,India,annual,2019,,,11.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2019
+2019,Shigella,Imipenem,,national,India,annual,2019,,,43.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2017
+2019,Shigella,Imipenem,,national,India,annual,2019,,,48.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2018
+2019,Shigella,Imipenem,,national,India,annual,2019,,,11.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2019
+2019,Shigella,Meropenem,,national,India,annual,2019,,,54.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2017
+2019,Shigella,Meropenem,,national,India,annual,2019,,,65.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Year-2018
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,11,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Shigella boydii
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,25.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Faeces
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,73.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Shigella sonnei
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,23.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Faeces
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,8.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,81,stratified by Shigella sonnei
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,44.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,82,stratified by Year-2017
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,25.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,82,stratified by Year-2018
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,25.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,82,stratified by Year-2019
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,9.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,82,stratified by Year-2017
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,29.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,82,stratified by Year-2018
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,23.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,82,stratified by Year-2019
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,67.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,83,stratified by Year-2017
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,83,stratified by Year-2018
+2019,Shigella,Ampicillin,,national,India,annual,2019,,,73.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,83,stratified by Year-2019
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,8,2,7.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,83,stratified by Year-2017; derived from ratio
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,1,0,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,83,stratified by Year-2018; derived from ratio
+2019,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,9,3,8.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,83,stratified by Year-2019; derived from ratio
+2019,Vibrio cholerae,Ampicillin,,national,India,annual,2019,,,56.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Vibrio cholera
+2019,Vibrio cholerae,Ampicillin,,national,India,annual,2019,,,14,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Vibrio spp.
+2019,Vibrio cholerae,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,47.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Vibrio cholera
+2019,Vibrio cholerae,Ampicillin,,national,India,annual,2019,,,70.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Year-2017
+2019,Vibrio cholerae,Ampicillin,,national,India,annual,2019,,,70.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Year-2018
+2019,Vibrio cholerae,Ampicillin,,national,India,annual,2019,,,56.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Year-2019
+2019,Vibrio cholerae,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,41.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Year-2017
+2019,Vibrio cholerae,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Year-2018
+2019,Vibrio cholerae,Trimethoprim-sulfamethoxazole,,national,India,annual,2019,,,47.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,84,stratified by Year-2019
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,17.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,0,100,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,42.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by CoNS
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,76.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,8.6,24.7,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,58.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by CoNS
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,99.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,25.1,51.3,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,97.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by CoNS
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,60.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,89.2,98.4,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,6.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,5.3,100,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,10.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by CoNS
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,99.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,85.6,93,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by CoNS
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by S. aureus
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,64.4,73.5,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by All Specimens; counts inferred
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,90,stratified by CoNS
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,10754,6225,76.63,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,4715,2938,79.88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,5267,2913,75.03,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,772,374,67.82,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,6207,6207,85.55,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,2933,2933,86.04,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,2903,2903,84.91,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,371,371,86.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,4544,16,64.66,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,1782,5,70.01,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,2362,9,62.94,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,400,2,51.24,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,3286,918,58.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,983,388,67.61,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,1745,428,56.59,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,558,102,50.58,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,11110,1983,40.21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,4910,956,42.10,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,5448,897,39.06,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,752,130,36.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,6403,1581,51.34,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,3033,782,51.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,3014,704,50.76,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,356,95,54.71,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,4617,396,25.07,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,1832,171,26.77,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,2394,190,24.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,391,35,20.56,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,2785,1172,23.24,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,888,456,28.88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,1411,542,22.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,486,174,15.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,11888,4780,94.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,5155,2170,96.06,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,5825,2275,93.20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,908,335,91.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,6846,3515,98.40,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,3190,1642,98.40,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,3221,1635,98.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,435,238,97.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,4950,1241,89.17,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,1924,515,92.22,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,2559,630,86.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,467,96,85.94,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,3502,814,100.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,1025,296,28.88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,1879,423,22.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,598,95,15.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,4891,4623,6.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,2411,2316,6.85,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,2234,2082,6.31,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,246,225,6.60,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,2820,2775,11.09,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,1496,1472,10.40,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,1206,1188,11.66,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,118,115,12.24,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,2050,1828,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,900,830,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,1022,888,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,128,110,0.00,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,1,1,10.25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,13.48,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,9.26,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,7.10,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,3760,2272,98.80,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,1615,1031,98.91,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,1775,1043,98.75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,370,198,98.44,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,2188,2188,99.18,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,988,988,99.08,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,1010,1010,99.23,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,190,190,99.53,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,1572,84,98.34,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,627,43,98.62,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,765,33,98.25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,180,8,97.45,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,11,10,96.08,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,8,7,98.06,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,2,2,95.09,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,1,1,95.05,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,10262,9211,69.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,4544,4151,70.20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,4942,4400,69.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,776,660,66.03,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,5756,5353,73.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,2764,2562,73.18,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,2630,2449,73.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,362,342,73.27,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,4444,3804,64.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,1749,1561,65.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,2286,1928,64.65,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,409,315,59.48,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,3265,2654,49.17,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,985,817,51.28,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,1730,1397,48.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,550,440,47.54,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,11320,7875,69.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by AMA.1; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,4956,3479,70.20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,5475,3809,69.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Staphylococcus aureus; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,889,587,66.03,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,6433,4726,73.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 2; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,3039,2224,73.18,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MSSA; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,2975,2195,73.78,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 3; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,419,307,73.27,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 4; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,4813,3103,64.47,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by MRSA; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,1882,1232,65.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 5; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,2467,1595,64.65,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 6; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,464,276,59.48,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by CoNS; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,3421,1682,49.17,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 7; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,1016,521,51.28,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 8; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,1816,881,48.51,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 9; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,589,280,47.54,,Final_AMRSN_Annual_Report_2019_29072020.pdf,91,stratified by Unnamed: 10; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,99.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,99.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,99.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,99.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,,,99.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,99.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,99.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,98.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,,,99.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,77.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,75,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,78.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,66.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,74.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,,,83.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,60.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,55.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,50.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,66.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,60.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,,,64.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,17.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,16,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,8.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,31.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,8.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,,,18.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by National
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,3.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by North
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,5.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by Central
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,7.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by East
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,5.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by West
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,,,9.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,92,stratified by South
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,958,686,79.15,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,5668,3805,77.35,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,7842,4814,76.21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2019,10754,6225,76.63,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,838,191,51.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,5260,1224,49.46,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,8017,1483,44.26,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Clindamycin,,national,India,annual,2019,11110,1983,40.21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,955,492,98.12,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,5570,2755,98.64,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,8028,3553,97.70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Linezolid,,national,India,annual,2019,11888,4780,94.52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,584,573,8.14,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,3012,2971,7.59,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,3742,3656,6.08,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Oxacillin,,national,India,annual,2019,4891,4623,6.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,0,0,99.66,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,438,314,99.54,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,2121,1168,97.69,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Penicillin,,national,India,annual,2019,3760,2272,98.80,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,738,669,60.21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,3860,3492,71.16,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,6975,6184,62.68,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Tigecycline,,national,India,annual,2019,10262,9211,69.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,852,513,60.21,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by MA; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,4306,3064,71.16,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 0; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,7490,4695,62.68,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Year-2016; derived from ratio
+2019,Staphylococcus aureus,Vancomycin,,national,India,annual,2019,11320,7875,69.57,,Final_AMRSN_Annual_Report_2019_29072020.pdf,93,stratified by Unnamed: 1; derived from ratio
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,99.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,99.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,98.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,99.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East; counts inferred
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,99,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,98.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,65.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,63,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,82.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central; counts inferred
+2019,Mrsa,Clindamycin,,national,India,annual,2019,95.4,85.2,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East; counts inferred
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,61.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,73.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,8.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,8.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,41.6,28.9,3.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central; counts inferred
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,21.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,5.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,5.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,14.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,5.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,10.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,1.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,0.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by North
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,1.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by Central
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,2.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by East
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,0.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,1.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,94,stratified by n
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,10.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,9.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,10.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Ciprofloxacin,,national,India,annual,2019,,,8.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,64.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,59.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,61.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Clindamycin,,national,India,annual,2019,,,64.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,98.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,99.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,97.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Linezolid,,national,India,annual,2019,,,98.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,96.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,6.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Oxacillin,,national,India,annual,2019,,,5.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Penicillin,,national,India,annual,2019,,,0,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,77.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,98.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Tigecycline,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2016
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2017
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2018
+2019,Mrsa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,95,stratified by Year-2019
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Linezolid,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,99.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,98.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,99.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,86,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,86.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,86.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,75.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,86.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,88.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,23.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,23.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,13.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,40.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,12.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,24.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Penicillin,,national,India,annual,2019,,,10.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by National
+2019,Mssa,Penicillin,,national,India,annual,2019,,,7.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by North
+2019,Mssa,Penicillin,,national,India,annual,2019,,,9.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by Central
+2019,Mssa,Penicillin,,national,India,annual,2019,,,11.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by East
+2019,Mssa,Penicillin,,national,India,annual,2019,,,9.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by West
+2019,Mssa,Penicillin,,national,India,annual,2019,,,14.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,96,stratified by South
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,27.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,29.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,24.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Ciprofloxacin,,national,India,annual,2019,,,24.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,84.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,86.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,86.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Clindamycin,,national,India,annual,2019,,,85.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Mssa,Linezolid,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Linezolid,,national,India,annual,2019,,,99.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,98.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Oxacillin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Mssa,Penicillin,,national,India,annual,2019,,,10.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Penicillin,,national,India,annual,2019,,,10.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Penicillin,,national,India,annual,2019,,,10.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Penicillin,,national,India,annual,2019,,,11.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,94.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,99.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Tigecycline,,national,India,annual,2019,,,99.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2016
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2017
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2018
+2019,Mssa,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,97,stratified by Year-2019
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,51.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,23.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,54.1,30.4,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by All Specimens; counts inferred
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,45.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Clindamycin,,national,India,annual,2019,,,70.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Clindamycin,,national,India,annual,2019,,,47.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Clindamycin,,national,India,annual,2019,68,48.4,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by All Specimens; counts inferred
+2019,Cons,Clindamycin,,national,India,annual,2019,,,88,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Clindamycin,,national,India,annual,2019,,,57.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Linezolid,,national,India,annual,2019,,,98,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Linezolid,,national,India,annual,2019,,,97,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Linezolid,,national,India,annual,2019,41.9,22.7,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by All Specimens; counts inferred
+2019,Cons,Linezolid,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Linezolid,,national,India,annual,2019,,,97.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Penicillin,,national,India,annual,2019,,,8.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Penicillin,,national,India,annual,2019,,,3.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Penicillin,,national,India,annual,2019,100,97.1,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by All Specimens; counts inferred
+2019,Cons,Penicillin,,national,India,annual,2019,,,18.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Penicillin,,national,India,annual,2019,,,10.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Tigecycline,,national,India,annual,2019,,,99.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Tigecycline,,national,India,annual,2019,,,97.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Tigecycline,,national,India,annual,2019,86.5,78.8,98.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by All Specimens; counts inferred
+2019,Cons,Tigecycline,,national,India,annual,2019,,,97.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Vancomycin,,national,India,annual,2019,60.8,48.5,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by All Specimens; counts inferred
+2019,Cons,Vancomycin,,national,India,annual,2019,,,57.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,98,stratified by Staphylococcus
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by National
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by North
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by East
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by West
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by South
+2019,Cons,Tigecycline,,national,India,annual,2019,,,98.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by National
+2019,Cons,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by North
+2019,Cons,Tigecycline,,national,India,annual,2019,,,99.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by East
+2019,Cons,Tigecycline,,national,India,annual,2019,,,97.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by West
+2019,Cons,Tigecycline,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by South
+2019,Cons,Linezolid,,national,India,annual,2019,,,97.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by National
+2019,Cons,Linezolid,,national,India,annual,2019,,,98.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by North
+2019,Cons,Linezolid,,national,India,annual,2019,,,93,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by Central
+2019,Cons,Linezolid,,national,India,annual,2019,,,92.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by East
+2019,Cons,Linezolid,,national,India,annual,2019,,,97.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by West
+2019,Cons,Linezolid,,national,India,annual,2019,,,98.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by South
+2019,Cons,Clindamycin,,national,India,annual,2019,,,58.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by National
+2019,Cons,Clindamycin,,national,India,annual,2019,,,58.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by North
+2019,Cons,Clindamycin,,national,India,annual,2019,,,53.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by Central
+2019,Cons,Clindamycin,,national,India,annual,2019,,,64.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by East
+2019,Cons,Clindamycin,,national,India,annual,2019,,,60.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by West
+2019,Cons,Clindamycin,,national,India,annual,2019,,,55.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by South
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,41.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by National
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,42.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by North
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,38.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by Central
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,49.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by East
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,39.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by West
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,35.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by South
+2019,Cons,Penicillin,,national,India,annual,2019,,,9.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by National
+2019,Cons,Penicillin,,national,India,annual,2019,,,9.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by North
+2019,Cons,Penicillin,,national,India,annual,2019,,,12.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by Central
+2019,Cons,Penicillin,,national,India,annual,2019,,,12.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by East
+2019,Cons,Penicillin,,national,India,annual,2019,,,9.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by West
+2019,Cons,Penicillin,,national,India,annual,2019,,,6.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,99,stratified by South
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,47.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,44.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,38,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018
+2019,Cons,Ciprofloxacin,,national,India,annual,2019,,,42.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019
+2019,Cons,Clindamycin,,national,India,annual,2019,,,60.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016
+2019,Cons,Clindamycin,,national,India,annual,2019,,,58,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017
+2019,Cons,Clindamycin,,national,India,annual,2019,,,54.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018
+2019,Cons,Clindamycin,,national,India,annual,2019,,,58.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019
+2019,Cons,Linezolid,,national,India,annual,2019,,,98.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016
+2019,Cons,Linezolid,,national,India,annual,2019,,,98.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017
+2019,Cons,Linezolid,,national,India,annual,2019,,,97.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018
+2019,Cons,Linezolid,,national,India,annual,2019,,,97.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019
+2019,Cons,Oxacillin,,national,India,annual,2019,,,25.89,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016; derived from ratio
+2019,Cons,Oxacillin,,national,India,annual,2019,,,18.17,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017; derived from ratio
+2019,Cons,Oxacillin,,national,India,annual,2019,,,9.15,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018; derived from ratio
+2019,Cons,Oxacillin,,national,India,annual,2019,,,10.25,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019; derived from ratio
+2019,Cons,Penicillin,,national,India,annual,2019,0,0,25.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016; derived from ratio
+2019,Cons,Penicillin,,national,India,annual,2019,3,3,18.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017; derived from ratio
+2019,Cons,Penicillin,,national,India,annual,2019,14,13,9.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018; derived from ratio
+2019,Cons,Penicillin,,national,India,annual,2019,11,10,10.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019; derived from ratio
+2019,Cons,Tigecycline,,national,India,annual,2019,,,77.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016
+2019,Cons,Tigecycline,,national,India,annual,2019,,,98.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017
+2019,Cons,Tigecycline,,national,India,annual,2019,,,98.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018
+2019,Cons,Tigecycline,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2016
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2017
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2018
+2019,Cons,Vancomycin,,national,India,annual,2019,,,100,,Final_AMRSN_Annual_Report_2019_29072020.pdf,100,stratified by Year-2019
+2019,Enterococcus,Ampicillin,urine,national,India,annual,2019,1440,1416,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Ampicillin,blood,national,India,annual,2019,539,301,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Ampicillin,,national,India,annual,2019,450,562,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Superficial Infection; counts inferred
+2019,Enterococcus,Ampicillin,,national,India,annual,2019,149,261,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Deep Infection; counts inferred
+2019,Enterococcus,Ampicillin,CSF,national,India,annual,2019,30,16,10.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Gentamicin,urine,national,India,annual,2019,15.3,80.2,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Gentamicin,blood,national,India,annual,2019,14.4,67.5,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Gentamicin,,national,India,annual,2019,15.6,82.5,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Superficial Infection; counts inferred
+2019,Enterococcus,Gentamicin,,national,India,annual,2019,23.4,87.3,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Deep Infection; counts inferred
+2019,Enterococcus,Gentamicin,CSF,national,India,annual,2019,,,10.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,
+2019,Enterococcus,Linezolid,urine,national,India,annual,2019,35.5,56.7,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Linezolid,blood,national,India,annual,2019,25.1,39.3,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Linezolid,,national,India,annual,2019,42.7,61.6,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Superficial Infection; counts inferred
+2019,Enterococcus,Linezolid,,national,India,annual,2019,45.9,60.2,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Deep Infection; counts inferred
+2019,Enterococcus,Linezolid,CSF,national,India,annual,2019,,,96.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,
+2019,Enterococcus,Vancomycin,urine,national,India,annual,2019,82,97.8,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Vancomycin,blood,national,India,annual,2019,77.4,97.3,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,counts inferred
+2019,Enterococcus,Vancomycin,,national,India,annual,2019,86.5,98.1,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Superficial Infection; counts inferred
+2019,Enterococcus,Vancomycin,,national,India,annual,2019,89.1,98,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,stratified by Deep Infection; counts inferred
+2019,Enterococcus,Vancomycin,CSF,national,India,annual,2019,,,43.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,101,
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,1467,81.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,stratified by Enterococcus faecalis; count only
+2019,Enterococcus faecalis,Ampicillin,urine,national,India,annual,2019,,1244,21.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,count only
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,16.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,stratified by Enterococcus faecalis
+2019,Enterococcus faecalis,Ciprofloxacin,urine,national,India,annual,2019,,,8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,58.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,stratified by Enterococcus faecalis
+2019,Enterococcus faecalis,Gentamicin,urine,national,India,annual,2019,,,34.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,99.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,stratified by Enterococcus faecalis
+2019,Enterococcus faecalis,Linezolid,urine,national,India,annual,2019,,,97.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,98.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,stratified by Enterococcus faecalis
+2019,Enterococcus faecalis,Vancomycin,urine,national,India,annual,2019,,,84.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,102,
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,80.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,53.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,18.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,8.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,16.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,78,88.4,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecalis; counts inferred
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,5.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,15.4,31.6,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecium; counts inferred
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,2.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,57.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,92.5,97,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecalis; counts inferred
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,34.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,35,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,21.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,99.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,54.7,65.7,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecalis; counts inferred
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,97.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,97.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,35.9,42.5,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecium; counts inferred
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,95,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,97.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,97.3,99.4,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecalis; counts inferred
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,95.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,82.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Total
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,83.5,90.6,,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Enterococcus faecium; counts inferred
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,75.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by ICU
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,66.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2016
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,64.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2017
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,73.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2018
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,80.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2019
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,7.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2016
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,11.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2017
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,13.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2018
+2019,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2019,,,16.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2019
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,61.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2016
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,51.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2017
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,52,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2018
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,57.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2019
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,97.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2016
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,98.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2017
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2018
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,99.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2019
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,98.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2016
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,96.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2017
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,96.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2018
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,97.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,103,stratified by Year-2019
+2019,Enterococcus faecium,Ampicillin,,national,India,annual,2019,,,31.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2016
+2019,Enterococcus faecium,Ampicillin,,national,India,annual,2019,,,20,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2017
+2019,Enterococcus faecium,Ampicillin,,national,India,annual,2019,,,17.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2018
+2019,Enterococcus faecium,Ampicillin,,national,India,annual,2019,,,18.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2019
+2019,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2019,,,5.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2016
+2019,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2019,,,4.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2017
+2019,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2019,,,5.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2018
+2019,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2019,,,8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2019
+2019,Enterococcus faecium,Gentamicin,,national,India,annual,2019,,,26.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2016
+2019,Enterococcus faecium,Gentamicin,,national,India,annual,2019,,,25.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2017
+2019,Enterococcus faecium,Gentamicin,,national,India,annual,2019,,,28.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2018
+2019,Enterococcus faecium,Gentamicin,,national,India,annual,2019,,,35,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2019
+2019,Enterococcus faecium,Linezolid,,national,India,annual,2019,,,95,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2016
+2019,Enterococcus faecium,Linezolid,,national,India,annual,2019,,,94.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2017
+2019,Enterococcus faecium,Linezolid,,national,India,annual,2019,,,95.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2018
+2019,Enterococcus faecium,Linezolid,,national,India,annual,2019,,,97.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2019
+2019,Enterococcus faecium,Vancomycin,,national,India,annual,2019,,,87.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2016
+2019,Enterococcus faecium,Vancomycin,,national,India,annual,2019,,,76.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2017
+2019,Enterococcus faecium,Vancomycin,,national,India,annual,2019,,,77.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2018
+2019,Enterococcus faecium,Vancomycin,,national,India,annual,2019,,,82.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,104,stratified by Year-2019
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,98.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,97.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,95.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,97.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,99.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,97.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,93.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,95.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,96.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,80.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,48.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,58.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,85.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,90.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,56.7,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,39,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,43.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,58.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,62.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,96.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,96.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,89.6,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by Central
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,94.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,95.1,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Linezolid,,national,India,annual,2019,,,98.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,80.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,74,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,70,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by Central
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,88.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,82.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Vancomycin,,national,India,annual,2019,,,83.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,35.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,21.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,42.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by Central
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,35.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,30.8,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Gentamicin,,national,India,annual,2019,,,45.2,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,15.5,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by National
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,9.4,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by North
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,42.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by Central
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,34.9,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by East
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,13,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by West
+2019,Enterococcus faecalis,Ampicillin,,national,India,annual,2019,,,17.3,,Final_AMRSN_Annual_Report_2019_29072020.pdf,105,stratified by South

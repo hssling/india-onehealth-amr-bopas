@@ -1,0 +1,4 @@
+pathogen,drug_class,year,stated_in_report_pct_resistant,rederived_mean,submitted_mean
+A. baumannii,Carbapenems,2021,87.5,74.1,25.9
+A. baumannii,Carbapenems,2022,87.8,82.9,17.1
+A. baumannii,Carbapenems,2023,88.0,85.4,14.6

@@ -1,0 +1,159 @@
+node,intervention,pathogen,drug_class,n_studies_coded,evidence_lower_90,evidence_posterior_mean,amrsn_slope_pct_yr,amrsn_ci_lo,amrsn_ci_hi,trajectory_urgency_Tpos,trajectory_label,mechanistic_coupling_M,oa_coverage_C,BOPAS
+14,Multifaceted OH,E. faecium,Glycopeptides,15,0.739,0.875,1.41,0.95,2.51,1.808,rising,1.0,0.867,1.2441
+1,Human AB stewardship,E. faecium,Glycopeptides,83,0.666,0.759,1.41,0.95,2.51,1.808,rising,1.0,0.88,1.1296
+7,IPC bundles,E. faecium,Glycopeptides,44,0.6,0.727,1.41,0.95,2.51,1.808,rising,1.0,0.886,1.0211
+14,Multifaceted OH,P. aeruginosa,Aminoglycosides,15,0.739,0.875,2.65,0.37,4.26,1.362,rising,1.0,0.867,0.9372
+3,Vet AM stewardship,E. faecium,Glycopeptides,4,0.506,0.8,1.41,0.95,2.51,1.808,rising,1.0,1.0,0.9148
+1,Human AB stewardship,P. aeruginosa,Aminoglycosides,83,0.666,0.759,2.65,0.37,4.26,1.362,rising,1.0,0.88,0.8509
+5,Farm biosecurity,E. faecium,Glycopeptides,17,0.703,0.857,1.41,0.95,2.51,1.808,rising,0.5,0.882,0.5968
+11,Non-AB alternatives,E. faecium,Glycopeptides,15,0.682,0.846,1.41,0.95,2.51,1.808,rising,0.5,0.933,0.5955
+12,Food-chain safety,E. faecium,Glycopeptides,32,0.683,0.818,1.41,0.95,2.51,1.808,rising,0.5,0.906,0.5877
+14,Multifaceted OH,P. aeruginosa,Pip-tazo,15,0.739,0.875,6.38,-1.33,14.99,0.782,flat/uncertain,1.0,0.867,0.5381
+14,Multifaceted OH,E. faecium,Aminoglycosides,15,0.739,0.875,3.06,0.37,8.3,0.772,rising,1.0,0.867,0.5312
+1,Human AB stewardship,P. aeruginosa,Pip-tazo,83,0.666,0.759,6.38,-1.33,14.99,0.782,flat/uncertain,1.0,0.88,0.4886
+14,Multifaceted OH,P. aeruginosa,Carbapenems,15,0.739,0.875,2.63,-1.27,6.19,0.705,flat/uncertain,1.0,0.867,0.4851
+7,IPC bundles,P. aeruginosa,Pip-tazo,44,0.6,0.727,6.38,-1.33,14.99,0.782,flat/uncertain,1.0,0.886,0.4416
+1,Human AB stewardship,P. aeruginosa,Carbapenems,83,0.666,0.759,2.63,-1.27,6.19,0.705,flat/uncertain,1.0,0.88,0.4405
+14,Multifaceted OH,P. aeruginosa,3GC/4GC cephalosporins,15,0.739,0.875,1.83,-1.94,3.86,0.631,flat/uncertain,1.0,0.867,0.4342
+14,Multifaceted OH,E. faecium,Linezolid,15,0.739,0.875,1.85,0.11,6.22,0.606,rising,1.0,0.867,0.417
+7,IPC bundles,P. aeruginosa,Carbapenems,44,0.6,0.727,2.63,-1.27,6.19,0.705,flat/uncertain,1.0,0.886,0.3982
+2,Farm AB restriction,E. faecium,Glycopeptides,1,0.219,0.667,1.41,0.95,2.51,1.808,rising,1.0,1.0,0.396
+13,Environmental decontamination,E. faecium,Glycopeptides,1,0.219,0.667,1.41,0.95,2.51,1.808,rising,1.0,1.0,0.396
+10,Manure management,E. faecium,Glycopeptides,1,0.219,0.667,1.41,0.95,2.51,1.808,rising,1.0,1.0,0.396
+3,Vet AM stewardship,E. faecium,Aminoglycosides,4,0.506,0.8,3.06,0.37,8.3,0.772,rising,1.0,1.0,0.3906
+1,Human AB stewardship,E. faecium,Linezolid,83,0.666,0.759,1.85,0.11,6.22,0.606,rising,1.0,0.88,0.3786
+7,IPC bundles,E. faecium,Linezolid,44,0.6,0.727,1.85,0.11,6.22,0.606,rising,1.0,0.886,0.3422
+8,Integrated OH surveillance,E. faecium,Glycopeptides,19,0.349,0.583,1.41,0.95,2.51,1.808,rising,0.5,1.0,0.3155
+4,Wastewater/sanitation,P. aeruginosa,Pip-tazo,33,0.767,0.889,6.38,-1.33,14.99,0.782,flat/uncertain,0.5,0.848,0.2762
+14,Multifaceted OH,E. coli,Aminoglycosides,15,0.739,0.875,4.14,-9.49,11.26,0.399,flat/uncertain,1.0,0.867,0.2746
+6,Livestock vaccination,E. coli,Polymyxins,31,0.789,0.889,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,0.903,0.2527
+4,Wastewater/sanitation,P. aeruginosa,Carbapenems,33,0.767,0.889,2.63,-1.27,6.19,0.705,flat/uncertain,0.5,0.848,0.249
+1,Human AB stewardship,E. faecium,Aminoglycosides,83,0.666,0.759,3.06,0.37,8.3,0.772,rising,0.5,0.88,0.2412
+4,Wastewater/sanitation,E. coli,Polymyxins,33,0.767,0.889,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,0.848,0.238
+8,Integrated OH surveillance,P. aeruginosa,Aminoglycosides,19,0.349,0.583,2.65,0.37,4.26,1.362,rising,0.5,1.0,0.2377
+14,Multifaceted OH,E. coli,Polymyxins,15,0.739,0.875,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,0.867,0.2319
+11,Non-AB alternatives,E. coli,Polymyxins,15,0.682,0.846,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,0.933,0.222
+14,Multifaceted OH,K. pneumoniae,Aminoglycosides,15,0.739,0.875,1.53,-3.52,6.66,0.301,flat/uncertain,1.0,0.867,0.2071
+3,Vet AM stewardship,E. coli,Aminoglycosides,4,0.506,0.8,4.14,-9.49,11.26,0.399,flat/uncertain,1.0,1.0,0.2019
+1,Human AB stewardship,K. pneumoniae,Aminoglycosides,83,0.666,0.759,1.53,-3.52,6.66,0.301,flat/uncertain,1.0,0.88,0.1881
+3,Vet AM stewardship,E. coli,Polymyxins,4,0.506,0.8,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,1.0,0.1705
+2,Farm AB restriction,E. faecium,Aminoglycosides,1,0.219,0.667,3.06,0.37,8.3,0.772,rising,1.0,1.0,0.1691
+8,Integrated OH surveillance,P. aeruginosa,Pip-tazo,19,0.349,0.583,6.38,-1.33,14.99,0.782,flat/uncertain,0.5,1.0,0.1365
+8,Integrated OH surveillance,E. faecium,Aminoglycosides,19,0.349,0.583,3.06,0.37,8.3,0.772,rising,0.5,1.0,0.1347
+5,Farm biosecurity,E. coli,Aminoglycosides,17,0.703,0.857,4.14,-9.49,11.26,0.399,flat/uncertain,0.5,0.882,0.1317
+8,Integrated OH surveillance,P. aeruginosa,Carbapenems,19,0.349,0.583,2.63,-1.27,6.19,0.705,flat/uncertain,0.5,1.0,0.123
+5,Farm biosecurity,E. coli,Polymyxins,17,0.703,0.857,2.53,-6.72,8.28,0.337,flat/uncertain,0.5,0.882,0.1112
+8,Integrated OH surveillance,P. aeruginosa,3GC/4GC cephalosporins,19,0.349,0.583,1.83,-1.94,3.86,0.631,flat/uncertain,0.5,1.0,0.1101
+12,Food-chain safety,E. coli,Polymyxins,32,0.683,0.818,2.53,-6.72,8.28,0.337,flat/uncertain,0.5,0.906,0.1095
+8,Integrated OH surveillance,E. faecium,Linezolid,19,0.349,0.583,1.85,0.11,6.22,0.606,rising,0.5,1.0,0.1057
+4,Wastewater/sanitation,K. pneumoniae,3GC/4GC cephalosporins,33,0.767,0.889,0.55,-2.76,4.97,0.142,flat/uncertain,1.0,0.848,0.1003
+14,Multifaceted OH,K. pneumoniae,3GC/4GC cephalosporins,15,0.739,0.875,0.55,-2.76,4.97,0.142,flat/uncertain,1.0,0.867,0.0977
+1,Human AB stewardship,K. pneumoniae,3GC/4GC cephalosporins,83,0.666,0.759,0.55,-2.76,4.97,0.142,flat/uncertain,1.0,0.88,0.0887
+2,Farm AB restriction,E. coli,Aminoglycosides,1,0.219,0.667,4.14,-9.49,11.26,0.399,flat/uncertain,1.0,1.0,0.0874
+7,IPC bundles,K. pneumoniae,3GC/4GC cephalosporins,44,0.6,0.727,0.55,-2.76,4.97,0.142,flat/uncertain,1.0,0.886,0.0802
+2,Farm AB restriction,E. coli,Polymyxins,1,0.219,0.667,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,1.0,0.0738
+10,Manure management,E. coli,Polymyxins,1,0.219,0.667,2.53,-6.72,8.28,0.337,flat/uncertain,1.0,1.0,0.0738
+8,Integrated OH surveillance,E. coli,Aminoglycosides,19,0.349,0.583,4.14,-9.49,11.26,0.399,flat/uncertain,0.5,1.0,0.0696
+4,Wastewater/sanitation,K. pneumoniae,Carbapenems,33,0.767,0.889,0.52,-4.81,6.19,0.095,flat/uncertain,1.0,0.848,0.0671
+14,Multifaceted OH,K. pneumoniae,Carbapenems,15,0.739,0.875,0.52,-4.81,6.19,0.095,flat/uncertain,1.0,0.867,0.0654
+1,Human AB stewardship,K. pneumoniae,Carbapenems,83,0.666,0.759,0.52,-4.81,6.19,0.095,flat/uncertain,1.0,0.88,0.0594
+8,Integrated OH surveillance,E. coli,Polymyxins,19,0.349,0.583,2.53,-6.72,8.28,0.337,flat/uncertain,0.5,1.0,0.0588
+7,IPC bundles,K. pneumoniae,Carbapenems,44,0.6,0.727,0.52,-4.81,6.19,0.095,flat/uncertain,1.0,0.886,0.0537
+8,Integrated OH surveillance,K. pneumoniae,Aminoglycosides,19,0.349,0.583,1.53,-3.52,6.66,0.301,flat/uncertain,0.5,1.0,0.0525
+9,Community WASH,E. coli,Polymyxins,7,0.24,0.6,2.53,-6.72,8.28,0.337,flat/uncertain,0.5,0.857,0.0374
+8,Integrated OH surveillance,K. pneumoniae,3GC/4GC cephalosporins,19,0.349,0.583,0.55,-2.76,4.97,0.142,flat/uncertain,0.5,1.0,0.0248
+8,Integrated OH surveillance,K. pneumoniae,Carbapenems,19,0.349,0.583,0.52,-4.81,6.19,0.095,flat/uncertain,0.5,1.0,0.0166
+9,Community WASH,K. pneumoniae,3GC/4GC cephalosporins,7,0.24,0.6,0.55,-2.76,4.97,0.142,flat/uncertain,0.5,0.857,0.0158
+13,Environmental decontamination,K. pneumoniae,Carbapenems,1,0.219,0.667,0.52,-4.81,6.19,0.095,flat/uncertain,0.5,1.0,0.0104
+4,Wastewater/sanitation,A. baumannii,Carbapenems,33,0.767,0.889,-7.24,-11.31,-1.89,0,declining,0.5,0.848,0.0
+4,Wastewater/sanitation,A. baumannii,Polymyxins,33,0.767,0.889,-6.33,-9.78,-2.91,0,declining,0.5,0.848,0.0
+4,Wastewater/sanitation,E. coli,3GC/4GC cephalosporins,33,0.767,0.889,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.848,0.0
+4,Wastewater/sanitation,E. coli,Carbapenems,33,0.767,0.889,-0.25,-3.28,2.77,0,flat/uncertain,1.0,0.848,0.0
+4,Wastewater/sanitation,E. coli,Fluoroquinolones,33,0.767,0.889,-7.19,-17.1,0.6,0,flat/uncertain,1.0,0.848,0.0
+4,Wastewater/sanitation,K. pneumoniae,Polymyxins,33,0.767,0.889,-20.64,-69.01,0.47,0,flat/uncertain,1.0,0.848,0.0
+9,Community WASH,E. coli,3GC/4GC cephalosporins,7,0.24,0.6,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.857,0.0
+9,Community WASH,E. coli,Fluoroquinolones,7,0.24,0.6,-7.19,-17.1,0.6,0,flat/uncertain,1.0,0.857,0.0
+12,Food-chain safety,E. coli,3GC/4GC cephalosporins,32,0.683,0.818,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.906,0.0
+12,Food-chain safety,E. coli,Fluoroquinolones,32,0.683,0.818,-7.19,-17.1,0.6,0,flat/uncertain,1.0,0.906,0.0
+12,Food-chain safety,S. aureus,Glycopeptides,32,0.683,0.818,-9.88,-19.02,3.31,0,flat/uncertain,0.5,0.906,0.0
+11,Non-AB alternatives,E. coli,3GC/4GC cephalosporins,15,0.682,0.846,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.933,0.0
+11,Non-AB alternatives,E. coli,Fluoroquinolones,15,0.682,0.846,-7.19,-17.1,0.6,0,flat/uncertain,0.5,0.933,0.0
+11,Non-AB alternatives,S. aureus,Glycopeptides,15,0.682,0.846,-9.88,-19.02,3.31,0,flat/uncertain,0.5,0.933,0.0
+1,Human AB stewardship,A. baumannii,Aminoglycosides,83,0.666,0.759,-6.75,-11.78,-0.9,0,declining,1.0,0.88,0.0
+1,Human AB stewardship,A. baumannii,Carbapenems,83,0.666,0.759,-7.24,-11.31,-1.89,0,declining,1.0,0.88,0.0
+1,Human AB stewardship,A. baumannii,Pip-tazo,83,0.666,0.759,-7.03,-13.7,-0.22,0,declining,1.0,0.88,0.0
+1,Human AB stewardship,A. baumannii,Polymyxins,83,0.666,0.759,-6.33,-9.78,-2.91,0,declining,1.0,0.88,0.0
+1,Human AB stewardship,E. coli,3GC/4GC cephalosporins,83,0.666,0.759,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,E. coli,Carbapenems,83,0.666,0.759,-0.25,-3.28,2.77,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,E. coli,Fluoroquinolones,83,0.666,0.759,-7.19,-17.1,0.6,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,E. coli,Pip-tazo,83,0.666,0.759,-5.3,-10.25,1.05,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,K. pneumoniae,Polymyxins,83,0.666,0.759,-20.64,-69.01,0.47,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,P. aeruginosa,Fluoroquinolones,83,0.666,0.759,-1.37,-7.07,0.8,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,S. aureus,Glycopeptides,83,0.666,0.759,-9.88,-19.02,3.31,0,flat/uncertain,1.0,0.88,0.0
+1,Human AB stewardship,S. aureus,Linezolid,83,0.666,0.759,-1.04,-5.37,4.47,0,flat/uncertain,1.0,0.88,0.0
+14,Multifaceted OH,A. baumannii,3GC/4GC cephalosporins,15,0.739,0.875,-7.93,-15.4,0.4,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,A. baumannii,Aminoglycosides,15,0.739,0.875,-6.75,-11.78,-0.9,0,declining,1.0,0.867,0.0
+14,Multifaceted OH,A. baumannii,Carbapenems,15,0.739,0.875,-7.24,-11.31,-1.89,0,declining,1.0,0.867,0.0
+14,Multifaceted OH,A. baumannii,Fluoroquinolones,15,0.739,0.875,-4.88,-8.4,0.25,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,A. baumannii,Pip-tazo,15,0.739,0.875,-7.03,-13.7,-0.22,0,declining,1.0,0.867,0.0
+14,Multifaceted OH,A. baumannii,Polymyxins,15,0.739,0.875,-6.33,-9.78,-2.91,0,declining,1.0,0.867,0.0
+14,Multifaceted OH,E. coli,3GC/4GC cephalosporins,15,0.739,0.875,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,E. coli,Carbapenems,15,0.739,0.875,-0.25,-3.28,2.77,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,E. coli,Fluoroquinolones,15,0.739,0.875,-7.19,-17.1,0.6,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,E. coli,Pip-tazo,15,0.739,0.875,-5.3,-10.25,1.05,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,E. faecium,Fluoroquinolones,15,0.739,0.875,-0.0,-0.89,1.37,-0.0,flat/uncertain,1.0,0.867,-0.0
+14,Multifaceted OH,K. pneumoniae,Fluoroquinolones,15,0.739,0.875,-4.14,-12.83,5.15,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,K. pneumoniae,Polymyxins,15,0.739,0.875,-20.64,-69.01,0.47,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,P. aeruginosa,Fluoroquinolones,15,0.739,0.875,-1.37,-7.07,0.8,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,P. aeruginosa,Polymyxins,15,0.739,0.875,-11.94,-21.88,0.45,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,S. aureus,Fluoroquinolones,15,0.739,0.875,-4.67,-10.55,6.09,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,S. aureus,Glycopeptides,15,0.739,0.875,-9.88,-19.02,3.31,0,flat/uncertain,1.0,0.867,0.0
+14,Multifaceted OH,S. aureus,Linezolid,15,0.739,0.875,-1.04,-5.37,4.47,0,flat/uncertain,1.0,0.867,0.0
+7,IPC bundles,A. baumannii,Aminoglycosides,44,0.6,0.727,-6.75,-11.78,-0.9,0,declining,1.0,0.886,0.0
+7,IPC bundles,A. baumannii,Carbapenems,44,0.6,0.727,-7.24,-11.31,-1.89,0,declining,1.0,0.886,0.0
+7,IPC bundles,A. baumannii,Pip-tazo,44,0.6,0.727,-7.03,-13.7,-0.22,0,declining,1.0,0.886,0.0
+7,IPC bundles,A. baumannii,Polymyxins,44,0.6,0.727,-6.33,-9.78,-2.91,0,declining,1.0,0.886,0.0
+7,IPC bundles,E. coli,3GC/4GC cephalosporins,44,0.6,0.727,-1.19,-5.58,1.85,0,flat/uncertain,0.5,0.886,0.0
+7,IPC bundles,E. coli,Carbapenems,44,0.6,0.727,-0.25,-3.28,2.77,0,flat/uncertain,0.5,0.886,0.0
+7,IPC bundles,K. pneumoniae,Polymyxins,44,0.6,0.727,-20.64,-69.01,0.47,0,flat/uncertain,1.0,0.886,0.0
+7,IPC bundles,S. aureus,Glycopeptides,44,0.6,0.727,-9.88,-19.02,3.31,0,flat/uncertain,1.0,0.886,0.0
+5,Farm biosecurity,E. coli,3GC/4GC cephalosporins,17,0.703,0.857,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.882,0.0
+5,Farm biosecurity,K. pneumoniae,Polymyxins,17,0.703,0.857,-20.64,-69.01,0.47,0,flat/uncertain,0.5,0.882,0.0
+5,Farm biosecurity,S. aureus,Glycopeptides,17,0.703,0.857,-9.88,-19.02,3.31,0,flat/uncertain,0.5,0.882,0.0
+6,Livestock vaccination,E. coli,3GC/4GC cephalosporins,31,0.789,0.889,-1.19,-5.58,1.85,0,flat/uncertain,1.0,0.903,0.0
+6,Livestock vaccination,E. coli,Fluoroquinolones,31,0.789,0.889,-7.19,-17.1,0.6,0,flat/uncertain,1.0,0.903,0.0
+6,Livestock vaccination,K. pneumoniae,Polymyxins,31,0.789,0.889,-20.64,-69.01,0.47,0,flat/uncertain,0.5,0.903,0.0
+6,Livestock vaccination,S. aureus,Glycopeptides,31,0.789,0.889,-9.88,-19.02,3.31,0,flat/uncertain,0.5,0.903,0.0
+3,Vet AM stewardship,E. coli,3GC/4GC cephalosporins,4,0.506,0.8,-1.19,-5.58,1.85,0,flat/uncertain,1.0,1.0,0.0
+3,Vet AM stewardship,E. coli,Fluoroquinolones,4,0.506,0.8,-7.19,-17.1,0.6,0,flat/uncertain,1.0,1.0,0.0
+3,Vet AM stewardship,K. pneumoniae,Polymyxins,4,0.506,0.8,-20.64,-69.01,0.47,0,flat/uncertain,1.0,1.0,0.0
+3,Vet AM stewardship,S. aureus,Glycopeptides,4,0.506,0.8,-9.88,-19.02,3.31,0,flat/uncertain,0.5,1.0,0.0
+2,Farm AB restriction,E. coli,3GC/4GC cephalosporins,1,0.219,0.667,-1.19,-5.58,1.85,0,flat/uncertain,1.0,1.0,0.0
+2,Farm AB restriction,E. coli,Fluoroquinolones,1,0.219,0.667,-7.19,-17.1,0.6,0,flat/uncertain,1.0,1.0,0.0
+2,Farm AB restriction,K. pneumoniae,Polymyxins,1,0.219,0.667,-20.64,-69.01,0.47,0,flat/uncertain,1.0,1.0,0.0
+2,Farm AB restriction,S. aureus,Glycopeptides,1,0.219,0.667,-9.88,-19.02,3.31,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,A. baumannii,3GC/4GC cephalosporins,19,0.349,0.583,-7.93,-15.4,0.4,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,A. baumannii,Aminoglycosides,19,0.349,0.583,-6.75,-11.78,-0.9,0,declining,0.5,1.0,0.0
+8,Integrated OH surveillance,A. baumannii,Carbapenems,19,0.349,0.583,-7.24,-11.31,-1.89,0,declining,0.5,1.0,0.0
+8,Integrated OH surveillance,A. baumannii,Fluoroquinolones,19,0.349,0.583,-4.88,-8.4,0.25,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,A. baumannii,Pip-tazo,19,0.349,0.583,-7.03,-13.7,-0.22,0,declining,0.5,1.0,0.0
+8,Integrated OH surveillance,A. baumannii,Polymyxins,19,0.349,0.583,-6.33,-9.78,-2.91,0,declining,0.5,1.0,0.0
+8,Integrated OH surveillance,E. coli,3GC/4GC cephalosporins,19,0.349,0.583,-1.19,-5.58,1.85,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,E. coli,Carbapenems,19,0.349,0.583,-0.25,-3.28,2.77,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,E. coli,Fluoroquinolones,19,0.349,0.583,-7.19,-17.1,0.6,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,E. coli,Pip-tazo,19,0.349,0.583,-5.3,-10.25,1.05,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,E. coli,Tigecycline,19,0.349,0.583,-4.79,-22.34,2.84,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,E. faecium,Fluoroquinolones,19,0.349,0.583,-0.0,-0.89,1.37,-0.0,flat/uncertain,0.5,1.0,-0.0
+8,Integrated OH surveillance,K. pneumoniae,Fluoroquinolones,19,0.349,0.583,-4.14,-12.83,5.15,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,K. pneumoniae,Polymyxins,19,0.349,0.583,-20.64,-69.01,0.47,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,P. aeruginosa,Fluoroquinolones,19,0.349,0.583,-1.37,-7.07,0.8,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,P. aeruginosa,Polymyxins,19,0.349,0.583,-11.94,-21.88,0.45,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,S. aureus,Fluoroquinolones,19,0.349,0.583,-4.67,-10.55,6.09,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,S. aureus,Glycopeptides,19,0.349,0.583,-9.88,-19.02,3.31,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,S. aureus,Linezolid,19,0.349,0.583,-1.04,-5.37,4.47,0,flat/uncertain,0.5,1.0,0.0
+8,Integrated OH surveillance,S. aureus,Tigecycline,19,0.349,0.583,-9.0,-21.36,6.55,0,flat/uncertain,0.5,1.0,0.0
+13,Environmental decontamination,A. baumannii,Carbapenems,1,0.219,0.667,-7.24,-11.31,-1.89,0,declining,1.0,1.0,0.0
+13,Environmental decontamination,A. baumannii,Polymyxins,1,0.219,0.667,-6.33,-9.78,-2.91,0,declining,0.5,1.0,0.0
+13,Environmental decontamination,S. aureus,Glycopeptides,1,0.219,0.667,-9.88,-19.02,3.31,0,flat/uncertain,0.5,1.0,0.0
+10,Manure management,E. coli,3GC/4GC cephalosporins,1,0.219,0.667,-1.19,-5.58,1.85,0,flat/uncertain,1.0,1.0,0.0
+10,Manure management,K. pneumoniae,Polymyxins,1,0.219,0.667,-20.64,-69.01,0.47,0,flat/uncertain,0.5,1.0,0.0

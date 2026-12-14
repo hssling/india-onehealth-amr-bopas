@@ -1,0 +1,30 @@
+rows: {'verified': 2438, 'unverified': 1230, 'realigned': 301, 'dropped_no_data': 16}
+labels submitted {'flat/uncertain': 24, 'declining': 4, 'rising': 4}
+labels corrected {'flat/uncertain': 24, 'rising': 6, 'declining': 2}
+labels verified-only {'flat/uncertain': 18, 'rising': 6, 'n/a': 5, 'declining': 3}
+
+label changes (submitted -> corrected | verified-only):
+  A. baumannii Aminoglycosides: declining -6.75 -> rising 1.112254 (0.260855 to 3.558936) | rising 1.15
+  A. baumannii Carbapenems: declining -7.24 -> rising 2.251557 (1.40175 to 3.937195) | rising 2.33
+  A. baumannii Pip-tazo: declining -7.03 -> rising 1.16582 (0.221017 to 1.956988) | rising 1.17
+  A. baumannii Polymyxins: declining -6.33 -> flat/uncertain -2.892 (-7.500625 to 0.569375) | flat/uncertain -2.86
+  E. faecium Aminoglycosides: rising 3.06 -> declining -1.713143 (-3.896364 to -0.292) | declining -1.31
+  P. aeruginosa Aminoglycosides: rising 2.65 -> declining -1.383934 (-1.774958 to -0.402895) | declining -1.41
+  P. aeruginosa Carbapenems: flat/uncertain 2.63 -> rising 0.795738 (0.625417 to 0.973415) | rising 0.89
+
+key series:
+  E. faecium Glycopeptides: submitted 1.41 (0.95 to 2.51) rising -> corrected 1.419714 (0.947692 to 2.53) rising | verified-only 1.4 rising
+  A. baumannii Polymyxins: submitted -6.33 (-9.78 to -2.91) declining -> corrected -2.892 (-7.500625 to 0.569375) flat/uncertain | verified-only -2.86 flat/uncertain
+  E. faecium Linezolid: submitted 1.85 (0.11 to 6.22) rising -> corrected 0.446857 (0.06 to 1.001875) rising | verified-only 0.4 rising
+
+top ten corrected (submitted rank, verified-only rank):
+   1. node 14 Multifaceted OH            E. faecium Glycopeptides    1.235 (was #1, verified-only #1)
+   2. node 14 Multifaceted OH            A. baumannii Carbapenems      1.222 (was #95, verified-only #4)
+   3. node  1 Human AB stewardship       E. faecium Glycopeptides    1.121 (was #2, verified-only #2)
+   4. node  1 Human AB stewardship       A. baumannii Carbapenems      1.110 (was #82, verified-only #7)
+   5. node 14 Multifaceted OH            P. aeruginosa Carbapenems      1.095 (was #13, verified-only #11)
+   6. node  7 IPC bundles                E. faecium Glycopeptides    1.013 (was #3, verified-only #3)
+   7. node  7 IPC bundles                A. baumannii Carbapenems      1.003 (was #112, verified-only #9)
+   8. node  1 Human AB stewardship       P. aeruginosa Carbapenems      0.994 (was #15, verified-only #12)
+   9. node 14 Multifaceted OH            A. baumannii Pip-tazo         0.924 (was #97, verified-only #6)
+  10. node  3 Vet AM stewardship         E. faecium Glycopeptides    0.908 (was #5, verified-only #5)

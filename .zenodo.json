@@ -1,0 +1,41 @@
+{
+  "title": "Code and data: a Bayesian One Health Priority-Action Score (BOPAS) linking open-access intervention evidence with ICMR-AMRSN surveillance trajectories, India, 2017-2024",
+  "upload_type": "dataset",
+  "description": "<p>Code, data and outputs for a study that fuses open-access One Health antimicrobial resistance intervention evidence (2 656 records screened, 293 eligible, 200 coded to 14 intervention nodes) with ICMR-AMRSN national surveillance trajectories (32 pathogen &times; drug-class series, 2017-2024) into a Bayesian One Health Priority-Action Score (BOPAS) for India.</p><p><code>correction_revision2/</code> holds the outputs the paper reports: each surveillance table read with its own reporting convention, with corrected slopes and scores. <code>outputs/revision1/</code> keeps the superseded first-revision outputs for transparency. Publisher abstracts are replaced by their SHA-256; ICMR report PDFs are not redistributed. The manuscript text is not included.</p>",
+  "creators": [
+    {
+      "name": "Siddalingaiah, H S",
+      "affiliation": "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+      "orcid": "0000-0002-4771-8285"
+    },
+    {
+      "name": "D, Chandrakala",
+      "affiliation": "Department of Anesthesia, Koratagere Taluka Hospital, Department of Health and Family Welfare, Tumkur, Karnataka, India"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "antimicrobial resistance",
+    "One Health",
+    "India",
+    "ICMR-AMRSN",
+    "surveillance",
+    "priority setting",
+    "Bayesian decision support",
+    "evidence map",
+    "vancomycin-resistant enterococci",
+    "reproducibility"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.4103/ohbl.ohbl_11_26",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Supports One Health Bulletin manuscript ohbl_25_26 (Revision 3, December 2026).",
+  "version": "v1.0.0"
+}

@@ -1,0 +1,473 @@
+year,organism,antimicrobial,specimen_type,geography_level,geography_name,time_unit,time_period,n_tested,n_resistant,pct_resistant,interpretation_standard,source_pdf,source_page,notes
+2017-18,Salmonella spp.,Ampicillin,,national,India,annual,2017-18,33,1,3,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella paratyphi A; derived from ratio
+2017-18,Salmonella spp.,Ampicillin,blood,national,India,annual,2017-18,224,17,7.6,,1720315291_annual_report_amr_jan2017-18.pdf,10,derived from ratio
+2017-18,Salmonella spp.,Ampicillin,,national,India,annual,2017-18,24,1,4.2,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella spp.; derived from ratio
+2017-18,Salmonella spp.,Azithromycin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella paratyphi A; derived from ratio
+2017-18,Salmonella spp.,Azithromycin,blood,national,India,annual,2017-18,163,6,3.7,,1720315291_annual_report_amr_jan2017-18.pdf,10,derived from ratio
+2017-18,Salmonella spp.,Azithromycin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella spp.; derived from ratio
+2017-18,Salmonella spp.,Ceftriaxone,,national,India,annual,2017-18,34,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella paratyphi A; derived from ratio
+2017-18,Salmonella spp.,Ceftriaxone,blood,national,India,annual,2017-18,233,1,0.4,,1720315291_annual_report_amr_jan2017-18.pdf,10,derived from ratio
+2017-18,Salmonella spp.,Ceftriaxone,,national,India,annual,2017-18,25,1,4,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella spp.; derived from ratio
+2017-18,Salmonella spp.,Chloramphenicol,,national,India,annual,2017-18,31,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella paratyphi A; derived from ratio
+2017-18,Salmonella spp.,Chloramphenicol,blood,national,India,annual,2017-18,198,8,4,,1720315291_annual_report_amr_jan2017-18.pdf,10,derived from ratio
+2017-18,Salmonella spp.,Chloramphenicol,,national,India,annual,2017-18,20,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella spp.; derived from ratio
+2017-18,Salmonella spp.,Ciprofloxacin,,national,India,annual,2017-18,34,18,52.9,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella paratyphi A; derived from ratio
+2017-18,Salmonella spp.,Ciprofloxacin,blood,national,India,annual,2017-18,200,74,37,,1720315291_annual_report_amr_jan2017-18.pdf,10,derived from ratio
+2017-18,Salmonella spp.,Ciprofloxacin,,national,India,annual,2017-18,19,4,21.05,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella spp.; derived from ratio
+2017-18,Salmonella spp.,Levofloxacin,,national,India,annual,2017-18,1,1,100.00,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella paratyphi A; derived from ratio
+2017-18,Salmonella spp.,Levofloxacin,blood,national,India,annual,2017-18,2,2,100.00,,1720315291_annual_report_amr_jan2017-18.pdf,10,derived from ratio
+2017-18,Salmonella spp.,Levofloxacin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,10,stratified by Salmonella spp.; derived from ratio
+2017-18,,Ciprofloxacin,,national,India,annual,2017-18,80,14,17.5,,1720315291_annual_report_amr_jan2017-18.pdf,13,stratified by All Specimens; derived from ratio
+2017-18,,Imipenem,,national,India,annual,2017-18,42,13,31,,1720315291_annual_report_amr_jan2017-18.pdf,13,stratified by All Specimens; derived from ratio
+2017-18,,Meropenem,,national,India,annual,2017-18,43,8,18.6,,1720315291_annual_report_amr_jan2017-18.pdf,13,stratified by All Specimens; derived from ratio
+2017-18,Shigella,Ampicillin,,national,India,annual,2017-18,92,49,53.26,,1720315291_annual_report_amr_jan2017-18.pdf,14,stratified by Faeces; derived from ratio; counts inferred
+2017-18,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,69,62,89.86,,1720315291_annual_report_amr_jan2017-18.pdf,14,stratified by Faeces; derived from ratio; counts inferred
+2017-18,Shigella,Azithromycin,,national,India,annual,2017-18,43,8,18.60,,1720315291_annual_report_amr_jan2017-18.pdf,14,stratified by Faeces; derived from ratio; counts inferred
+2017-18,Vibrio,Ampicillin,,national,India,annual,2017-18,20,7,35,,1720315291_annual_report_amr_jan2017-18.pdf,15,stratified by Faeces; derived from ratio
+2017-18,Vibrio,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,19,11,57.89,,1720315291_annual_report_amr_jan2017-18.pdf,15,stratified by Faeces; derived from ratio
+2017-18,Staph,Ciprofloxacin,,national,India,annual,2017-18,5737,3305,57.6,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by Sau; derived from ratio
+2017-18,Staph,Ciprofloxacin,,national,India,annual,2017-18,3886,2063,53.09,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,Staph,Ciprofloxacin,,national,India,annual,2017-18,2270,1048,46.2,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by CoNS; derived from ratio
+2017-18,Staph,Clindamycin,,national,India,annual,2017-18,5899,1214,20.6,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by Sau; derived from ratio
+2017-18,Staph,Clindamycin,,national,India,annual,2017-18,4005,503,12.56,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,Staph,Clindamycin,,national,India,annual,2017-18,2521,1018,40.4,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by CoNS; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,5716,17,0.3,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by Sau; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,3877,4,0.10,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,2296,34,1.5,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by CoNS; derived from ratio
+2017-18,Staph,Oxacillin,,national,India,annual,2017-18,316,84,26.6,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by Sau; derived from ratio
+2017-18,Staph,Oxacillin,,national,India,annual,2017-18,225,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,Staph,Oxacillin,,national,India,annual,2017-18,3,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by CoNS; derived from ratio
+2017-18,Staph,Penicillin,,national,India,annual,2017-18,3991,3696,92.6,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by Sau; derived from ratio
+2017-18,Staph,Penicillin,,national,India,annual,2017-18,2766,2489,89.99,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,Staph,Penicillin,,national,India,annual,2017-18,1189,971,81.7,,1720315291_annual_report_amr_jan2017-18.pdf,21,stratified by CoNS; derived from ratio
+2017-18,Staphylococcus aureus,Tigecycline,,national,India,annual,2017-18,316,2,0.6,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 312/4344; derived from ratio
+2017-18,Staphylococcus aureus,Tigecycline,,national,India,annual,2017-18,224,2,0.9,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 125/3041; derived from ratio
+2017-18,Staphylococcus aureus,Tigecycline,,national,India,annual,2017-18,92,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 186/1280; derived from ratio
+2017-18,Staphylococcus aureus,Tigecycline,,national,India,annual,2017-18,143,3,2.1,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 153/1320; derived from ratio
+2017-18,Staphylococcus aureus,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,4649,1281,27.6,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 312/4344; derived from ratio
+2017-18,Staphylococcus aureus,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,3253,794,24.4,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 125/3041; derived from ratio
+2017-18,Staphylococcus aureus,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,1360,481,35.4,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 186/1280; derived from ratio
+2017-18,Staphylococcus aureus,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,1587,833,52.5,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 153/1320; derived from ratio
+2017-18,Staphylococcus aureus,Vancomycin,,national,India,annual,2017-18,3044,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 312/4344; derived from ratio
+2017-18,Staphylococcus aureus,Vancomycin,,national,India,annual,2017-18,2284,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 125/3041; derived from ratio
+2017-18,Staphylococcus aureus,Vancomycin,,national,India,annual,2017-18,759,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 186/1280; derived from ratio
+2017-18,Staphylococcus aureus,Vancomycin,,national,India,annual,2017-18,777,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,22,stratified by 153/1320; derived from ratio
+2017-18,Staph,Ciprofloxacin,,national,India,annual,2017-18,,,70.3,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by ICU
+2017-18,Staph,Clindamycin,,national,India,annual,2017-18,205,64,31.2,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by MRSA; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,1721,5,0.29,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by Staphylococcus aureus; derived from ratio; counts inferred
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,1269,2,0.2,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by Total; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,603,2,0.33,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by MSSA; derived from ratio; counts inferred
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,88,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by ICU; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,450,3,0.7,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by Total; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,167,1,0.60,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by MRSA; derived from ratio; counts inferred
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,45,1,2.2,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by ICU; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,658,9,1.4,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by Total; derived from ratio
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,125,1,0.80,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by CoNS; derived from ratio; counts inferred
+2017-18,Staph,Linezolid,,national,India,annual,2017-18,101,2,2,,1720315291_annual_report_amr_jan2017-18.pdf,23,stratified by ICU; derived from ratio
+2017-18,,Penicillin,,national,India,annual,2017-18,71,59,83.1,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by Unnamed: 1; derived from ratio
+2017-18,,Penicillin,,national,India,annual,2017-18,59,49,83.1,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by Unnamed: 2; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,1031,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 1288/13; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,468,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 597/64; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,477,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 604/65; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,86,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 87/10; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,781,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 923/10; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,373,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 454/4; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,342,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 410/4; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,66,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by Unnamed: 1; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,250,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 365/3; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,95,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 143/14; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,135,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 194/1; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,20,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 28/29; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,179,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 330/4; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,45,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 73/10; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,111,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by 208/2; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,23,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,24,stratified by Unnamed: 2; derived from ratio
+2017-18,Cons,Ciprofloxacin,,national,India,annual,2017-18,604,156,25.8,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Ciprofloxacin,,national,India,annual,2017-18,641,452,70.5,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Ciprofloxacin,,national,India,annual,2017-18,390,170,43.6,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by All Specimens; derived from ratio
+2017-18,Cons,Ciprofloxacin,,national,India,annual,2017-18,12,3,25.00,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Ciprofloxacin,,national,India,annual,2017-18,609,264,43.3,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Clindamycin,,national,India,annual,2017-18,605,245,40.5,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Clindamycin,,national,India,annual,2017-18,640,353,55.2,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Clindamycin,,national,India,annual,2017-18,390,126,32.3,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by All Specimens; derived from ratio
+2017-18,Cons,Clindamycin,,national,India,annual,2017-18,12,3,25.00,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Clindamycin,,national,India,annual,2017-18,861,289,33.6,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Linezolid,,national,India,annual,2017-18,504,5,1,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Linezolid,,national,India,annual,2017-18,559,16,2.9,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Linezolid,,national,India,annual,2017-18,338,3,0.9,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by All Specimens; derived from ratio
+2017-18,Cons,Linezolid,,national,India,annual,2017-18,11,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Linezolid,,national,India,annual,2017-18,870,10,1.1,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Penicillin,,national,India,annual,2017-18,229,177,77.3,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Penicillin,,national,India,annual,2017-18,319,292,91.5,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Penicillin,,national,India,annual,2017-18,84,70,83.3,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by All Specimens; derived from ratio
+2017-18,Cons,Penicillin,,national,India,annual,2017-18,5,3,60.00,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Penicillin,,national,India,annual,2017-18,542,421,77.7,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus; derived from ratio
+2017-18,Cons,Tigecycline,,national,India,annual,2017-18,,,9.3,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus
+2017-18,Cons,Tigecycline,,national,India,annual,2017-18,,,10.1,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus
+2017-18,Cons,Tigecycline,,national,India,annual,2017-18,,,14,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by All Specimens
+2017-18,Cons,Tigecycline,,national,India,annual,2017-18,,,13.3,,1720315291_annual_report_amr_jan2017-18.pdf,25,stratified by Staphylococcus
+2017-18,,Vancomycin,,national,India,annual,2017-18,145,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,26,stratified by (1.7); derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,232,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,26,stratified by (4.5); derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,75,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,26,stratified by (0); derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,9,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,26,stratified by (-); derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,5,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,26,stratified by (-).1; derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,311,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,26,stratified by (2.9); derived from ratio
+2017-18,,Ampicillin,,national,India,annual,2017-18,684,255,37.28,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,,Ampicillin,blood,national,India,annual,2017-18,118,48,40.68,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio; counts inferred
+2017-18,,Ampicillin,,national,India,annual,2017-18,12,5,41.67,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by LRT; derived from ratio
+2017-18,,Ampicillin,pus/wound,national,India,annual,2017-18,317,116,36.59,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio; counts inferred
+2017-18,,Ampicillin,CSF,national,India,annual,2017-18,10,10,100.00,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio
+2017-18,,Ampicillin,,national,India,annual,2017-18,48,20,41.67,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by SS; derived from ratio; counts inferred
+2017-18,,Gentamicin,,national,India,annual,2017-18,74.6,37.3,,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by All Specimens; counts inferred
+2017-18,,Gentamicin,blood,national,India,annual,2017-18,71.3,40.7,,,1720315291_annual_report_amr_jan2017-18.pdf,27,counts inferred
+2017-18,,Gentamicin,pus/wound,national,India,annual,2017-18,80.7,36.6,,,1720315291_annual_report_amr_jan2017-18.pdf,27,counts inferred
+2017-18,,Gentamicin,,national,India,annual,2017-18,64.9,41.7,,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by SS; counts inferred
+2017-18,,Linezolid,,national,India,annual,2017-18,706,6,0.85,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,,Linezolid,blood,national,India,annual,2017-18,132,2,1.52,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio; counts inferred
+2017-18,,Linezolid,,national,India,annual,2017-18,13,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by LRT; derived from ratio
+2017-18,,Linezolid,pus/wound,national,India,annual,2017-18,323,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio; counts inferred
+2017-18,,Linezolid,CSF,national,India,annual,2017-18,9,1,11.11,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio
+2017-18,,Linezolid,,national,India,annual,2017-18,49,2,4.08,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by SS; derived from ratio; counts inferred
+2017-18,,Vancomycin,,national,India,annual,2017-18,701,28,3.99,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by All Specimens; derived from ratio; counts inferred
+2017-18,,Vancomycin,blood,national,India,annual,2017-18,123,8,6.50,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio; counts inferred
+2017-18,,Vancomycin,,national,India,annual,2017-18,13,1,7.69,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by LRT; derived from ratio
+2017-18,,Vancomycin,pus/wound,national,India,annual,2017-18,322,11,3.42,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio; counts inferred
+2017-18,,Vancomycin,CSF,national,India,annual,2017-18,10,2,20.00,,1720315291_annual_report_amr_jan2017-18.pdf,27,derived from ratio
+2017-18,,Vancomycin,,national,India,annual,2017-18,48,3,6.25,,1720315291_annual_report_amr_jan2017-18.pdf,27,stratified by SS; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Ampicillin,,national,India,annual,2017-18,322,96,29.8,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Ampicillin,,national,India,annual,2017-18,71,10,14.08,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Ampicillin,,national,India,annual,2017-18,54,29,53.7,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Ampicillin,,national,India,annual,2017-18,422,326,77.3,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Ampicillin,,national,India,annual,2017-18,53,37,69.81,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Ampicillin,,national,India,annual,2017-18,93,83,89.2,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2017-18,120,96,80,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2017-18,38,25,65.79,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2017-18,13,12,92.31,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2017-18,104,100,96.2,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2017-18,13,11,96.8,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecium; derived from ratio
+2017-18,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2017-18,29,29,100,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Gentamicin,,national,India,annual,2017-18,314,125,39.8,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Gentamicin,,national,India,annual,2017-18,69,14,20.29,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Gentamicin,,national,India,annual,2017-18,52,25,48.1,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Gentamicin,,national,India,annual,2017-18,355,250,70.4,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Gentamicin,,national,India,annual,2017-18,44,32,72.73,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Gentamicin,,national,India,annual,2017-18,88,58,65.9,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Linezolid,,national,India,annual,2017-18,325,4,1.2,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Linezolid,,national,India,annual,2017-18,71,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Linezolid,,national,India,annual,2017-18,53,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Linezolid,,national,India,annual,2017-18,428,11,2.6,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Linezolid,,national,India,annual,2017-18,54,1,1.85,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Linezolid,,national,India,annual,2017-18,95,1,1.1,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Vancomycin,,national,India,annual,2017-18,324,10,3.1,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Vancomycin,,national,India,annual,2017-18,71,2,2.82,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Vancomycin,,national,India,annual,2017-18,54,3,5.6,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Enterococcus faecalis,Vancomycin,,national,India,annual,2017-18,431,74,17.2,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Total; derived from ratio
+2017-18,Enterococcus faecalis,Vancomycin,,national,India,annual,2017-18,54,10,18.52,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2017-18,Enterococcus faecalis,Vancomycin,,national,India,annual,2017-18,96,23,24,,1720315291_annual_report_amr_jan2017-18.pdf,28,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,blood,national,India,annual,2017-18,478,357,74.7,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,,national,India,annual,2017-18,1420,1208,85.1,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,pus/wound,national,India,annual,2017-18,1041,748,71.9,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,CSF,national,India,annual,2017-18,54,44,81.5,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,urine,national,India,annual,2017-18,82,54,65.9,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,blood,national,India,annual,2017-18,475,403,84.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,,national,India,annual,2017-18,1405,1290,91.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,pus/wound,national,India,annual,2017-18,1024,853,83.3,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,CSF,national,India,annual,2017-18,52,43,82.7,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,urine,national,India,annual,2017-18,80,56,70,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,blood,national,India,annual,2017-18,472,398,84.3,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2017-18,1354,1239,91.5,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,pus/wound,national,India,annual,2017-18,981,804,82,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,CSF,national,India,annual,2017-18,52,45,86.5,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,urine,national,India,annual,2017-18,79,57,72.2,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,blood,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,pus/wound,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,CSF,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,urine,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,blood,national,India,annual,2017-18,503,385,76.5,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,,national,India,annual,2017-18,1411,1211,85.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,pus/wound,national,India,annual,2017-18,1038,802,77.3,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,CSF,national,India,annual,2017-18,54,39,72.2,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,urine,national,India,annual,2017-18,81,50,61.7,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,blood,national,India,annual,2017-18,451,261,57.9,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2017-18,1324,916,69.2,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,pus/wound,national,India,annual,2017-18,901,426,47.3,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,CSF,national,India,annual,2017-18,46,26,56.5,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,urine,national,India,annual,2017-18,80,44,55,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,blood,national,India,annual,2017-18,497,358,72,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,,national,India,annual,2017-18,1401,1133,80.9,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,pus/wound,national,India,annual,2017-18,1008,706,70,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,CSF,national,India,annual,2017-18,54,35,64.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,urine,national,India,annual,2017-18,80,46,57.5,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,blood,national,India,annual,2017-18,470,362,77,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2017-18,1335,1172,87.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,stratified by LRT; derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,pus/wound,national,India,annual,2017-18,993,768,77.3,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,CSF,national,India,annual,2017-18,52,41,78.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,urine,national,India,annual,2017-18,82,49,59.8,,1720315291_annual_report_amr_jan2017-18.pdf,37,derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,,national,India,annual,2017-18,1262,953,75.5,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,,national,India,annual,2017-18,140,98,70,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,,national,India,annual,2017-18,664,476,71.7,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Amikacin,,national,India,annual,2017-18,458,379,82.8,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,,national,India,annual,2017-18,1226,1052,85.8,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,,national,India,annual,2017-18,137,103,75.2,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,,national,India,annual,2017-18,648,538,83,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Cefepime,,national,India,annual,2017-18,441,411,93.2,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2017-18,1097,933,85.1,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2017-18,126,91,72.2,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2017-18,583,481,82.5,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2017-18,388,361,93,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,,national,India,annual,2017-18,1244,961,77.3,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,,national,India,annual,2017-18,138,94,68.1,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,,national,India,annual,2017-18,660,488,73.9,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Imipenem,,national,India,annual,2017-18,446,379,85,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2017-18,1070,679,63.5,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2017-18,123,74,60.2,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2017-18,555,324,58.4,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2017-18,392,281,71.7,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,,national,India,annual,2017-18,1237,904,73.1,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,,national,India,annual,2017-18,138,85,61.6,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,,national,India,annual,2017-18,658,462,70.2,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Meropenem,,national,India,annual,2017-18,441,357,81,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2017-18,1086,855,78.7,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Total; derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2017-18,124,82,66.1,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by OPD; derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2017-18,579,441,76.2,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by Ward; derived from ratio
+2017-18,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2017-18,383,332,86.7,,1720315291_annual_report_amr_jan2017-18.pdf,38,stratified by ICU; derived from ratio
+2017-18,Acinetobacter,Amikacin,,national,India,annual,2017-18,1431,1303,91.1,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Amikacin,,national,India,annual,2017-18,661,286,43.3,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Cefepime,,national,India,annual,2017-18,1207,1189,98.5,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Cefepime,,national,India,annual,2017-18,584,315,53.9,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Ceftazidime,,national,India,annual,2017-18,1322,1295,98,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Ceftazidime,,national,India,annual,2017-18,600,299,49.8,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Colistin,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Imipenem,,national,India,annual,2017-18,1431,1313,91.8,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Imipenem,,national,India,annual,2017-18,674,189,28,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Levofloxacin,,national,India,annual,2017-18,1288,1016,78.9,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Levofloxacin,,national,India,annual,2017-18,591,251,42.5,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Meropenem,,national,India,annual,2017-18,1434,1434,100,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Meropenem,,national,India,annual,2017-18,666,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Piperacillin-tazobactam,,national,India,annual,2017-18,1245,1177,94.5,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Piperacillin-tazobactam,,national,India,annual,2017-18,620,224,36.1,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Acinetobacter,Imipenem,,national,India,annual,2017-18,,,100,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR
+2017-18,Acinetobacter,Imipenem,,national,India,annual,2017-18,,,27.7,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS
+2017-18,Acinetobacter,Ertapenem,,national,India,annual,2017-18,1438,1438,100.00,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CR; derived from ratio
+2017-18,Acinetobacter,Ertapenem,,national,India,annual,2017-18,1438,189,13.14,,1720315291_annual_report_amr_jan2017-18.pdf,39,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,blood,national,India,annual,2017-18,542,172,31.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2017-18,2525,648,25.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,pus/wound,national,India,annual,2017-18,1969,584,29.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,CSF,national,India,annual,2017-18,57,29,50.9,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,urine,national,India,annual,2017-18,430,231,53.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,blood,national,India,annual,2017-18,442,162,36.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2017-18,2184,732,33.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,pus/wound,national,India,annual,2017-18,1790,621,34.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,CSF,national,India,annual,2017-18,57,32,56.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,urine,national,India,annual,2017-18,418,222,53.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,blood,national,India,annual,2017-18,527,175,33.2,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2017-18,2446,735,30,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,pus/wound,national,India,annual,2017-18,1895,605,31.9,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,CSF,national,India,annual,2017-18,61,29,47.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,urine,national,India,annual,2017-18,427,207,48.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,blood,national,India,annual,2017-18,416,143,34.4,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2017-18,1931,703,36.4,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,pus/wound,national,India,annual,2017-18,1956,792,40.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,CSF,national,India,annual,2017-18,58,38,65.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,urine,national,India,annual,2017-18,424,251,59.2,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,blood,national,India,annual,2017-18,193,8,4.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,,national,India,annual,2017-18,852,7,0.8,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,pus/wound,national,India,annual,2017-18,750,3,0.4,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,CSF,national,India,annual,2017-18,30,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,urine,national,India,annual,2017-18,229,2,0.9,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,blood,national,India,annual,2017-18,347,143,41.2,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2017-18,1460,586,40.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,pus/wound,national,India,annual,2017-18,1743,674,38.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,CSF,national,India,annual,2017-18,52,32,61.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,urine,national,India,annual,2017-18,425,245,57.6,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,blood,national,India,annual,2017-18,536,159,29.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,2435,610,25.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,pus/wound,national,India,annual,2017-18,1959,323,16.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,CSF,national,India,annual,2017-18,56,22,39.3,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,urine,national,India,annual,2017-18,425,122,28.7,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,blood,national,India,annual,2017-18,497,167,33.6,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2017-18,2383,824,34.6,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,pus/wound,national,India,annual,2017-18,1818,729,40.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,CSF,national,India,annual,2017-18,58,40,69,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,urine,national,India,annual,2017-18,418,253,60.5,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,blood,national,India,annual,2017-18,496,150,30.2,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2017-18,2229,652,29.3,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,pus/wound,national,India,annual,2017-18,1742,391,22.4,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,CSF,national,India,annual,2017-18,59,27,45.8,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,urine,national,India,annual,2017-18,426,195,45.8,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,blood,national,India,annual,2017-18,508,112,22,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2017-18,2435,514,21.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,stratified by LRT; derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,pus/wound,national,India,annual,2017-18,1890,386,20.4,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,CSF,national,India,annual,2017-18,56,18,32.1,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,urine,national,India,annual,2017-18,426,133,31.2,,1720315291_annual_report_amr_jan2017-18.pdf,40,derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2017-18,575,145,25.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2017-18,1166,375,32.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2017-18,441,206,46.7,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2017-18,520,137,26.3,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2017-18,1076,430,40,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2017-18,412,213,51.7,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2017-18,526,134,25.5,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2017-18,1106,434,39.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2017-18,411,203,49.4,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2017-18,499,198,39.7,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2017-18,997,442,44.3,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2017-18,412,231,56.1,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,,national,India,annual,2017-18,418,1,0.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,,national,India,annual,2017-18,855,11,1.3,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,,national,India,annual,2017-18,356,6,1.7,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2017-18,402,157,39.1,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2017-18,852,382,44.8,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2017-18,366,225,61.5,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,562,65,11.6,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,1155,250,21.6,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,440,158,35.9,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2017-18,485,187,38.6,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2017-18,1035,457,44.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2017-18,385,228,59.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2017-18,469,91,19.4,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2017-18,1030,327,31.7,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2017-18,395,193,48.9,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2017-18,536,92,17.2,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by OPD; derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2017-18,1093,269,24.6,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Ward; derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2017-18,411,132,32.1,,1720315291_annual_report_amr_jan2017-18.pdf,41,stratified by Unnamed: 0; derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2017-18,653,469,71.8,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2017-18,1491,256,17.2,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2017-18,630,476,75.6,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2017-18,1347,302,22.4,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2017-18,606,450,74.3,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2017-18,1404,320,22.8,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2017-18,568,509,89.6,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2017-18,1328,360,27.1,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,,national,India,annual,2017-18,514,15,2.9,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Colistin,,national,India,annual,2017-18,1109,3,0.3,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2017-18,513,445,86.7,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2017-18,1104,319,28.9,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,654,409,62.5,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,1503,64,4.3,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2017-18,584,525,89.9,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2017-18,1295,343,26.5,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2017-18,611,611,100,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2017-18,1283,0,0,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2017-18,605,305,50.4,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2017-18,1401,186,13.3,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,658,658,100,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CR; derived from ratio
+2017-18,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2017-18,658,64,4.2,,1720315291_annual_report_amr_jan2017-18.pdf,42,stratified by CS; derived from ratio
+2017-18,,Ceftazidime,,national,India,annual,2017-18,110,28,25.5,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by All Specimens (except; derived from ratio
+2017-18,,Ceftazidime,blood,national,India,annual,2017-18,61,12,19.7,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Ceftazidime,,national,India,annual,2017-18,23,9,39.1,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by LRT; derived from ratio
+2017-18,,Ceftazidime,pus/wound,national,India,annual,2017-18,10,2,20.00,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Chloramphenicol,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by All Specimens (except; derived from ratio
+2017-18,,Chloramphenicol,blood,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Chloramphenicol,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by LRT; derived from ratio
+2017-18,,Chloramphenicol,pus/wound,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Levofloxacin,,national,India,annual,2017-18,11,3,27.27,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by All Specimens (except; derived from ratio
+2017-18,,Levofloxacin,blood,national,India,annual,2017-18,7,3,42.86,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Levofloxacin,,national,India,annual,2017-18,2,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by LRT; derived from ratio
+2017-18,,Levofloxacin,pus/wound,national,India,annual,2017-18,1,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Meropenem,,national,India,annual,2017-18,121,21,17.4,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by All Specimens (except; derived from ratio
+2017-18,,Meropenem,blood,national,India,annual,2017-18,71,10,14.1,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Meropenem,,national,India,annual,2017-18,22,6,27.3,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by LRT; derived from ratio
+2017-18,,Meropenem,pus/wound,national,India,annual,2017-18,11,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,114,32,28.1,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by All Specimens (except; derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,blood,national,India,annual,2017-18,68,21,30.9,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,22,5,22.7,,1720315291_annual_report_amr_jan2017-18.pdf,43,stratified by LRT; derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,pus/wound,national,India,annual,2017-18,10,2,20.00,,1720315291_annual_report_amr_jan2017-18.pdf,43,derived from ratio
+2017-18,,Ceftazidime,,national,India,annual,2017-18,17,7,41.18,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by All Specimens (except faeces); derived from ratio
+2017-18,,Ceftazidime,blood,national,India,annual,2017-18,5,3,60.00,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Ceftazidime,,national,India,annual,2017-18,6,1,16.67,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by LRT; derived from ratio
+2017-18,,Ceftazidime,pus/wound,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Chloramphenicol,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by All Specimens (except faeces); derived from ratio
+2017-18,,Chloramphenicol,blood,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Chloramphenicol,,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by LRT; derived from ratio
+2017-18,,Chloramphenicol,pus/wound,national,India,annual,2017-18,0,0,,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Levofloxacin,,national,India,annual,2017-18,156,22,14.1,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by All Specimens (except faeces); derived from ratio
+2017-18,,Levofloxacin,blood,national,India,annual,2017-18,52,8,15.4,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Levofloxacin,,national,India,annual,2017-18,51,6,11.8,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by LRT; derived from ratio
+2017-18,,Levofloxacin,pus/wound,national,India,annual,2017-18,20,1,5,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,139,35,25.2,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by All Specimens (except faeces); derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,blood,national,India,annual,2017-18,43,9,20.9,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,,national,India,annual,2017-18,48,14,29.2,,1720315291_annual_report_amr_jan2017-18.pdf,44,stratified by LRT; derived from ratio
+2017-18,,Trimethoprim-sulfamethoxazole,pus/wound,national,India,annual,2017-18,19,0,0.00,,1720315291_annual_report_amr_jan2017-18.pdf,44,derived from ratio
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,23.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,21,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,32,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,19.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,32,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,49,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Serratia
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,29.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,32,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,42,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,24.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,30,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,61,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Serratia
+2017-18,Enterobacter,Ceftazidime,,national,India,annual,2017-18,,,22.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Ceftazidime,,national,India,annual,2017-18,,,54,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Ceftazidime,,national,India,annual,2017-18,,,73,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Ceftazidime,,national,India,annual,2017-18,,,33.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Ceftazidime,,national,India,annual,2017-18,,,43,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Ceftazidime,,national,India,annual,2017-18,,,90,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Serratia
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,99.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,32,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,42,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,85.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,30,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,61,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Serratia
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,68.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,56,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,75,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,34.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,87,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,90,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Serratia
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,84.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,81,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,87,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,63.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,89,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,97,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Serratia
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,16.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,56,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,82,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,41.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,87,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,72.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by E. coli
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,59,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Citrobacter
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,76,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Entero
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,41.0,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Klebsiella
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,94,,1720315291_annual_report_amr_jan2017-18.pdf,49,stratified by Proteus
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,24,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Amikacin,,national,India,annual,2017-18,,,27.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,28,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,66,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Citrob
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,47.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Enterob
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,38.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Cefotaxime,,national,India,annual,2017-18,,,43,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Prot
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,100,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,56,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Citrob
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,97.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Enterob
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,91.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Ciprofloxacin,,national,India,annual,2017-18,,,62,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Prot
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,40,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,59,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Citrob
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,37.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Enterob
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,30.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Colistin,,national,India,annual,2017-18,,,43,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Prot
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,84,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,59,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Citrob
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,37.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Enterob
+2017-18,Enterobacter,Ertapenem,,national,India,annual,2017-18,,,30.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,35,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,77,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Citrob
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,68.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Enterob
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,48.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Imipenem,,national,India,annual,2017-18,,,63,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Prot
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,83,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by E. coli
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,85,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Citrob
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,45.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Enterob
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,48.0,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Klebs
+2017-18,Enterobacter,Meropenem,,national,India,annual,2017-18,,,34,,1720315291_annual_report_amr_jan2017-18.pdf,51,stratified by Prot

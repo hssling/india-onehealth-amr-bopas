@@ -1,0 +1,12 @@
+record_id,citation,doi,reason_code,reason_detail
+# reason_code values:
+# E1 = wrong study design (no comparator / descriptive only)
+# E2 = no extractable AMR outcome
+# E3 = pure laboratory study, no real-world transmission outcome
+# E4 = modelling-only study
+# E5 = unclear intervention definition
+# E6 = duplicate / overlapping population
+# E7 = full text unobtainable after 3 attempts
+# E8 = non-target population (e.g., in vitro only)
+# E9 = wrong intervention (not One Health relevant)
+# E10 = wrong outcome (no AMR endpoint)

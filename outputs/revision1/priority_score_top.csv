@@ -1,0 +1,16 @@
+node,intervention,pathogen,drug_class,n_studies_coded,evidence_lower_90,evidence_posterior_mean,amrsn_slope_pct_yr,amrsn_ci_lo,amrsn_ci_hi,trajectory_urgency_Tpos,trajectory_label,mechanistic_coupling_M,oa_coverage_C,BOPAS
+14,Multifaceted OH,E. faecium,Glycopeptides,15,0.739,0.875,1.41,0.95,2.51,1.808,rising,1.0,0.867,1.2441
+1,Human AB stewardship,E. faecium,Glycopeptides,83,0.666,0.759,1.41,0.95,2.51,1.808,rising,1.0,0.88,1.1296
+7,IPC bundles,E. faecium,Glycopeptides,44,0.6,0.727,1.41,0.95,2.51,1.808,rising,1.0,0.886,1.0211
+14,Multifaceted OH,P. aeruginosa,Aminoglycosides,15,0.739,0.875,2.65,0.37,4.26,1.362,rising,1.0,0.867,0.9372
+3,Vet AM stewardship,E. faecium,Glycopeptides,4,0.506,0.8,1.41,0.95,2.51,1.808,rising,1.0,1.0,0.9148
+1,Human AB stewardship,P. aeruginosa,Aminoglycosides,83,0.666,0.759,2.65,0.37,4.26,1.362,rising,1.0,0.88,0.8509
+5,Farm biosecurity,E. faecium,Glycopeptides,17,0.703,0.857,1.41,0.95,2.51,1.808,rising,0.5,0.882,0.5968
+11,Non-AB alternatives,E. faecium,Glycopeptides,15,0.682,0.846,1.41,0.95,2.51,1.808,rising,0.5,0.933,0.5955
+12,Food-chain safety,E. faecium,Glycopeptides,32,0.683,0.818,1.41,0.95,2.51,1.808,rising,0.5,0.906,0.5877
+14,Multifaceted OH,P. aeruginosa,Pip-tazo,15,0.739,0.875,6.38,-1.33,14.99,0.782,flat/uncertain,1.0,0.867,0.5381
+14,Multifaceted OH,E. faecium,Aminoglycosides,15,0.739,0.875,3.06,0.37,8.3,0.772,rising,1.0,0.867,0.5312
+1,Human AB stewardship,P. aeruginosa,Pip-tazo,83,0.666,0.759,6.38,-1.33,14.99,0.782,flat/uncertain,1.0,0.88,0.4886
+14,Multifaceted OH,P. aeruginosa,Carbapenems,15,0.739,0.875,2.63,-1.27,6.19,0.705,flat/uncertain,1.0,0.867,0.4851
+7,IPC bundles,P. aeruginosa,Pip-tazo,44,0.6,0.727,6.38,-1.33,14.99,0.782,flat/uncertain,1.0,0.886,0.4416
+1,Human AB stewardship,P. aeruginosa,Carbapenems,83,0.666,0.759,2.63,-1.27,6.19,0.705,flat/uncertain,1.0,0.88,0.4405

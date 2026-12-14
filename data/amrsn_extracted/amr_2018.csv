@@ -1,0 +1,101 @@
+year,organism,antimicrobial,specimen_type,geography_level,geography_name,time_unit,time_period,n_tested,n_resistant,pct_resistant,interpretation_standard,source_pdf,source_page,notes
+2018,Salmonella spp.,Ampicillin,,national,India,annual,2018,30,489,,,AMRSN_Annual_Report_2018_0.pdf,35,stratified by Salmonella Salmonella Spp.; counts inferred
+2018,Salmonella spp.,Azithromycin,,national,India,annual,2018,93,96,98.68,,AMRSN_Annual_Report_2018_0.pdf,35,stratified by Salmonella Salmonella Spp.; counts inferred; derived from ratio
+2018,Salmonella spp.,Ceftriaxone,,national,India,annual,2018,88,99,,,AMRSN_Annual_Report_2018_0.pdf,35,stratified by Salmonella Salmonella Spp.; counts inferred
+2018,Salmonella spp.,Chloramphenicol,,national,India,annual,2018,86,97,,,AMRSN_Annual_Report_2018_0.pdf,35,stratified by Salmonella Salmonella Spp.; counts inferred
+2018,Salmonella spp.,Ciprofloxacin,,national,India,annual,2018,100,94,,,AMRSN_Annual_Report_2018_0.pdf,35,stratified by Salmonella Salmonella Spp.; counts inferred
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,97,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by National
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,96,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by North
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by West
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by South
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,1,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by National
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by North
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by West
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by South
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by National
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by North
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by West
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by South
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,1,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by National
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,1,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by North
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by West
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,36,stratified by South
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,95,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 2
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,97,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Year 2017
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,27,26,96.30,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by AMA; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,88,88,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 1; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 2
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Year 2017
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,10.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 2; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Year 2017
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,1.03,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 4; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,30,30,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by AMA; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,98,98,10,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 1; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,1,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 2
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,98.12,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489).1; derived from ratio
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by North
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Range
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,97.28,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0).1; derived from ratio
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by East
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Range
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 7; derived from ratio
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 8; derived from ratio
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 13; derived from ratio
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100.0,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 15
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 16
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,97.97,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 18; derived from ratio
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100.0,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 20
+2018,Salmonella Paratyphi,Ampicillin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 21
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,486,465,95.68,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Antibiotic.1; derived from ratio
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489)
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,214,207,96.73,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489).1; derived from ratio
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 0
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,0,0,97,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by North; derived from ratio
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,1,1,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0); derived from ratio
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0).1
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,96,88,91.67,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by East; derived from ratio
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,,,93,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Range
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,175,169,96.57,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 4; derived from ratio
+2018,Salmonella Paratyphi,Azithromycin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by West
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,304,300,98.68,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Antibiotic.1; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489)
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,213,212,99.53,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489).1; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 0
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,0,0,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by North; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,1,1,92,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0); derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0).1
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,6,6,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by East; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Range
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,84,81,96.43,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 4; derived from ratio
+2018,Salmonella Paratyphi,Ceftriaxone,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by West
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,7.01,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489).1; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 0
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by North
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,92,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0)
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,5.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0).1; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,0.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by South; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,0.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 7; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,0.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 11; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,0.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 12; derived from ratio
+2018,Salmonella Paratyphi,Chloramphenicol,,national,India,annual,2018,,,11.81,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 16; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,474,459,96.84,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Antibiotic.1; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489)
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,209,202,96.65,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by National (n=489).1; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,7,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 0
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,0,0,5,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by North; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,12,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Range
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,1,1,100.00,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Central (n=0); derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,92,85,92.39,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by East; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,92,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Range
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,172,171,99.42,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by Unnamed: 4; derived from ratio
+2018,Salmonella Paratyphi,Ciprofloxacin,,national,India,annual,2018,,,100,,AMRSN_Annual_Report_2018_0.pdf,37,stratified by West
+2018,Salmonella Typhi,Ampicillin,,national,India,annual,2018,,,92,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by Year 2017
+2018,Salmonella Typhi,Ampicillin,,national,India,annual,2018,,,96,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by year 2018
+2018,Salmonella Typhi,Azithromycin,,national,India,annual,2018,,,96,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by Year 2017
+2018,Salmonella Typhi,Azithromycin,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by year 2018
+2018,Salmonella Typhi,Ceftriaxone,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by Year 2017
+2018,Salmonella Typhi,Ceftriaxone,,national,India,annual,2018,,,98,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by year 2018
+2018,Salmonella Typhi,Chloramphenicol,,national,India,annual,2018,,,96,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by Year 2017
+2018,Salmonella Typhi,Chloramphenicol,,national,India,annual,2018,,,97,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by year 2018
+2018,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2018,,,12,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by Year 2017
+2018,Salmonella Typhi,Ciprofloxacin,,national,India,annual,2018,,,7,,AMRSN_Annual_Report_2018_0.pdf,38,stratified by year 2018

@@ -1,0 +1,64 @@
+field,type,allowed_values,description
+study_id,string,e.g. SMITH2022a,Unique citation key (author+year+letter for duplicates)
+first_author,string,,Surname of first author
+year,integer,1900-2099,Year of publication
+country,string,ISO country name,Country where intervention occurred
+who_region,categorical,AFR/AMR/SEAR/EUR/EMR/WPR,WHO region
+wb_income_group,categorical,LIC/LMIC/UMIC/HIC,World Bank income group at study year
+setting,categorical,hospital/community/farm/slaughterhouse/wastewater/surface_water/soil/aquaculture/mixed,Primary study setting
+interface,categorical,human/animal/environment/human-animal/animal-environment/human-environment/human-animal-environment,One Health interface
+study_design,categorical,RCT/cRCT/sw-cRCT/qRCT/NRSI/CBA/ITS/cohort,Study design
+study_duration_months,numeric,>=1,Total study duration including baseline
+followup_months,numeric,>=0,Post-intervention follow-up
+funding_source,string,,"Funder; ""none"" if unfunded"
+coi,categorical,none/declared/undisclosed,Conflict of interest
+unit_of_allocation,categorical,individual/cluster/facility/farm/region,Allocation unit
+unit_of_analysis,categorical,individual/cluster/sample/facility,Analytical unit
+n_clusters_intervention,integer,>=0,Number of clusters (intervention arm)
+n_clusters_control,integer,>=0,Number of clusters (control arm)
+n_participants_intervention,integer,>=0,Participants/samples (intervention)
+n_participants_control,integer,>=0,Participants/samples (control)
+sample_type,categorical,blood/urine/stool/nasal/rectal/wound/wastewater/influent/effluent/surface_water/soil/manure/feed/carcass/milk/egg,Sample type tested
+organism,string,e.g. E. coli; K. pneumoniae; S. aureus; Enterococcus spp.,Target organism
+resistance_phenotype,string,e.g. ESBL; CRE; MRSA; colistin-R,Phenotypic resistance
+resistance_gene,string,e.g. blaCTX-M-15; blaNDM-1; mcr-1; vanA,Resistance gene targeted
+arg_metric,categorical,copies/g/copies/mL/RPKM/relative_abundance/normalized_to_16S,Quantification unit for ARGs
+sequencing_method,categorical,qPCR/ddPCR/shotgun_metagenomics/HT-qPCR/culture+PCR,Method for ARG/phenotype detection
+intervention_name,string,,Free-text intervention name as reported
+intervention_category_primary,categorical,1-14,Primary node 1-14 from protocol taxonomy
+intervention_components,string,comma-separated node ids,All component nodes
+intervention_duration_months,numeric,>=0,Duration intervention delivered
+intervention_intensity,categorical,low/medium/high,Investigator-rated intensity
+implementation_level,categorical,individual/facility/farm/community/regional/national,Level
+comparator,string,,Comparator description
+co_interventions,string,,Concurrent interventions present in both arms
+outcome_name,string,,Outcome as reported
+outcome_type,categorical,binary_prevalence/binary_incidence/continuous_abundance/count_rate,Outcome type
+outcome_timepoint_months,numeric,>=0,Time post baseline at which outcome measured
+baseline_prevalence_intervention,proportion,0-1,Pre-intervention prevalence (intervention arm)
+post_prevalence_intervention,proportion,0-1,Post-intervention prevalence (intervention arm)
+n_tested_intervention,integer,>=0,Denominator (intervention)
+n_resistant_intervention,integer,>=0,Numerator (intervention)
+baseline_prevalence_control,proportion,0-1,Pre-intervention prevalence (control arm)
+post_prevalence_control,proportion,0-1,Post-intervention prevalence (control arm)
+n_tested_control,integer,>=0,Denominator (control)
+n_resistant_control,integer,>=0,Numerator (control)
+mean_intervention,numeric,,Mean (continuous outcome)
+sd_intervention,numeric,>=0,SD (continuous outcome)
+mean_control,numeric,,Mean control
+sd_control,numeric,>=0,SD control
+effect_estimate_type,categorical,RR/OR/HR/IRR/RD/SMD/MD/logRR/logOR/lnRoM,Effect measure
+effect_estimate,numeric,,Reported effect estimate
+ci_lower,numeric,,Lower 95% CI
+ci_upper,numeric,,Upper 95% CI
+adjusted,boolean,TRUE/FALSE,Whether estimate is adjusted
+adjustment_variables,string,,Covariates adjusted for
+abx_consumption_metric,categorical,DDD/DOT/mg_per_PCU/prescriptions_per_1000,Antibiotic use metric
+abx_baseline,numeric,,Baseline antibiotic use
+abx_post,numeric,,Post-intervention antibiotic use
+fidelity_assessed,boolean,TRUE/FALSE,Was implementation fidelity assessed
+fidelity_score,numeric,0-100,Fidelity score where available
+missing_data_pct,numeric,0-100,Percent missing outcome data
+rob_tool,categorical,RoB2/RoB2-cluster/ROBINS-I/EPOC,RoB tool applied
+rob_overall,categorical,low/some_concerns/moderate/serious/critical/high,Overall RoB judgment
+notes,string,,Free-text reviewer notes

@@ -1,0 +1,1125 @@
+year,organism,antimicrobial,specimen_type,geography_level,geography_name,time_unit,time_period,n_tested,n_resistant,pct_resistant,interpretation_standard,source_pdf,source_page,notes
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,,,24.97,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2016; derived from ratio
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,0,0,23.49,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2017; derived from ratio
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,8,0,23.47,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2018; derived from ratio
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,6,2,19.91,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2019; derived from ratio
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,1,0,18.59,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2020; derived from ratio
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,4,0,17.98,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2021; derived from ratio
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,1,0,0.00,,AMR_Annual_Report_2021.pdf,61,stratified by Unnamed: 0; derived from ratio
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,928,165,72.91,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2016; derived from ratio
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,5747,879,67.40,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2017; derived from ratio
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,7817,1274,65.84,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2018; derived from ratio
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,10646,1537,71.06,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2019; derived from ratio
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,683,1063,711.01,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2020; derived from ratio
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,10613,1656,67.24,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2021; derived from ratio
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,977,244,85.87,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2016; derived from ratio
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,5513,1295,81.40,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2017; derived from ratio
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,5956,1398,72.72,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2018; derived from ratio
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,7540,1501,63.36,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2019; derived from ratio
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,5072,943,719.89,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2020; derived from ratio
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,6786,1220,64.05,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2021; derived from ratio
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,705,514,80.73,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2016; derived from ratio
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,4605,3104,73.23,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2017; derived from ratio
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,6877,4528,69.88,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2018; derived from ratio
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,9335,6633,74.87,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2019; derived from ratio
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,572,4067,758.74,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2020; derived from ratio
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,7933,5334,69.45,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2021; derived from ratio
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,814,699,82.83,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2016; derived from ratio
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,5773,4699,79.17,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2017; derived from ratio
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,8874,6453,79.34,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2018; derived from ratio
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,10254,6497,79.18,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2019; derived from ratio
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,719,5176,813.49,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2020; derived from ratio
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,12338,7903,782.27,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2021; derived from ratio
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,981,792,20.27,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2016; derived from ratio
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,5678,4158,19.15,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2017; derived from ratio
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,8404,5873,22.35,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2018; derived from ratio
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,12167,9110,20.74,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2019; derived from ratio
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,749,5683,222.85,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2020; derived from ratio
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,12774,8872,19.04,,AMR_Annual_Report_2021.pdf,61,stratified by Year-2021; derived from ratio
+2021,Klebsiella pneumoniae,Cefotaxime,,national,India,annual,2021,,,20.4,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,21.8,20.5,,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2016 Year-2017; counts inferred
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,27,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2018
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,25.1,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2019
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,21.5,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2020
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,19.3,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,27.6,25,,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2016 Year-2017; counts inferred
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,47.8,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2018
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,45.2,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2019
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,40.9,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2020
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,42.5,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,45.4,45.9,,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2016 Year-2017; counts inferred
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,51.8,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2018
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,45.7,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2019
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,44.9,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2020
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,43.2,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,58.5,64.8,,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2016 Year-2017; counts inferred
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,50.5,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2018
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,50,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2019
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,47.1,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2020
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,45,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,48.1,51.5,,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2016 Year-2017; counts inferred
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,,,50.8,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2018
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,,,50,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2019
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,,,47.2,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2020
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,,,45.9,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,32,29,100.00,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2016 Year-2017; counts inferred; derived from ratio
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,36,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2018
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,35.8,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2019
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,33.5,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2020
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,30.9,,AMR_Annual_Report_2021.pdf,62,stratified by Year-2021
+2021,Citrobacter,Cefotaxime,,national,India,annual,2021,0,0,10.9,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016; derived from ratio
+2021,Citrobacter,Cefotaxime,,national,India,annual,2021,0,0,30.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017; derived from ratio
+2021,Citrobacter,Cefotaxime,,national,India,annual,2021,0,0,34.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018; derived from ratio
+2021,Citrobacter,Cefotaxime,,national,India,annual,2021,0,0,34.9,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019; derived from ratio
+2021,Citrobacter,Cefotaxime,,national,India,annual,2021,0,0,37.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020; derived from ratio
+2021,Citrobacter,Cefotaxime,,national,India,annual,2021,0,0,40.2,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021; derived from ratio
+2021,Citrobacter,Ceftazidime,,national,India,annual,2021,,,27.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016
+2021,Citrobacter,Ceftazidime,,national,India,annual,2021,,,38.6,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Ceftazidime,,national,India,annual,2021,,,35.4,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Ceftazidime,,national,India,annual,2021,,,34.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Ceftazidime,,national,India,annual,2021,,,35.6,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Ceftazidime,,national,India,annual,2021,,,31.3,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Citrobacter,Ertapenem,,national,India,annual,2021,,,54.3,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016
+2021,Citrobacter,Ertapenem,,national,India,annual,2021,,,61.2,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Ertapenem,,national,India,annual,2021,,,64.4,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Ertapenem,,national,India,annual,2021,,,63.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Ertapenem,,national,India,annual,2021,,,67.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Ertapenem,,national,India,annual,2021,,,87.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Citrobacter,Imipenem,,national,India,annual,2021,,,84.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016
+2021,Citrobacter,Imipenem,,national,India,annual,2021,,,65.3,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Imipenem,,national,India,annual,2021,,,62.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Imipenem,,national,India,annual,2021,,,59.4,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Imipenem,,national,India,annual,2021,,,64.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Imipenem,,national,India,annual,2021,,,64,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Citrobacter,Meropenem,,national,India,annual,2021,,,67.3,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016
+2021,Citrobacter,Meropenem,,national,India,annual,2021,,,65.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Meropenem,,national,India,annual,2021,,,68.3,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Meropenem,,national,India,annual,2021,,,66,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Meropenem,,national,India,annual,2021,,,70,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Meropenem,,national,India,annual,2021,,,61.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Citrobacter,Amikacin,,national,India,annual,2021,,,53.2,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016
+2021,Citrobacter,Amikacin,,national,India,annual,2021,,,66.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Amikacin,,national,India,annual,2021,,,68.9,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Amikacin,,national,India,annual,2021,,,66.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Amikacin,,national,India,annual,2021,,,71.2,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Amikacin,,national,India,annual,2021,,,69.5,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Citrobacter,Ciprofloxacin,,national,India,annual,2021,,,36.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016
+2021,Citrobacter,Ciprofloxacin,,national,India,annual,2021,,,46.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Ciprofloxacin,,national,India,annual,2021,,,54.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Ciprofloxacin,,national,India,annual,2021,,,58.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Ciprofloxacin,,national,India,annual,2021,,,62.4,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Ciprofloxacin,,national,India,annual,2021,,,59.5,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Citrobacter,Levofloxacin,,national,India,annual,2021,,,36.7,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2016; derived from ratio
+2021,Citrobacter,Levofloxacin,,national,India,annual,2021,,,46.8,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2017
+2021,Citrobacter,Levofloxacin,,national,India,annual,2021,,,54.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2018
+2021,Citrobacter,Levofloxacin,,national,India,annual,2021,,,58.1,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2019
+2021,Citrobacter,Levofloxacin,,national,India,annual,2021,,,62.4,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2020
+2021,Citrobacter,Levofloxacin,,national,India,annual,2021,,,59.5,,AMR_Annual_Report_2021.pdf,63,stratified by Year-2021
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,0,0,,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 2; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,0,0,32.87,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 3; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,0,0,35.83,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2016; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,,,36.58,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2017; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,0,0,,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2018; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,0,0,37.85,,AMR_Annual_Report_2021.pdf,64,stratified by Total; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,0,0,34.14,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2019; derived from ratio
+2021,Enterobacter,Cefotaxime,,national,India,annual,2021,,,27.49,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2020; derived from ratio
+2021,Enterobacter,Ceftazidime,,national,India,annual,2021,214,55,62.57,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 3; derived from ratio
+2021,Enterobacter,Ceftazidime,,national,India,annual,2021,1093,310,65.98,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2016; derived from ratio
+2021,Enterobacter,Ceftazidime,,national,India,annual,2021,1423,448,73.08,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2017; derived from ratio
+2021,Enterobacter,Ceftazidime,,national,India,annual,2021,1590,576,74.16,,AMR_Annual_Report_2021.pdf,64,stratified by Total; derived from ratio
+2021,Enterobacter,Ceftazidime,,national,India,annual,2021,1094,391,71.78,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2019; derived from ratio
+2021,Enterobacter,Ceftazidime,,national,India,annual,2021,290,78,79.17,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2020; derived from ratio
+2021,Enterobacter,Ertapenem,,national,India,annual,2021,216,71,79.45,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 3; derived from ratio
+2021,Enterobacter,Ertapenem,,national,India,annual,2021,1013,363,75.11,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2016; derived from ratio
+2021,Enterobacter,Ertapenem,,national,India,annual,2021,1159,424,70.54,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2017; derived from ratio
+2021,Enterobacter,Ertapenem,,national,India,annual,2021,1305,494,67.21,,AMR_Annual_Report_2021.pdf,64,stratified by Total; derived from ratio
+2021,Enterobacter,Ertapenem,,national,India,annual,2021,823,281,71.95,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2019; derived from ratio
+2021,Enterobacter,Ertapenem,,national,India,annual,2021,251,69,67.97,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2020; derived from ratio
+2021,Enterobacter,Imipenem,,national,India,annual,2021,187,117,69.77,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 3; derived from ratio
+2021,Enterobacter,Imipenem,,national,India,annual,2021,929,613,69.93,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2016; derived from ratio
+2021,Enterobacter,Imipenem,,national,India,annual,2021,1170,855,71.06,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2017; derived from ratio
+2021,Enterobacter,Imipenem,,national,India,annual,2021,1281,950,75.23,,AMR_Annual_Report_2021.pdf,64,stratified by Total; derived from ratio
+2021,Enterobacter,Imipenem,,national,India,annual,2021,783,562,75.81,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2019; derived from ratio
+2021,Enterobacter,Imipenem,,national,India,annual,2021,216,171,69.31,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2020; derived from ratio
+2021,Enterobacter,Meropenem,,national,India,annual,2021,219,174,72.02,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 3; derived from ratio
+2021,Enterobacter,Meropenem,,national,India,annual,2021,1133,851,69.31,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2016; derived from ratio
+2021,Enterobacter,Meropenem,,national,India,annual,2021,1575,1111,71.18,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2017; derived from ratio
+2021,Enterobacter,Meropenem,,national,India,annual,2021,1662,1117,73.59,,AMR_Annual_Report_2021.pdf,64,stratified by Total; derived from ratio
+2021,Enterobacter,Meropenem,,national,India,annual,2021,1148,826,75.84,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2019; derived from ratio
+2021,Enterobacter,Meropenem,,national,India,annual,2021,281,191,71.97,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2020; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,215,150,69.77,,AMR_Annual_Report_2021.pdf,64,stratified by Unnamed: 3; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,1051,735,46.01,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2016; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,1503,1068,53.12,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2017; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,,,61.14,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2018; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,1990,1497,75.23,,AMR_Annual_Report_2021.pdf,64,stratified by Total; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,1211,918,62.47,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2019; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,378,262,64.72,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2020; derived from ratio
+2021,Enterobacter,Amikacin,,national,India,annual,2021,,,69.49,,AMR_Annual_Report_2021.pdf,64,stratified by Year-2021; derived from ratio
+2021,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2021,,,21.4,,AMR_Annual_Report_2021.pdf,83,stratified by OPD
+2021,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2021,,,13.1,,AMR_Annual_Report_2021.pdf,83,stratified by Ward
+2021,Acinetobacter baumannii,Piperacillin-tazobactam,,national,India,annual,2021,,,6.1,,AMR_Annual_Report_2021.pdf,83,stratified by ICU
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,1281,239,16.95,,AMR_Annual_Report_2021.pdf,83,stratified by OPD; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,5658,601,10.38,,AMR_Annual_Report_2021.pdf,83,stratified by Ward; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,5047,246,4.65,,AMR_Annual_Report_2021.pdf,83,stratified by ICU; derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,1133,192,22.54,,AMR_Annual_Report_2021.pdf,83,stratified by OPD; derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,4661,484,14.94,,AMR_Annual_Report_2021.pdf,83,stratified by Ward; derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,4601,214,6.3,,AMR_Annual_Report_2021.pdf,83,stratified by ICU; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,,,24.73,,AMR_Annual_Report_2021.pdf,83,stratified by OPD; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,,,15.08,,AMR_Annual_Report_2021.pdf,83,stratified by Ward; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,,,6.7,,AMR_Annual_Report_2021.pdf,83,stratified by ICU
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,1260,284,92.64,,AMR_Annual_Report_2021.pdf,83,stratified by OPD; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,5648,844,96.86,,AMR_Annual_Report_2021.pdf,83,stratified by Ward; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,,,95,,AMR_Annual_Report_2021.pdf,83,stratified by ICU
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,1274,315,28.05,,AMR_Annual_Report_2021.pdf,83,stratified by OPD; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,5711,861,20.97,,AMR_Annual_Report_2021.pdf,83,stratified by Ward; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,,,6.7,,AMR_Annual_Report_2021.pdf,83,stratified by ICU
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,421,390,28,,AMR_Annual_Report_2021.pdf,83,stratified by OPD; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,2292,2220,21,,AMR_Annual_Report_2021.pdf,83,stratified by Ward; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,,,12.1,,AMR_Annual_Report_2021.pdf,83,stratified by ICU
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,,,22.1,,AMR_Annual_Report_2021.pdf,83,stratified by OPD
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,,,16.7,,AMR_Annual_Report_2021.pdf,83,stratified by Ward
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,,,8.6,,AMR_Annual_Report_2021.pdf,83,stratified by ICU
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,,,8.8,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,,,8.1,,AMR_Annual_Report_2021.pdf,84,stratified by Deep
+2021,Acinetobacter baumannii,Cefepime,CSF,national,India,annual,2021,,,14.1,,AMR_Annual_Report_2021.pdf,84,
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,,,18.7,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,1735,149,8.6,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial; derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,510,40,7.8,,AMR_Annual_Report_2021.pdf,84,stratified by Deep; derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,CSF,national,India,annual,2021,186,27,14.5,,AMR_Annual_Report_2021.pdf,84,derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,273,49,17.9,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,1904,253,13.3,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,737,85,11.5,,AMR_Annual_Report_2021.pdf,84,stratified by Deep; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,CSF,national,India,annual,2021,242,40,16.5,,AMR_Annual_Report_2021.pdf,84,derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,398,97,24.4,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,1905,262,13.8,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,737,83,11.3,,AMR_Annual_Report_2021.pdf,84,stratified by Deep; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,CSF,national,India,annual,2021,250,39,15.6,,AMR_Annual_Report_2021.pdf,84,derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,428,116,27.1,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,574,557,97,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,481,454,94.4,,AMR_Annual_Report_2021.pdf,84,stratified by Deep; derived from ratio
+2021,Acinetobacter baumannii,Colistin,CSF,national,India,annual,2021,92,82,89.1,,AMR_Annual_Report_2021.pdf,84,derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,110,110,100,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,1772,319,18,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,615,116,18.9,,AMR_Annual_Report_2021.pdf,84,stratified by Deep; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,CSF,national,India,annual,2021,181,42,23.2,,AMR_Annual_Report_2021.pdf,84,derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,361,109,30.2,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,1645,259,15.7,,AMR_Annual_Report_2021.pdf,84,stratified by Superficial; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,464,67,14.4,,AMR_Annual_Report_2021.pdf,84,stratified by Deep; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,CSF,national,India,annual,2021,185,36,19.5,,AMR_Annual_Report_2021.pdf,84,derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,327,72,22,,AMR_Annual_Report_2021.pdf,84,stratified by Unnamed: 0; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,3300,368,11.2,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,4457,587,13.2,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,8271,1040,12.6,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,6571,587,8.9,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020; derived from ratio
+2021,Acinetobacter baumannii,Cefepime,,national,India,annual,2021,11986,1086,9.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021; derived from ratio
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,,,11.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,,,13.8,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,,,12.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,,,8.5,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020
+2021,Acinetobacter baumannii,Ceftazidime,,national,India,annual,2021,,,8.6,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,3346,501,15,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,4517,818,18.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,7272,1098,15.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,6702,744,11.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020; derived from ratio
+2021,Acinetobacter baumannii,Imipenem,,national,India,annual,2021,11934,1445,12.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,3287,615,18.7,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,4178,953,22.8,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,8399,1742,20.7,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,6747,779,11.5,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020; derived from ratio
+2021,Acinetobacter baumannii,Meropenem,,national,India,annual,2021,12083,1516,12.5,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,31,28,90.3,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,38,36,94.7,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,108,103,95.4,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,94,91,96.8,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020; derived from ratio
+2021,Acinetobacter baumannii,Colistin,,national,India,annual,2021,4758,4553,95.7,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,3312,638,19.3,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,3795,877,23.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,7016,1429,20.4,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,5863,1014,17.3,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020; derived from ratio
+2021,Acinetobacter baumannii,Amikacin,,national,India,annual,2021,10734,1925,17.9,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,3040,886,29.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2017; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,4047,959,23.7,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2018; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,7841,1500,19.1,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2019; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,6181,825,13.3,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2020; derived from ratio
+2021,Acinetobacter baumannii,Levofloxacin,,national,India,annual,2021,9919,1382,13.9,,AMR_Annual_Report_2021.pdf,84,stratified by Year -2021; derived from ratio
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,64.7,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,72.2,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,64.5,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,55.5,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2021,,,62.7,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2021,,,70.8,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2021,,,61.7,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2021,,,54.9,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,65,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,71.6,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,66.4,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,52.2,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2021,,,67.2,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2021,,,76.1,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2021,,,67.6,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2021,,,54.9,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,96.9,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,96.5,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,97.6,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,95.3,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,69.6,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,75.2,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,70.1,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,61.3,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,63.5,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,68.4,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,63.7,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,56.3,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,60.3,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,65.3,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,59.7,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,55.2,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,57.9,,AMR_Annual_Report_2021.pdf,86,stratified by Total
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,62.3,,AMR_Annual_Report_2021.pdf,86,stratified by OPD
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,58.8,,AMR_Annual_Report_2021.pdf,86,stratified by Ward
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,49.6,,AMR_Annual_Report_2021.pdf,86,stratified by ICU
+2021,Pseudomonas aeruginosa,Piperacillin-tazobactam,blood,national,India,annual,2021,1236,903,73.1,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2021,3206,2313,72.1,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Piperacillin-tazobactam,,national,India,annual,2021,2888,2060,71.3,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Piperacillin-tazobactam,CSF,national,India,annual,2021,105,47,44.8,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Piperacillin-tazobactam,urine,national,India,annual,2021,1311,677,51.6,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Cefepime,blood,national,India,annual,2021,,,67.3,,AMR_Annual_Report_2021.pdf,87,
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,69.1,,AMR_Annual_Report_2021.pdf,87,stratified by LRT
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,66,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep
+2021,Pseudomonas aeruginosa,Cefepime,CSF,national,India,annual,2021,,,36.7,,AMR_Annual_Report_2021.pdf,87,
+2021,Pseudomonas aeruginosa,Cefepime,urine,national,India,annual,2021,,,46.8,,AMR_Annual_Report_2021.pdf,87,
+2021,Pseudomonas aeruginosa,Ceftazidime,blood,national,India,annual,2021,1272,833,65.5,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2021,3250,2205,67.8,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Ceftazidime,,national,India,annual,2021,2952,1888,64,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Ceftazidime,CSF,national,India,annual,2021,107,39,36.4,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Ceftazidime,urine,national,India,annual,2021,1279,585,45.7,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Imipenem,blood,national,India,annual,2021,,,64.5,,AMR_Annual_Report_2021.pdf,87,
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,66.7,,AMR_Annual_Report_2021.pdf,87,stratified by LRT
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,71,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep
+2021,Pseudomonas aeruginosa,Imipenem,CSF,national,India,annual,2021,103,31,30.10,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Imipenem,urine,national,India,annual,2021,1336,687,51.42,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Meropenem,blood,national,India,annual,2021,1271,845,66.5,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2021,3200,2250,70.3,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Meropenem,,national,India,annual,2021,3004,2157,71.8,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Meropenem,CSF,national,India,annual,2021,108,33,30.6,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Meropenem,urine,national,India,annual,2021,1363,730,53.6,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Colistin,blood,national,India,annual,2021,311,302,97.1,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,444,434,97.7,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,570,556,97.5,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Colistin,CSF,national,India,annual,2021,29,29,100,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Colistin,urine,national,India,annual,2021,313,303,96.8,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Amikacin,blood,national,India,annual,2021,1325,944,71.2,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,3280,2489,75.9,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,3047,2127,69.8,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Amikacin,CSF,national,India,annual,2021,96,35,36.5,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Amikacin,urine,national,India,annual,2021,1383,754,54.5,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Gentamicin,blood,national,India,annual,2021,962,604,62.8,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,2025,1395,68.9,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,2161,1398,64.7,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Gentamicin,CSF,national,India,annual,2021,84,22,26.2,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Gentamicin,urine,national,India,annual,2021,1219,617,50.6,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Ciprofloxacin,blood,national,India,annual,2021,1110,708,63.8,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,2561,1677,65.5,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,2808,1782,63.5,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Ciprofloxacin,CSF,national,India,annual,2021,94,27,28.7,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Ciprofloxacin,urine,national,India,annual,2021,1316,587,44.6,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Levofloxacin,blood,national,India,annual,2021,1130,625,55.3,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,3023,1981,65.5,,AMR_Annual_Report_2021.pdf,87,stratified by LRT; derived from ratio
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,2719,1660,61.1,,AMR_Annual_Report_2021.pdf,87,stratified by Superficial Deep; derived from ratio
+2021,Pseudomonas aeruginosa,Levofloxacin,CSF,national,India,annual,2021,102,37,36.3,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Levofloxacin,urine,national,India,annual,2021,1182,463,39.2,,AMR_Annual_Report_2021.pdf,87,derived from ratio
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,68.9,68.1,,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2016 Year-2017; counts inferred
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,63.5,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,63.6,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,61.1,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Cefepime,,national,India,annual,2021,,,64.7,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,65.4,60.3,,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2016 Year-2017; counts inferred
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,67.2,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,62.8,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,62.7,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Imipenem,,national,India,annual,2021,,,65,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,68.7,67.1,,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2016 Year-2017; counts inferred
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,91.4,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,93,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,95.3,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Colistin,,national,India,annual,2021,,,96.9,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,68.8,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,67.6,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,68.3,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Amikacin,,national,India,annual,2021,,,69.6,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,68.9,67.3,,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2016 Year-2017; counts inferred
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,63.1,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,62,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,60.7,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Gentamicin,,national,India,annual,2021,,,63.5,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,67.7,60.5,,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2016 Year-2017; counts inferred
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,60,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,57.4,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,57.6,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Ciprofloxacin,,national,India,annual,2021,,,60.3,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,57.8,51.8,,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2016 Year-2017; counts inferred
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,58.3,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2018
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,56.3,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2019
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,55.9,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2020
+2021,Pseudomonas aeruginosa,Levofloxacin,,national,India,annual,2021,,,57.9,,AMR_Annual_Report_2021.pdf,88,stratified by Year-2021
+2021,,Ceftazidime,,national,India,annual,2021,84,42,97.02,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 0; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,11,7,96.63,,AMR_Annual_Report_2021.pdf,89,stratified by Total; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,33,16,97.73,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 1; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,40,19,96.05,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 2; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,764,694,88.10,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 0; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,91,85,90.11,,AMR_Annual_Report_2021.pdf,89,stratified by Total; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,412,375,88.89,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 1; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,261,234,86.15,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 2; derived from ratio
+2021,,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,765,674,100.00,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 0; derived from ratio
+2021,,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,91,82,100.00,,AMR_Annual_Report_2021.pdf,89,stratified by Total; derived from ratio
+2021,,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,414,368,88.89,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 1; derived from ratio
+2021,,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,260,224,100.00,,AMR_Annual_Report_2021.pdf,89,stratified by Unnamed: 2; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,,,75.9,,AMR_Annual_Report_2021.pdf,92,stratified by Total
+2021,,Ceftazidime,,national,India,annual,2021,,,88.9,,AMR_Annual_Report_2021.pdf,92,stratified by OPD
+2021,,Ceftazidime,,national,India,annual,2021,,,75,,AMR_Annual_Report_2021.pdf,92,stratified by Ward
+2021,,Ceftazidime,,national,India,annual,2021,,,74,,AMR_Annual_Report_2021.pdf,92,stratified by ICU
+2021,,Meropenem,,national,India,annual,2021,,,82.6,,AMR_Annual_Report_2021.pdf,92,stratified by Total
+2021,,Meropenem,,national,India,annual,2021,,,76.9,,AMR_Annual_Report_2021.pdf,92,stratified by OPD
+2021,,Meropenem,,national,India,annual,2021,,,77.8,,AMR_Annual_Report_2021.pdf,92,stratified by Ward
+2021,,Meropenem,,national,India,annual,2021,,,85.5,,AMR_Annual_Report_2021.pdf,92,stratified by ICU
+2021,,Levofloxacin,,national,India,annual,2021,,,54.4,,AMR_Annual_Report_2021.pdf,92,stratified by Total
+2021,,Levofloxacin,,national,India,annual,2021,,,91.7,,AMR_Annual_Report_2021.pdf,92,stratified by OPD
+2021,,Levofloxacin,,national,India,annual,2021,,,36,,AMR_Annual_Report_2021.pdf,92,stratified by Ward
+2021,,Levofloxacin,,national,India,annual,2021,,,64.6,,AMR_Annual_Report_2021.pdf,92,stratified by ICU
+2021,,Ceftazidime,,national,India,annual,2021,,,75.9,,AMR_Annual_Report_2021.pdf,92,stratified by All
+2021,,Ceftazidime,blood,national,India,annual,2021,,,72.1,,AMR_Annual_Report_2021.pdf,92,
+2021,,Meropenem,,national,India,annual,2021,,,82.6,,AMR_Annual_Report_2021.pdf,92,stratified by All
+2021,,Meropenem,blood,national,India,annual,2021,,,86,,AMR_Annual_Report_2021.pdf,92,
+2021,,Levofloxacin,,national,India,annual,2021,,,54.4,,AMR_Annual_Report_2021.pdf,92,stratified by All
+2021,,Levofloxacin,blood,national,India,annual,2021,,,61.4,,AMR_Annual_Report_2021.pdf,92,
+2021,,Chloramphenicol,,national,India,annual,2021,,,82.5,,AMR_Annual_Report_2021.pdf,92,stratified by All
+2021,,Chloramphenicol,blood,national,India,annual,2021,,,86,,AMR_Annual_Report_2021.pdf,92,derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,101,73,74.77,,AMR_Annual_Report_2021.pdf,93,stratified by Total; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,192,137,81.87,,AMR_Annual_Report_2021.pdf,93,stratified by Unnamed: 1; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,178,156,88.95,,AMR_Annual_Report_2021.pdf,93,stratified by Year-2017; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,198,172,83.84,,AMR_Annual_Report_2021.pdf,93,stratified by Total; derived from ratio
+2021,,Ceftazidime,,national,India,annual,2021,237,180,82.57,,AMR_Annual_Report_2021.pdf,93,stratified by Year-2018; derived from ratio
+2021,,Meropenem,,national,India,annual,2021,111,83,85.58,,AMR_Annual_Report_2021.pdf,93,stratified by Total; derived from ratio
+2021,,Meropenem,,national,India,annual,2021,171,140,78.92,,AMR_Annual_Report_2021.pdf,93,stratified by Unnamed: 1; derived from ratio
+2021,,Meropenem,,national,India,annual,2021,181,161,76.44,,AMR_Annual_Report_2021.pdf,93,stratified by Year-2017; derived from ratio
+2021,,Meropenem,,national,India,annual,2021,198,166,85.34,,AMR_Annual_Report_2021.pdf,93,stratified by Total; derived from ratio
+2021,,Meropenem,,national,India,annual,2021,241,199,84.89,,AMR_Annual_Report_2021.pdf,93,stratified by Year-2018; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,13,4,77.06,,AMR_Annual_Report_2021.pdf,93,stratified by Total; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,66,34,93.23,,AMR_Annual_Report_2021.pdf,93,stratified by Unnamed: 1; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,124,70,92.66,,AMR_Annual_Report_2021.pdf,93,stratified by Year-2017; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,125,81,87.00,,AMR_Annual_Report_2021.pdf,93,stratified by Total; derived from ratio
+2021,,Levofloxacin,,national,India,annual,2021,90,49,82.48,,AMR_Annual_Report_2021.pdf,93,stratified by Year-2018; derived from ratio
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,3685,2440,66.2,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,2399,2399,100.00,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,57,11,19.3,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,4293,229,5.3,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,2131,203,9.53,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,1994,138,6.9,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,6204,6203,100,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,4010,4010,100.00,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,1376,1374,99.8,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,2131,2113,99.2,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,1112,1102,99.10,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,354,344,96.9,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,8341,1455,17.4,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,4971,1112,22.37,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,2209,778,35.2,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,8579,6334,73.8,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,5137,4057,78.98,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,2625,1363,51.9,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,8236,8233,100,,AMR_Annual_Report_2021.pdf,100,stratified by S. aureus; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,4839,4838,99.98,,AMR_Annual_Report_2021.pdf,100,stratified by All Specimens; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,2613,2600,99.5,,AMR_Annual_Report_2021.pdf,100,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,480,18,3.75,,AMR_Annual_Report_2021.pdf,101,stratified by MRSA; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,57,11,19.3,,AMR_Annual_Report_2021.pdf,101,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,32,5,15.6,,AMR_Annual_Report_2021.pdf,101,stratified by CoNS; derived from ratio
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,482,28,5.8,,AMR_Annual_Report_2021.pdf,101,stratified by Staphylococcus aureus; derived from ratio
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,676,5,0.7,,AMR_Annual_Report_2021.pdf,101,stratified by MRSA; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,62,6203,10004.84,,AMR_Annual_Report_2021.pdf,101,stratified by Staphylococcus aureus; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,4,4010,100,,AMR_Annual_Report_2021.pdf,101,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,1,1567,156700.00,,AMR_Annual_Report_2021.pdf,101,stratified by MSSA; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,43,433,100,,AMR_Annual_Report_2021.pdf,101,stratified by ICU; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,2,2153,100,,AMR_Annual_Report_2021.pdf,101,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,74,746,1008.11,,AMR_Annual_Report_2021.pdf,101,stratified by MRSA; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,191,100,,AMR_Annual_Report_2021.pdf,101,stratified by ICU; count only
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,1,1373,99.8,,AMR_Annual_Report_2021.pdf,101,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,841,334,39.71,,AMR_Annual_Report_2021.pdf,101,stratified by CoNS; derived from ratio; counts inferred
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,198,98.5,,AMR_Annual_Report_2021.pdf,101,stratified by Unnamed: 6; count only
+2021,,Tigecycline,,national,India,annual,2021,72,70,97.2,,AMR_Annual_Report_2021.pdf,102,stratified by Unnamed: 1; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,85,6334,7451.76,,AMR_Annual_Report_2021.pdf,102,stratified by 2113/21 908/91; derived from ratio; counts inferred
+2021,,Clindamycin,,national,India,annual,2021,4,3247,72.4,,AMR_Annual_Report_2021.pdf,102,stratified by 1072/1; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,10,703,68.9,,AMR_Annual_Report_2021.pdf,102,stratified by 133/13; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,5,4057,79,,AMR_Annual_Report_2021.pdf,102,stratified by 1102/1; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,1,1584,81.9,,AMR_Annual_Report_2021.pdf,102,stratified by 517/52; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,2,1980,77.5,,AMR_Annual_Report_2021.pdf,102,stratified by 515/51; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,64,493,76.3,,AMR_Annual_Report_2021.pdf,102,stratified by Unnamed: 1; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,3,2228,66.3,,AMR_Annual_Report_2021.pdf,102,stratified by 990/99; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,11,780,70.3,,AMR_Annual_Report_2021.pdf,102,stratified by 383/38; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,1,1245,65.8,,AMR_Annual_Report_2021.pdf,102,stratified by 547/55; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,,203,56.4,,AMR_Annual_Report_2021.pdf,102,stratified by 60/6; count only
+2021,,Clindamycin,,national,India,annual,2021,2,1363,51.9,,AMR_Annual_Report_2021.pdf,102,stratified by 344/; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,,341,56.5,,AMR_Annual_Report_2021.pdf,102,stratified by 93/9; count only
+2021,,Clindamycin,,national,India,annual,2021,14,784,52.7,,AMR_Annual_Report_2021.pdf,102,stratified by 180/; derived from ratio
+2021,,Clindamycin,,national,India,annual,2021,,238,44.7,,AMR_Annual_Report_2021.pdf,102,stratified by 71/7; count only
+2021,,Linezolid,,national,India,annual,2021,82,8233,36,,AMR_Annual_Report_2021.pdf,102,stratified by 2113/21 908/91; derived from ratio
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,,,71.6,,AMR_Annual_Report_2021.pdf,106,stratified by Year-
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,,,71.7,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,,,55.5,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,,,60.4,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,,,61,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Oxacillin,,national,India,annual,2021,,,66.2,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,,,8.1,,AMR_Annual_Report_2021.pdf,106,stratified by Year-
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,,,7.6,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,,,6.1,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,,,6.5,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,,,7,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Penicillin,,national,India,annual,2021,,,5.3,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Year-
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,,,90.7,,AMR_Annual_Report_2021.pdf,106,stratified by Year-
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,,,99.6,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Tigecycline,,national,India,annual,2021,,,99.2,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,,,22.8,,AMR_Annual_Report_2021.pdf,106,stratified by Year-
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,,,23.3,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,,,18.5,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,,,17.8,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,,,18.8,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Ciprofloxacin,,national,India,annual,2021,,,17.4,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,,,79.2,,AMR_Annual_Report_2021.pdf,106,stratified by Year-
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,,,77.4,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,,,76.4,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,,,76.4,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,,,76.3,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Clindamycin,,national,India,annual,2021,,,73.8,,AMR_Annual_Report_2021.pdf,106,stratified by Total
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,863,860,99.7,,AMR_Annual_Report_2021.pdf,106,stratified by Year-; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,5445,5424,99.6,,AMR_Annual_Report_2021.pdf,106,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,8148,8054,98.8,,AMR_Annual_Report_2021.pdf,106,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,11547,11461,99.3,,AMR_Annual_Report_2021.pdf,106,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,5877,5846,99.5,,AMR_Annual_Report_2021.pdf,106,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,8236,8233,100,,AMR_Annual_Report_2021.pdf,106,stratified by Total; derived from ratio
+2021,Staph,Oxacillin,,national,India,annual,2021,,,72.1,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Oxacillin,,national,India,annual,2021,,,6.4,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Oxacillin,,national,India,annual,2021,,,20,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Penicillin,,national,India,annual,2021,,,5.4,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Penicillin,,national,India,annual,2021,,,10.7,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Penicillin,,national,India,annual,2021,,,1.1,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Penicillin,,national,India,annual,2021,,,7.4,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Vancomycin,,national,India,annual,2021,,,99.7,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Tigecycline,,national,India,annual,2021,,,99.3,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Tigecycline,,national,India,annual,2021,,,98.8,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Tigecycline,,national,India,annual,2021,,,96.4,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,23.7,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,27.5,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,18.8,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,32.8,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Clindamycin,,national,India,annual,2021,,,72.2,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Clindamycin,,national,India,annual,2021,,,78.3,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Clindamycin,,national,India,annual,2021,,,64.1,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Clindamycin,,national,India,annual,2021,,,49.8,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Linezolid,,national,India,annual,2021,,,99.9,,AMR_Annual_Report_2021.pdf,107,stratified by S. aureus
+2021,Staph,Linezolid,,national,India,annual,2021,,,99.9,,AMR_Annual_Report_2021.pdf,107,stratified by MSSA
+2021,Staph,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,107,stratified by MRSA
+2021,Staph,Linezolid,,national,India,annual,2021,,,99.4,,AMR_Annual_Report_2021.pdf,107,stratified by CoNS
+2021,Staph,Oxacillin,,national,India,annual,2021,,,59.9,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Oxacillin,,national,India,annual,2021,1.3,100,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Oxacillin,,national,India,annual,2021,,,34.3,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Penicillin,,national,India,annual,2021,,,4.9,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Penicillin,,national,India,annual,2021,3.4,100,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Penicillin,,national,India,annual,2021,,,5.1,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Vancomycin,,national,India,annual,2021,1.4,7.8,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Tigecycline,,national,India,annual,2021,,,99,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Tigecycline,,national,India,annual,2021,84.9,92.2,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Tigecycline,,national,India,annual,2021,,,97.1,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,17.3,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,99,99,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,41.9,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Clindamycin,,national,India,annual,2021,,,81.3,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Clindamycin,,national,India,annual,2021,7.2,23.6,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Clindamycin,,national,India,annual,2021,,,61.4,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,108,stratified by S. aureus
+2021,Staph,Linezolid,,national,India,annual,2021,63.5,72.2,,,AMR_Annual_Report_2021.pdf,108,stratified by Superficial Infection; counts inferred
+2021,Staph,Linezolid,,national,India,annual,2021,,,99.7,,AMR_Annual_Report_2021.pdf,108,stratified by CoNS
+2021,Staph,Oxacillin,,national,India,annual,2021,,,72.5,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Oxacillin,,national,India,annual,2021,,,0.7,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Oxacillin,,national,India,annual,2021,,,25.6,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Staph,Penicillin,,national,India,annual,2021,,,6.9,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Penicillin,,national,India,annual,2021,,,13.6,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Penicillin,,national,India,annual,2021,,,1.2,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Penicillin,,national,India,annual,2021,,,8.5,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Staph,Tigecycline,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Tigecycline,,national,India,annual,2021,,,99,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Tigecycline,,national,India,annual,2021,,,53.1,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,10.8,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,13,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,7,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Ciprofloxacin,,national,India,annual,2021,,,36.2,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Staph,Clindamycin,,national,India,annual,2021,,,61.6,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Clindamycin,,national,India,annual,2021,,,63.2,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Clindamycin,,national,India,annual,2021,,,58.8,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Clindamycin,,national,India,annual,2021,,,46,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Staph,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by S. aureus
+2021,Staph,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by MSSA
+2021,Staph,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by Deep Infection
+2021,Staph,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,109,stratified by CoNS
+2021,Mssa,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Oxacillin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mssa,Penicillin,,national,India,annual,2021,,,10.6,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Penicillin,,national,India,annual,2021,,,10.4,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Penicillin,,national,India,annual,2021,,,10.5,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Penicillin,,national,India,annual,2021,,,11,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Penicillin,,national,India,annual,2021,,,12,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Penicillin,,national,India,annual,2021,,,9.5,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mssa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mssa,Tigecycline,,national,India,annual,2021,,,94.8,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Tigecycline,,national,India,annual,2021,,,99.3,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Tigecycline,,national,India,annual,2021,,,99.7,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Tigecycline,,national,India,annual,2021,,,99.1,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mssa,Ciprofloxacin,,national,India,annual,2021,,,27.6,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Ciprofloxacin,,national,India,annual,2021,,,29.8,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Ciprofloxacin,,national,India,annual,2021,,,24.2,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Ciprofloxacin,,national,India,annual,2021,,,24.6,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Ciprofloxacin,,national,India,annual,2021,,,26.2,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Ciprofloxacin,,national,India,annual,2021,,,22.4,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mssa,Clindamycin,,national,India,annual,2021,,,84.9,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Clindamycin,,national,India,annual,2021,,,86.3,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Clindamycin,,national,India,annual,2021,,,86.5,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Clindamycin,,national,India,annual,2021,,,85.3,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Clindamycin,,national,India,annual,2021,,,85.1,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Clindamycin,,national,India,annual,2021,,,79,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mssa,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2016
+2021,Mssa,Linezolid,,national,India,annual,2021,,,99.8,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2017
+2021,Mssa,Linezolid,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2018
+2021,Mssa,Linezolid,,national,India,annual,2021,,,99.8,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2019
+2021,Mssa,Linezolid,,national,India,annual,2021,,,99.8,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2020
+2021,Mssa,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,110,stratified by Year-2021
+2021,Mrsa,Oxacillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Oxacillin,,national,India,annual,2021,,,6.1,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Oxacillin,,national,India,annual,2021,,,3.1,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Oxacillin,,national,India,annual,2021,,,5.4,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Oxacillin,,national,India,annual,2021,,,5.2,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Oxacillin,,national,India,annual,2021,,,3.2,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Mrsa,Penicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Penicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Penicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Penicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Penicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Penicillin,,national,India,annual,2021,,,1.1,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Mrsa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Mrsa,Tigecycline,,national,India,annual,2021,,,77.9,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Tigecycline,,national,India,annual,2021,,,98.9,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Tigecycline,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Tigecycline,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Tigecycline,,national,India,annual,2021,,,99.2,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Mrsa,Ciprofloxacin,,national,India,annual,2021,,,10.1,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Ciprofloxacin,,national,India,annual,2021,,,9.6,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Ciprofloxacin,,national,India,annual,2021,,,10,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Ciprofloxacin,,national,India,annual,2021,,,8.5,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Ciprofloxacin,,national,India,annual,2021,,,8.4,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Ciprofloxacin,,national,India,annual,2021,,,10.1,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Mrsa,Clindamycin,,national,India,annual,2021,,,64.5,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Clindamycin,,national,India,annual,2021,,,59.2,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Clindamycin,,national,India,annual,2021,,,61.8,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Clindamycin,,national,India,annual,2021,,,64.4,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Clindamycin,,national,India,annual,2021,,,64,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Clindamycin,,national,India,annual,2021,,,66.3,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Mrsa,Linezolid,,national,India,annual,2021,,,98.7,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2016
+2021,Mrsa,Linezolid,,national,India,annual,2021,,,99.2,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2017
+2021,Mrsa,Linezolid,,national,India,annual,2021,,,97.9,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2018
+2021,Mrsa,Linezolid,,national,India,annual,2021,,,98.7,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2019
+2021,Mrsa,Linezolid,,national,India,annual,2021,,,99,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2020
+2021,Mrsa,Linezolid,,national,India,annual,2021,,,99.9,,AMR_Annual_Report_2021.pdf,111,stratified by Year-2021
+2021,Cons,Penicillin,,national,India,annual,2021,751,34,4.5,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,248,22,8.9,,AMR_Annual_Report_2021.pdf,112,stratified by Staphylococcu; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,502,26,5.18,,AMR_Annual_Report_2021.pdf,112,stratified by All Specimens; derived from ratio; counts inferred
+2021,Cons,Penicillin,,national,India,annual,2021,12,4,33.33,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,563,563,100,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,114,113,99.1,,AMR_Annual_Report_2021.pdf,112,stratified by Staphylococcu; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,410,408,99.51,,AMR_Annual_Report_2021.pdf,112,stratified by All Specimens; derived from ratio; counts inferred
+2021,Cons,Vancomycin,,national,India,annual,2021,32,32,100,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,126,119,93.7,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,23,23,100,,AMR_Annual_Report_2021.pdf,112,stratified by Staphylococcu; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,124,122,98.39,,AMR_Annual_Report_2021.pdf,112,stratified by All Specimens; derived from ratio; counts inferred
+2021,Cons,Tigecycline,,national,India,annual,2021,23,23,100,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,,,18.2,,AMR_Annual_Report_2021.pdf,112,stratified by S.
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,,,44.1,,AMR_Annual_Report_2021.pdf,112,stratified by Staphylococcu
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,65.1,73.4,,,AMR_Annual_Report_2021.pdf,112,stratified by All Specimens; counts inferred
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,,,94.1,,AMR_Annual_Report_2021.pdf,112,stratified by S.
+2021,Cons,Clindamycin,,national,India,annual,2021,,,36,,AMR_Annual_Report_2021.pdf,112,stratified by S.
+2021,Cons,Clindamycin,,national,India,annual,2021,,,56.2,,AMR_Annual_Report_2021.pdf,112,stratified by Staphylococcu
+2021,Cons,Clindamycin,,national,India,annual,2021,37.3,46.3,,,AMR_Annual_Report_2021.pdf,112,stratified by All Specimens; counts inferred
+2021,Cons,Clindamycin,,national,India,annual,2021,,,58.8,,AMR_Annual_Report_2021.pdf,112,stratified by S.
+2021,Cons,Linezolid,,national,India,annual,2021,823,814,98.9,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,657,656,99.8,,AMR_Annual_Report_2021.pdf,112,stratified by Staphylococcu; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,585,583,99.66,,AMR_Annual_Report_2021.pdf,112,stratified by All Specimens; derived from ratio; counts inferred
+2021,Cons,Linezolid,,national,India,annual,2021,34,34,100,,AMR_Annual_Report_2021.pdf,112,stratified by S.; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,224,58,25.9,,AMR_Annual_Report_2021.pdf,113,stratified by Year-; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,1227,223,18.2,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,2021,185,9.2,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,2601,268,10.3,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,1391,134,9.6,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Penicillin,,national,India,annual,2021,1995,138,6.9,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,86,86,100,,AMR_Annual_Report_2021.pdf,113,stratified by Year-; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,718,718,100,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,1679,1619,96.4,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,1691,1681,99.4,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,890,890,100,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,1377,1374,99.8,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,167,165,98.8,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,441,434,98.4,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,292,287,98.3,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,117,116,99.1,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Tigecycline,,national,India,annual,2021,355,344,96.9,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,335,159,47.5,,AMR_Annual_Report_2021.pdf,113,stratified by Year-; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,2236,986,44.1,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,3015,1145,38,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,2798,1178,42.1,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,1597,563,35.3,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Ciprofloxacin,,national,India,annual,2021,2210,778,35.2,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Clindamycin,,national,India,annual,2021,488,297,60.9,,AMR_Annual_Report_2021.pdf,113,stratified by Year-; derived from ratio
+2021,Cons,Clindamycin,,national,India,annual,2021,2782,1613,58,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Clindamycin,,national,India,annual,2021,3952,2151,54.4,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Clindamycin,,national,India,annual,2021,3509,2058,58.6,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Clindamycin,,national,India,annual,2021,2005,1057,52.7,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Clindamycin,,national,India,annual,2021,2626,1363,51.9,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,381,375,98.4,,AMR_Annual_Report_2021.pdf,113,stratified by Year-; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,2680,2638,98.4,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,3900,3796,97.3,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,3429,3340,97.4,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,1978,1958,99,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Cons,Linezolid,,national,India,annual,2021,2614,2600,99.5,,AMR_Annual_Report_2021.pdf,113,stratified by Total; derived from ratio
+2021,Enterococcus,Ampicillin,blood,national,India,annual,2021,1424,162,11.38,,AMR_Annual_Report_2021.pdf,116,derived from ratio; counts inferred
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,378,55,14.55,,AMR_Annual_Report_2021.pdf,116,stratified by Superficial Infection; derived from ratio; counts inferred
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,103,11,10.68,,AMR_Annual_Report_2021.pdf,116,stratified by Deep Infection; derived from ratio; counts inferred
+2021,Enterococcus,Ampicillin,CSF,national,India,annual,2021,44,4,9.1,,AMR_Annual_Report_2021.pdf,116,derived from ratio
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,33,23,69.7,,AMR_Annual_Report_2021.pdf,116,stratified by E.; derived from ratio
+2021,Enterococcus,Vancomycin,blood,national,India,annual,2021,1569,1169,74.51,,AMR_Annual_Report_2021.pdf,116,derived from ratio; counts inferred
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,401,331,82.54,,AMR_Annual_Report_2021.pdf,116,stratified by Superficial Infection; derived from ratio; counts inferred
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,102,80,78.43,,AMR_Annual_Report_2021.pdf,116,stratified by Deep Infection; derived from ratio; counts inferred
+2021,Enterococcus,Vancomycin,CSF,national,India,annual,2021,46,25,54.3,,AMR_Annual_Report_2021.pdf,116,derived from ratio
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,34,32,94.1,,AMR_Annual_Report_2021.pdf,116,stratified by E.; derived from ratio
+2021,Enterococcus,Gentamicin,blood,national,India,annual,2021,96.9,76.9,,,AMR_Annual_Report_2021.pdf,116,counts inferred
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,98.7,84.3,,,AMR_Annual_Report_2021.pdf,116,stratified by Superficial Infection; counts inferred
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,98.4,76.7,,,AMR_Annual_Report_2021.pdf,116,stratified by Deep Infection; counts inferred
+2021,Enterococcus,Gentamicin,CSF,national,India,annual,2021,,,52.2,,AMR_Annual_Report_2021.pdf,116,
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,91.4,,AMR_Annual_Report_2021.pdf,116,stratified by E.
+2021,Enterococcus,Linezolid,blood,national,India,annual,2021,1546,1481,95.80,,AMR_Annual_Report_2021.pdf,116,derived from ratio; counts inferred
+2021,Enterococcus,Linezolid,,national,India,annual,2021,400,389,97.25,,AMR_Annual_Report_2021.pdf,116,stratified by Superficial Infection; derived from ratio; counts inferred
+2021,Enterococcus,Linezolid,,national,India,annual,2021,96,90,93.75,,AMR_Annual_Report_2021.pdf,116,stratified by Deep Infection; derived from ratio; counts inferred
+2021,Enterococcus,Linezolid,CSF,national,India,annual,2021,46,46,100,,AMR_Annual_Report_2021.pdf,116,derived from ratio
+2021,Enterococcus,Linezolid,,national,India,annual,2021,35,35,100,,AMR_Annual_Report_2021.pdf,116,stratified by E.; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,733,466,63.6,,AMR_Annual_Report_2021.pdf,117,stratified by Enterococcus faecalis; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,urine,national,India,annual,2021,730,107,14.7,,AMR_Annual_Report_2021.pdf,117,derived from ratio
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,860,823,95.7,,AMR_Annual_Report_2021.pdf,117,stratified by Enterococcus faecalis; derived from ratio
+2021,Enterococcus faecalis,Vancomycin,urine,national,India,annual,2021,803,664,82.7,,AMR_Annual_Report_2021.pdf,117,derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,617,332,53.8,,AMR_Annual_Report_2021.pdf,117,stratified by Enterococcus faecalis; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,urine,national,India,annual,2021,575,208,36.2,,AMR_Annual_Report_2021.pdf,117,derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,633,121,19.1,,AMR_Annual_Report_2021.pdf,117,stratified by Enterococcus faecalis; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,urine,national,India,annual,2021,630,46,7.3,,AMR_Annual_Report_2021.pdf,117,derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,785,778,99.1,,AMR_Annual_Report_2021.pdf,117,stratified by Enterococcus faecalis; derived from ratio
+2021,Enterococcus faecalis,Linezolid,urine,national,India,annual,2021,774,739,95.5,,AMR_Annual_Report_2021.pdf,117,derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,2154,269,12.5,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,273,66,24.18,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,2127,1609,75.6,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,583,451,77.36,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,341,248,72.7,,AMR_Annual_Report_2021.pdf,118,stratified by ICU; derived from ratio
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,2372,1830,77.2,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,301,246,81.73,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,2335,2242,96,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,661,645,97.58,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,349,324,92.8,,AMR_Annual_Report_2021.pdf,118,stratified by ICU; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,1701,612,36,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,201,104,51.74,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,1825,1015,55.6,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,492,305,61.99,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,290,155,53.4,,AMR_Annual_Report_2021.pdf,118,stratified by ICU; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,640,47,7.3,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,96,17,17.71,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,646,126,19.5,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,215,49,22.79,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,45,9,20,,AMR_Annual_Report_2021.pdf,118,stratified by ICU; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,2320,2216,95.5,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,293,281,95.90,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecium; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,2222,2207,99.3,,AMR_Annual_Report_2021.pdf,118,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,599,595,99.33,,AMR_Annual_Report_2021.pdf,118,stratified by Enterococcus faecalis; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,315,314,99.7,,AMR_Annual_Report_2021.pdf,118,stratified by ICU; derived from ratio
+2021,Enterococcus faecium,Ampicillin,,national,India,annual,2021,178,56,31.5,,AMR_Annual_Report_2021.pdf,119,stratified by Year-; derived from ratio
+2021,Enterococcus faecium,Ampicillin,,national,India,annual,2021,860,172,20,,AMR_Annual_Report_2021.pdf,119,stratified by Year-.1; derived from ratio
+2021,Enterococcus faecium,Ampicillin,,national,India,annual,2021,1213,214,17.6,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 1; derived from ratio
+2021,Enterococcus faecium,Ampicillin,,national,India,annual,2021,2290,414,18.1,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 2; derived from ratio
+2021,Enterococcus faecium,Ampicillin,,national,India,annual,2021,1810,200,11,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 3; derived from ratio
+2021,Enterococcus faecium,Ampicillin,,national,India,annual,2021,2154,269,12.5,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 4; derived from ratio
+2021,Enterococcus faecium,Vancomycin,,national,India,annual,2021,178,156,87.6,,AMR_Annual_Report_2021.pdf,119,stratified by Year-; derived from ratio
+2021,Enterococcus faecium,Vancomycin,,national,India,annual,2021,914,697,76.3,,AMR_Annual_Report_2021.pdf,119,stratified by Year-.1; derived from ratio
+2021,Enterococcus faecium,Vancomycin,,national,India,annual,2021,1465,1139,77.7,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 1; derived from ratio
+2021,Enterococcus faecium,Vancomycin,,national,India,annual,2021,2683,2214,82.5,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 2; derived from ratio
+2021,Enterococcus faecium,Vancomycin,,national,India,annual,2021,1966,1546,78.6,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 3; derived from ratio
+2021,Enterococcus faecium,Vancomycin,,national,India,annual,2021,2372,1830,77.2,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 4; derived from ratio
+2021,Enterococcus faecium,Gentamicin,,national,India,annual,2021,102,27,26.5,,AMR_Annual_Report_2021.pdf,119,stratified by Year-; derived from ratio
+2021,Enterococcus faecium,Gentamicin,,national,India,annual,2021,812,208,25.6,,AMR_Annual_Report_2021.pdf,119,stratified by Year-.1; derived from ratio
+2021,Enterococcus faecium,Gentamicin,,national,India,annual,2021,1247,360,28.9,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 1; derived from ratio
+2021,Enterococcus faecium,Gentamicin,,national,India,annual,2021,2392,836,34.9,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 2; derived from ratio
+2021,Enterococcus faecium,Gentamicin,,national,India,annual,2021,1696,577,34,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 3; derived from ratio
+2021,Enterococcus faecium,Gentamicin,,national,India,annual,2021,1701,612,36,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 4; derived from ratio
+2021,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2021,34,2,5.9,,AMR_Annual_Report_2021.pdf,119,stratified by Year-; derived from ratio
+2021,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2021,230,10,4.3,,AMR_Annual_Report_2021.pdf,119,stratified by Year-.1; derived from ratio
+2021,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2021,446,26,5.8,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 1; derived from ratio
+2021,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2021,984,79,8,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 2; derived from ratio
+2021,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2021,544,38,7,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 3; derived from ratio
+2021,Enterococcus faecium,Ciprofloxacin,,national,India,annual,2021,640,47,7.3,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 4; derived from ratio
+2021,Enterococcus faecium,Linezolid,,national,India,annual,2021,179,170,95,,AMR_Annual_Report_2021.pdf,119,stratified by Year-; derived from ratio
+2021,Enterococcus faecium,Linezolid,,national,India,annual,2021,910,860,94.5,,AMR_Annual_Report_2021.pdf,119,stratified by Year-.1; derived from ratio
+2021,Enterococcus faecium,Linezolid,,national,India,annual,2021,1411,1352,95.8,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 1; derived from ratio
+2021,Enterococcus faecium,Linezolid,,national,India,annual,2021,2644,2562,96.9,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 2; derived from ratio
+2021,Enterococcus faecium,Linezolid,,national,India,annual,2021,1896,1813,95.6,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 3; derived from ratio
+2021,Enterococcus faecium,Linezolid,,national,India,annual,2021,2320,2216,95.5,,AMR_Annual_Report_2021.pdf,119,stratified by Unnamed: 4; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,123,82,66.67,,AMR_Annual_Report_2021.pdf,121,stratified by Year-; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,1813,1338,73.8,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,2467,1993,80.8,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,1942,1606,82.7,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ampicillin,,national,India,annual,2021,2127,1609,75.6,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,64.1,66.7,,,AMR_Annual_Report_2021.pdf,121,stratified by Year-; counts inferred
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,,,96.1,,AMR_Annual_Report_2021.pdf,121,stratified by Total
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,,,97.6,,AMR_Annual_Report_2021.pdf,121,stratified by Total
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,,,97.3,,AMR_Annual_Report_2021.pdf,121,stratified by Total
+2021,Enterococcus faecalis,Vancomycin,,national,India,annual,2021,,,96,,AMR_Annual_Report_2021.pdf,121,stratified by Total
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,119,73,61.34,,AMR_Annual_Report_2021.pdf,121,stratified by Year-; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,1890,982,52,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,2458,1411,57.4,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,1818,1059,58.3,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Gentamicin,,national,India,annual,2021,1825,1015,55.6,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,40,3,7.50,,AMR_Annual_Report_2021.pdf,121,stratified by Year-; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,641,87,13.6,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,982,162,16.5,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,586,127,21.7,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Ciprofloxacin,,national,India,annual,2021,646,126,19.5,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,126,123,97.62,,AMR_Annual_Report_2021.pdf,121,stratified by Year-; derived from ratio; counts inferred
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,1863,1832,98.3,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,2753,2727,99.1,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,1897,1874,98.8,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Enterococcus faecalis,Linezolid,,national,India,annual,2021,2222,2207,99.3,,AMR_Annual_Report_2021.pdf,121,stratified by Total; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,9,0,0.00,,AMR_Annual_Report_2021.pdf,125,stratified by Genes Nodal center; derived from ratio
+2021,Staphylococcus aureus,Linezolid,,national,India,annual,2021,7,0,0.00,,AMR_Annual_Report_2021.pdf,125,stratified by Regional centers; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,77,77,0.00,,AMR_Annual_Report_2021.pdf,125,stratified by Genes Nodal center; derived from ratio
+2021,Staphylococcus aureus,Vancomycin,,national,India,annual,2021,138,138,0.00,,AMR_Annual_Report_2021.pdf,125,stratified by Regional centers; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,30,2,6.67,,AMR_Annual_Report_2021.pdf,126,stratified by Genes Nodal center; derived from ratio
+2021,Cons,Vancomycin,,national,India,annual,2021,345,1,0.29,,AMR_Annual_Report_2021.pdf,126,stratified by Regional centers; derived from ratio
+2021,Salmonella spp.,Ampicillin,,national,India,annual,2021,,293,95.9,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi; count only
+2021,Salmonella spp.,Ampicillin,,national,India,annual,2021,,,96.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Azithromycin,,national,India,annual,2021,,,99.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi
+2021,Salmonella spp.,Azithromycin,,national,India,annual,2021,,,96.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,,99.6,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Chloramphenicol,,national,India,annual,2021,,,95.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi
+2021,Salmonella spp.,Chloramphenicol,,national,India,annual,2021,,,94.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Ciprofloxacin,,national,India,annual,2021,,,19.6,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi
+2021,Salmonella spp.,Ciprofloxacin,,national,India,annual,2021,,,8.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Levofloxacin,,national,India,annual,2021,,,30,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi
+2021,Salmonella spp.,Levofloxacin,,national,India,annual,2021,,,8.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,95.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by S. Typhi
+2021,Salmonella spp.,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,98.2,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Salmonella Paratyphi A
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,293,99.6,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National; count only
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,126,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North; count only
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,113,99.1,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South; count only
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by West
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,,12,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by Central
+2021,Salmonella spp.,Ceftriaxone,,national,India,annual,2021,,,1,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by East
+2021,Salmonella spp.,Azithromycin,,national,India,annual,2021,,,99.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National
+2021,Salmonella spp.,Azithromycin,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North
+2021,Salmonella spp.,Azithromycin,,national,India,annual,2021,,,98.8,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South
+2021,Salmonella spp.,Azithromycin,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by West
+2021,Salmonella spp.,Ampicillin,,national,India,annual,2021,,,95.9,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National
+2021,Salmonella spp.,Ampicillin,,national,India,annual,2021,,,96,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North
+2021,Salmonella spp.,Ampicillin,,national,India,annual,2021,,,95.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South
+2021,Salmonella spp.,Ampicillin,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by West
+2021,Salmonella spp.,Chloramphenicol,,national,India,annual,2021,,,95.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National
+2021,Salmonella spp.,Chloramphenicol,,national,India,annual,2021,,,94.1,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North
+2021,Salmonella spp.,Chloramphenicol,,national,India,annual,2021,,,97.9,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South
+2021,Salmonella spp.,Chloramphenicol,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by West
+2021,Salmonella spp.,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,95.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National
+2021,Salmonella spp.,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,93.3,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North
+2021,Salmonella spp.,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,96.3,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South
+2021,Salmonella spp.,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,100,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by West
+2021,Salmonella spp.,Levofloxacin,,national,India,annual,2021,,,30,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National
+2021,Salmonella spp.,Levofloxacin,,national,India,annual,2021,,,33.3,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North
+2021,Salmonella spp.,Levofloxacin,,national,India,annual,2021,,,40.4,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South
+2021,Salmonella spp.,Ciprofloxacin,,national,India,annual,2021,,,19.6,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by National
+2021,Salmonella spp.,Ciprofloxacin,,national,India,annual,2021,,,45.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by North
+2021,Salmonella spp.,Ciprofloxacin,,national,India,annual,2021,,,8.5,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by South
+2021,Salmonella spp.,Ciprofloxacin,,national,India,annual,2021,,,5.7,CLSI,AMR_Annual_Report_2021.pdf,144,stratified by West
+2021,,Ampicillin,,national,India,annual,2021,,,91.9,,AMR_Annual_Report_2021.pdf,145,stratified by Year-
+2021,,Ampicillin,,national,India,annual,2021,,,91.9,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.1
+2021,,Ampicillin,,national,India,annual,2021,,,95.7,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.2
+2021,,Ampicillin,,national,India,annual,2021,,,93.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.3
+2021,,Ampicillin,,national,India,annual,2021,,,97.5,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.4
+2021,,Ampicillin,,national,India,annual,2021,,,95.9,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.5
+2021,,Ceftriaxone,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,145,stratified by Year-
+2021,,Ceftriaxone,,national,India,annual,2021,,,98.5,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.1
+2021,,Ceftriaxone,,national,India,annual,2021,,,98.2,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.2
+2021,,Ceftriaxone,,national,India,annual,2021,,,98,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.3
+2021,,Ceftriaxone,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.4
+2021,,Ceftriaxone,,national,India,annual,2021,,,99.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.5
+2021,,Azithromycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,145,stratified by Year-
+2021,,Azithromycin,,national,India,annual,2021,,,95.7,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.1
+2021,,Azithromycin,,national,India,annual,2021,,,98.2,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.2
+2021,,Azithromycin,,national,India,annual,2021,,,96.3,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.3
+2021,,Azithromycin,,national,India,annual,2021,,,98.2,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.4
+2021,,Azithromycin,,national,India,annual,2021,,,99.5,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.5
+2021,,Ciprofloxacin,,national,India,annual,2021,,,18.2,,AMR_Annual_Report_2021.pdf,145,stratified by Year-
+2021,,Ciprofloxacin,,national,India,annual,2021,,,11.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.1
+2021,,Ciprofloxacin,,national,India,annual,2021,,,6.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.2
+2021,,Ciprofloxacin,,national,India,annual,2021,,,7,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.3
+2021,,Ciprofloxacin,,national,India,annual,2021,,,4.9,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.4
+2021,,Ciprofloxacin,,national,India,annual,2021,,,19.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.5
+2021,,Levofloxacin,,national,India,annual,2021,,,18.2,,AMR_Annual_Report_2021.pdf,145,stratified by Year-
+2021,,Levofloxacin,,national,India,annual,2021,,,11.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.1
+2021,,Levofloxacin,,national,India,annual,2021,,,6.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.2
+2021,,Levofloxacin,,national,India,annual,2021,,,8.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.3
+2021,,Levofloxacin,,national,India,annual,2021,,,4.9,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.4
+2021,,Levofloxacin,,national,India,annual,2021,,,30,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.5
+2021,,Chloramphenicol,,national,India,annual,2021,,,91.2,,AMR_Annual_Report_2021.pdf,145,stratified by Year-
+2021,,Chloramphenicol,,national,India,annual,2021,,,96,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.1
+2021,,Chloramphenicol,,national,India,annual,2021,,,96.6,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.2
+2021,,Chloramphenicol,,national,India,annual,2021,,,95.3,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.3
+2021,,Chloramphenicol,,national,India,annual,2021,,,97.3,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.4
+2021,,Chloramphenicol,,national,India,annual,2021,,,95.7,,AMR_Annual_Report_2021.pdf,145,stratified by Year-.5
+2021,,Ampicillin,,national,India,annual,2021,,,95,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2017
+2021,,Ampicillin,,national,India,annual,2021,,,97.6,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2018
+2021,,Ampicillin,,national,India,annual,2021,,,90.6,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2019
+2021,,Ampicillin,,national,India,annual,2021,,,91.3,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2020
+2021,,Ampicillin,,national,India,annual,2021,,,96.5,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2021
+2021,,Ceftriaxone,,national,India,annual,2021,,,95,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2017
+2021,,Ceftriaxone,,national,India,annual,2021,,,97.6,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2018
+2021,,Ceftriaxone,,national,India,annual,2021,,,97.9,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2019
+2021,,Ceftriaxone,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2020
+2021,,Ceftriaxone,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2021
+2021,,Ciprofloxacin,,national,India,annual,2021,,,10,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2017
+2021,,Ciprofloxacin,,national,India,annual,2021,,,0.9,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2018
+2021,,Ciprofloxacin,,national,India,annual,2021,,,1.2,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2019
+2021,,Ciprofloxacin,,national,India,annual,2021,,,3.2,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2020
+2021,,Ciprofloxacin,,national,India,annual,2021,,,8.7,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2021
+2021,,Levofloxacin,,national,India,annual,2021,,,10,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2017
+2021,,Levofloxacin,,national,India,annual,2021,,,0.9,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2018
+2021,,Levofloxacin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2019
+2021,,Levofloxacin,,national,India,annual,2021,,,3.2,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2020
+2021,,Levofloxacin,,national,India,annual,2021,,,8.7,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2021
+2021,,Chloramphenicol,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2017
+2021,,Chloramphenicol,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2018
+2021,,Chloramphenicol,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2019
+2021,,Chloramphenicol,,national,India,annual,2021,,,98,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2020
+2021,,Chloramphenicol,,national,India,annual,2021,,,94.7,,AMR_Annual_Report_2021.pdf,149,stratified by Year-2021
+2021,,Ciprofloxacin,,national,India,annual,2021,,,12.6,,AMR_Annual_Report_2021.pdf,172,stratified by All Specimens
+2021,,Ciprofloxacin,,national,India,annual,2021,,,12.4,,AMR_Annual_Report_2021.pdf,172,stratified by Faeces
+2021,,Imipenem,,national,India,annual,2021,,,49.8,,AMR_Annual_Report_2021.pdf,172,stratified by All Specimens
+2021,,Imipenem,,national,India,annual,2021,,,50,,AMR_Annual_Report_2021.pdf,172,stratified by Faeces
+2021,,Meropenem,,national,India,annual,2021,,,76.6,,AMR_Annual_Report_2021.pdf,172,stratified by All Specimens
+2021,,Meropenem,,national,India,annual,2021,,,77.1,,AMR_Annual_Report_2021.pdf,172,stratified by Faeces
+2021,,Imipenem,,national,India,annual,2021,,,43.5,,AMR_Annual_Report_2021.pdf,172,stratified by Year-2017
+2021,,Imipenem,,national,India,annual,2021,,,48.6,,AMR_Annual_Report_2021.pdf,172,stratified by Year-2018
+2021,,Imipenem,,national,India,annual,2021,,,50,,AMR_Annual_Report_2021.pdf,172,stratified by Year-2021
+2021,,Meropenem,,national,India,annual,2021,,,54.2,,AMR_Annual_Report_2021.pdf,172,stratified by Year-2017
+2021,,Meropenem,,national,India,annual,2021,,,65.1,,AMR_Annual_Report_2021.pdf,172,stratified by Year-2018
+2021,,Meropenem,,national,India,annual,2021,,,77.1,,AMR_Annual_Report_2021.pdf,172,stratified by Year-2021
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,55,,AMR_Annual_Report_2021.pdf,173,stratified by S. sonnei
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,18.9,,AMR_Annual_Report_2021.pdf,173,stratified by S. flexneri
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,4,,AMR_Annual_Report_2021.pdf,173,stratified by Shigella spp.
+2021,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,22,,AMR_Annual_Report_2021.pdf,173,stratified by S. sonnei
+2021,Shigella,Trimethoprim-sulfamethoxazole,,national,India,annual,2021,,,37.8,,AMR_Annual_Report_2021.pdf,173,stratified by S. flexneri
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,44.9,,AMR_Annual_Report_2021.pdf,173,stratified by Year-2017
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,25.5,,AMR_Annual_Report_2021.pdf,173,stratified by Year-2018
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,25.5,,AMR_Annual_Report_2021.pdf,173,stratified by Year-2019
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,16.7,,AMR_Annual_Report_2021.pdf,173,stratified by Year-2020
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,18.9,,AMR_Annual_Report_2021.pdf,173,stratified by Year-2021
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,67.3,,AMR_Annual_Report_2021.pdf,174,stratified by Year-2017
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,75,,AMR_Annual_Report_2021.pdf,174,stratified by Year-2018
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,73.7,,AMR_Annual_Report_2021.pdf,174,stratified by Year-2019
+2021,Shigella,Ampicillin,,national,India,annual,2021,,,55,,AMR_Annual_Report_2021.pdf,174,stratified by Year-2021
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,86.3,,AMR_Annual_Report_2021.pdf,175,stratified by Vibrio cholerae
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,16,,AMR_Annual_Report_2021.pdf,175,stratified by Vibrio spp.
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,70.8,,AMR_Annual_Report_2021.pdf,175,stratified by Year-2017
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,70.8,,AMR_Annual_Report_2021.pdf,175,stratified by Year-2018
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,56.4,,AMR_Annual_Report_2021.pdf,175,stratified by Year-2019
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,39.3,,AMR_Annual_Report_2021.pdf,175,stratified by Year-2020
+2021,Vibrio cholerae,Ampicillin,,national,India,annual,2021,,,86.3,,AMR_Annual_Report_2021.pdf,175,stratified by Year-2021
+2021,Vibrio,Ampicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,176,stratified by Faeces
+2021,Vibrio,Ampicillin,,national,India,annual,2021,,,4.5,,AMR_Annual_Report_2021.pdf,176,stratified by Year-2019
+2021,Vibrio,Ampicillin,,national,India,annual,2021,,,1,,AMR_Annual_Report_2021.pdf,176,stratified by Year-2020
+2021,Vibrio,Ampicillin,,national,India,annual,2021,,,0,,AMR_Annual_Report_2021.pdf,176,stratified by Year-2021
+2021,,Penicillin,,national,India,annual,2021,42,18,12,,AMR_Annual_Report_2021.pdf,181,stratified by No of susceptible; counts inferred
+2021,,Cefotaxime,,national,India,annual,2021,,23,4,,AMR_Annual_Report_2021.pdf,181,stratified by No of susceptible
+2021,,Levofloxacin,,national,India,annual,2021,,13,60,,AMR_Annual_Report_2021.pdf,182,"stratified by Number of isolates susceptible,"
+2021,,Linezolid,,national,India,annual,2021,,90,60,,AMR_Annual_Report_2021.pdf,182,"stratified by Number of isolates susceptible,"
+2021,,Vancomycin,,national,India,annual,2021,,100,55,,AMR_Annual_Report_2021.pdf,182,"stratified by Number of isolates susceptible,"
+2021,,Chloramphenicol,,national,India,annual,2021,,100,0,,AMR_Annual_Report_2021.pdf,182,"stratified by Number of isolates susceptible,"
+2021,,Co-trimoxazole,,national,India,annual,2021,,92,55,,AMR_Annual_Report_2021.pdf,182,"stratified by Number of isolates susceptible,"
+2021,,Penicillin,,national,India,annual,2021,,,39,,AMR_Annual_Report_2021.pdf,183,stratified by No of susceptible isolates (%)
+2021,,Levofloxacin,,national,India,annual,2021,,43,39,,AMR_Annual_Report_2021.pdf,183,stratified by No of susceptible isolates (%)
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,31.8,19.9,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Amikacin,,national,India,annual,2021,15,1,6.67,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter; derived from ratio
+2021,Escherichia coli,Ampicillin,,national,India,annual,2021,56.0,35.0,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Ampicillin,,national,India,annual,2021,,,22.3,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Ampicillin,,national,India,annual,2021,,,65.6,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Cefepime,,national,India,annual,2021,4.5,6.9,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Cefepime,,national,India,annual,2021,,,15.7,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Cefepime,,national,India,annual,2021,,,50.0,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,18.7,16.6,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,,,12.7,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Cefotaxime,,national,India,annual,2021,,,52.2,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,7.3,10.2,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,,,12.3,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Ceftazidime,,national,India,annual,2021,,,35.7,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Ceftriaxone,,national,India,annual,2021,3.0,8.7,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Ceftriaxone,,national,India,annual,2021,,,16.0,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Ceftriaxone,,national,India,annual,2021,,,61.4,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Ciprofloxacin,,national,India,annual,2021,8.6,10.5,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Ciprofloxacin,,national,India,annual,2021,,,36.9,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Ciprofloxacin,,national,India,annual,2021,,,41.9,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Colistin,,national,India,annual,2021,13.4,16.6,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Colistin,,national,India,annual,2021,,,12.5,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Colistin,,national,India,annual,2021,,,61.4,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,43.1,42.5,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,,,21.2,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Ertapenem,,national,India,annual,2021,,,64.9,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Gentamicin,,national,India,annual,2021,47.1,23.9,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Gentamicin,,national,India,annual,2021,,,13.2,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Gentamicin,,national,India,annual,2021,,,55.6,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,41.8,31.9,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,,,18.2,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Imipenem,,national,India,annual,2021,,,58.2,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Levofloxacin,,national,India,annual,2021,49.0,26.6,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Levofloxacin,,national,India,annual,2021,,,14.2,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Levofloxacin,,national,India,annual,2021,,,57.6,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,22.8,16.7,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,,,55.5,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Meropenem,,national,India,annual,2021,,,20.0,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Escherichia coli,Tigecycline,,national,India,annual,2021,36.7,58.5,,,AMR_Annual_Report_2021.pdf,196,stratified by Klebsiella; counts inferred
+2021,Escherichia coli,Tigecycline,,national,India,annual,2021,,,28.6,,AMR_Annual_Report_2021.pdf,196,stratified by Acinetobacter
+2021,Escherichia coli,Tigecycline,,national,India,annual,2021,,,58.9,,AMR_Annual_Report_2021.pdf,196,stratified by Pseudomonas
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,,,37.5,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,,190,7.1,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus.1; count only
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,,,23.2,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus spp.
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,,,49.1,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,,,18.5,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus.1
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,,,34.6,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus spp.
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,79.2,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus.1
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,96.4,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus spp.
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,52.9,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus.1
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,81.6,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus spp.
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,80,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,6.1,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus.1
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,60.00,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus spp.; derived from ratio
+2021,Enterococcus,Amikacin,,national,India,annual,2021,,,36.0,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus
+2021,Enterococcus,Amikacin,,national,India,annual,2021,,,24.1,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus.1
+2021,Enterococcus,Amikacin,,national,India,annual,2021,20,2,10.00,,AMR_Annual_Report_2021.pdf,197,stratified by Enterococcus spp.; derived from ratio
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,,219,22.6,,AMR_Annual_Report_2021.pdf,197,stratified by Staphylococcus aureus; count only
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,,,41.5,,AMR_Annual_Report_2021.pdf,197,stratified by Staphylococcus aureus
+2021,Enterococcus,Oxacillin,,national,India,annual,2021,,,49.3,,AMR_Annual_Report_2021.pdf,197,stratified by Staphylococcus aureus
+2021,Enterococcus,Clindamycin,,national,India,annual,2021,,,41.5,,AMR_Annual_Report_2021.pdf,197,stratified by Staphylococcus aureus
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,197,stratified by Staphylococcus aureus
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,100,,AMR_Annual_Report_2021.pdf,197,stratified by Staphylococcus aureus
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,,,2.38,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella; derived from ratio
+2021,Klebsiella pneumoniae,Amikacin,,national,India,annual,2021,,,5.00,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Ampicillin,,national,India,annual,2021,,,9.80,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Ampicillin,,national,India,annual,2021,,,4.92,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Ampicillin,,national,India,annual,2021,,,20.00,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Ampicillin,,national,India,annual,2021,,,39.53,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Cefepime,,national,India,annual,2021,,,11.11,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Cefepime,,national,India,annual,2021,,,9.17,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Cefepime,,national,India,annual,2021,,,15.00,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Cefepime,,national,India,annual,2021,,,40.00,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Cefotaxime,,national,India,annual,2021,,,11.11,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Cefotaxime,,national,India,annual,2021,,,6.38,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Cefotaxime,,national,India,annual,2021,,,17.65,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Cefotaxime,,national,India,annual,2021,,,19.74,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,14.29,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,18.97,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,15.00,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Ceftazidime,,national,India,annual,2021,,,40.00,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Ceftriaxone,,national,India,annual,2021,,,15.97,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Ceftriaxone,,national,India,annual,2021,,,17.56,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Ceftriaxone,,national,India,annual,2021,,,13.33,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Ceftriaxone,,national,India,annual,2021,,,25.00,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Ciprofloxacin,,national,India,annual,2021,,,64.71,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Ciprofloxacin,,national,India,annual,2021,,,79.37,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Ciprofloxacin,,national,India,annual,2021,,,84.62,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Ciprofloxacin,,national,India,annual,2021,,,80.85,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Colistin,,national,India,annual,2021,,,29.03,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Colistin,,national,India,annual,2021,,,43.14,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Colistin,,national,India,annual,2021,,,13.33,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Colistin,,national,India,annual,2021,,,25.00,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,29.06,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,54.20,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,6.90,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Ertapenem,,national,India,annual,2021,,,30.43,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Gentamicin,,national,India,annual,2021,,,36.80,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Gentamicin,,national,India,annual,2021,,,51.80,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Gentamicin,,national,India,annual,2021,,,14.29,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Gentamicin,,national,India,annual,2021,,,30.12,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,14.29,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,17.65,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,12.50,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Imipenem,,national,India,annual,2021,,,9.52,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,33.05,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,55.74,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,21.43,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Levofloxacin,,national,India,annual,2021,,,33.33,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,27.27,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,27.78,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,46.15,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Meropenem,,national,India,annual,2021,,,100.00,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Klebsiella pneumoniae,Tigecycline,,national,India,annual,2021,,,33.33,,AMR_Annual_Report_2021.pdf,201,stratified by Klebsiella
+2021,Klebsiella pneumoniae,Tigecycline,,national,India,annual,2021,,,33.33,,AMR_Annual_Report_2021.pdf,201,stratified by Escherichi
+2021,Klebsiella pneumoniae,Tigecycline,,national,India,annual,2021,,,28.57,,AMR_Annual_Report_2021.pdf,201,stratified by Organisms
+2021,Klebsiella pneumoniae,Tigecycline,,national,India,annual,2021,,,23.53,,AMR_Annual_Report_2021.pdf,201,stratified by Pseudomonas
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,,,21.74,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus faecalis
+2021,Enterococcus,Ampicillin,,national,India,annual,2021,,,7.69,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus spp.
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,,,19.23,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus faecalis
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,42,1,2.38,,AMR_Annual_Report_2021.pdf,202,stratified by Organisms; derived from ratio
+2021,Enterococcus,Ciprofloxacin,,national,India,annual,2021,,,13.51,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus spp.
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,23.81,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus faecalis
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,19.51,,AMR_Annual_Report_2021.pdf,202,stratified by Organisms
+2021,Enterococcus,Gentamicin,,national,India,annual,2021,,,15.28,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus spp.
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,62.50,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus faecalis
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,16.13,,AMR_Annual_Report_2021.pdf,202,stratified by Organisms
+2021,Enterococcus,Linezolid,,national,India,annual,2021,,,61.64,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus spp.
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,82.35,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus faecalis
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,87.50,,AMR_Annual_Report_2021.pdf,202,stratified by Organisms
+2021,Enterococcus,Vancomycin,,national,India,annual,2021,,,100.00,,AMR_Annual_Report_2021.pdf,202,stratified by Enterococcus spp.

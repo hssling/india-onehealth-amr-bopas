@@ -1,0 +1,38 @@
+rows 3985: {'verified': 2438, 'unverified': 1230, 'realigned': 301, 'dropped_no_data': 16}
+  A. baumannii   3GC/4GC cephalosporins     {'verified': 166, 'realigned': 6, 'unverified': 24, 'dropped_no_data': 0}
+  A. baumannii   Aminoglycosides            {'verified': 84, 'realigned': 0, 'unverified': 12, 'dropped_no_data': 0}
+  A. baumannii   Carbapenems                {'verified': 166, 'realigned': 5, 'unverified': 25, 'dropped_no_data': 0}
+  A. baumannii   Fluoroquinolones           {'verified': 89, 'realigned': 0, 'unverified': 12, 'dropped_no_data': 0}
+  A. baumannii   Pip-tazo                   {'verified': 33, 'realigned': 0, 'unverified': 0, 'dropped_no_data': 0}
+  A. baumannii   Polymyxins                 {'verified': 57, 'realigned': 3, 'unverified': 13, 'dropped_no_data': 13}
+  E. coli        3GC/4GC cephalosporins     {'verified': 115, 'realigned': 9, 'unverified': 148, 'dropped_no_data': 0}
+  E. coli        Aminoglycosides            {'verified': 53, 'realigned': 1, 'unverified': 84, 'dropped_no_data': 0}
+  E. coli        Carbapenems                {'verified': 174, 'realigned': 15, 'unverified': 154, 'dropped_no_data': 0}
+  E. coli        Fluoroquinolones           {'verified': 113, 'realigned': 8, 'unverified': 109, 'dropped_no_data': 0}
+  E. coli        Glycopeptides              {'verified': 0, 'realigned': 0, 'unverified': 3, 'dropped_no_data': 0}
+  E. coli        Linezolid                  {'verified': 0, 'realigned': 0, 'unverified': 3, 'dropped_no_data': 0}
+  E. coli        Pip-tazo                   {'verified': 6, 'realigned': 4, 'unverified': 15, 'dropped_no_data': 0}
+  E. coli        Polymyxins                 {'verified': 10, 'realigned': 7, 'unverified': 41, 'dropped_no_data': 3}
+  E. coli        Tigecycline                {'verified': 0, 'realigned': 0, 'unverified': 24, 'dropped_no_data': 0}
+  E. faecium     Aminoglycosides            {'verified': 35, 'realigned': 3, 'unverified': 6, 'dropped_no_data': 0}
+  E. faecium     Fluoroquinolones           {'verified': 41, 'realigned': 3, 'unverified': 3, 'dropped_no_data': 0}
+  E. faecium     Glycopeptides              {'verified': 41, 'realigned': 3, 'unverified': 3, 'dropped_no_data': 0}
+  E. faecium     Linezolid                  {'verified': 41, 'realigned': 3, 'unverified': 3, 'dropped_no_data': 0}
+  E. faecium     Tigecycline                {'verified': 3, 'realigned': 0, 'unverified': 0, 'dropped_no_data': 0}
+  K. pneumoniae  3GC/4GC cephalosporins     {'verified': 76, 'realigned': 9, 'unverified': 46, 'dropped_no_data': 0}
+  K. pneumoniae  Aminoglycosides            {'verified': 36, 'realigned': 7, 'unverified': 30, 'dropped_no_data': 0}
+  K. pneumoniae  Carbapenems                {'verified': 120, 'realigned': 21, 'unverified': 72, 'dropped_no_data': 0}
+  K. pneumoniae  Fluoroquinolones           {'verified': 59, 'realigned': 15, 'unverified': 60, 'dropped_no_data': 0}
+  K. pneumoniae  Pip-tazo                   {'verified': 0, 'realigned': 0, 'unverified': 9, 'dropped_no_data': 0}
+  K. pneumoniae  Polymyxins                 {'verified': 11, 'realigned': 0, 'unverified': 22, 'dropped_no_data': 0}
+  K. pneumoniae  Tigecycline                {'verified': 0, 'realigned': 0, 'unverified': 4, 'dropped_no_data': 0}
+  P. aeruginosa  3GC/4GC cephalosporins     {'verified': 149, 'realigned': 17, 'unverified': 34, 'dropped_no_data': 0}
+  P. aeruginosa  Aminoglycosides            {'verified': 138, 'realigned': 18, 'unverified': 37, 'dropped_no_data': 0}
+  P. aeruginosa  Carbapenems                {'verified': 148, 'realigned': 20, 'unverified': 37, 'dropped_no_data': 0}
+  P. aeruginosa  Fluoroquinolones           {'verified': 135, 'realigned': 20, 'unverified': 40, 'dropped_no_data': 0}
+  P. aeruginosa  Pip-tazo                   {'verified': 18, 'realigned': 10, 'unverified': 8, 'dropped_no_data': 0}
+  P. aeruginosa  Polymyxins                 {'verified': 68, 'realigned': 10, 'unverified': 22, 'dropped_no_data': 0}
+  S. aureus      Fluoroquinolones           {'verified': 55, 'realigned': 23, 'unverified': 36, 'dropped_no_data': 0}
+  S. aureus      Glycopeptides              {'verified': 73, 'realigned': 20, 'unverified': 34, 'dropped_no_data': 0}
+  S. aureus      Linezolid                  {'verified': 68, 'realigned': 17, 'unverified': 20, 'dropped_no_data': 0}
+  S. aureus      Tigecycline                {'verified': 57, 'realigned': 24, 'unverified': 37, 'dropped_no_data': 0}

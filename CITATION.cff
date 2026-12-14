@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Code and data: a Bayesian One Health Priority-Action Score (BOPAS) linking open-access intervention evidence with ICMR-AMRSN surveillance trajectories, India, 2017-2024"
+type: dataset
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+  - family-names: "D"
+    given-names: "Chandrakala"
+    affiliation: "Department of Anesthesia, Koratagere Taluka Hospital, Department of Health and Family Welfare, Tumkur, Karnataka, India"
+license: CC-BY-4.0
+doi: "DOI_PLACEHOLDER"
+version: "1.0.0"
+date-released: "2026-12-14"

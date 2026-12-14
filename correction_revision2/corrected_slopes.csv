@@ -1,0 +1,33 @@
+pathogen,drug_class,submitted_slope,submitted_ci_lo,submitted_ci_hi,submitted_label,corrected_n_years,corrected_slope,corrected_ci_lo,corrected_ci_hi,corrected_label,verified_only_slope,verified_only_label,label_changes
+A. baumannii,3GC/4GC cephalosporins,-7.93,-15.4,0.4,flat/uncertain,7,0.56459,-0.40775,1.185,flat/uncertain,0.58,flat/uncertain,False
+A. baumannii,Aminoglycosides,-6.75,-11.78,-0.9,declining,7,1.112254,0.260855,3.558936,rising,1.15,rising,True
+A. baumannii,Carbapenems,-7.24,-11.31,-1.89,declining,7,2.251557,1.40175,3.937195,rising,2.33,rising,True
+A. baumannii,Fluoroquinolones,-4.88,-8.4,0.25,flat/uncertain,7,2.67291,-0.251974,4.443333,flat/uncertain,2.53,flat/uncertain,False
+A. baumannii,Pip-tazo,-7.03,-13.7,-0.22,declining,7,1.16582,0.221017,1.956988,rising,1.17,rising,True
+A. baumannii,Polymyxins,-6.33,-9.78,-2.91,declining,5,-2.892,-7.500625,0.569375,flat/uncertain,-2.86,flat/uncertain,True
+E. coli,3GC/4GC cephalosporins,-1.19,-5.58,1.85,flat/uncertain,6,-3.830286,-11.242,2.863962,flat/uncertain,-0.31,flat/uncertain,False
+E. coli,Aminoglycosides,4.14,-9.49,11.26,flat/uncertain,6,-7.782,-12.925,7.021364,flat/uncertain,1.37,flat/uncertain,False
+E. coli,Carbapenems,-0.25,-3.28,2.77,flat/uncertain,6,2.049143,-1.316957,7.222069,flat/uncertain,1.66,flat/uncertain,False
+E. coli,Fluoroquinolones,-7.19,-17.1,0.6,flat/uncertain,6,0.076,-5.06,10.996818,flat/uncertain,-0.64,flat/uncertain,False
+E. coli,Pip-tazo,-5.3,-10.25,1.05,flat/uncertain,5,-2.301628,-25.629375,10.60125,flat/uncertain,,n/a,False
+E. coli,Polymyxins,2.53,-6.72,8.28,flat/uncertain,6,6.839714,-7.605625,17.455,flat/uncertain,-0.53,flat/uncertain,False
+E. coli,Tigecycline,-4.79,-22.34,2.84,flat/uncertain,4,-10.504,-54.52,34.84,flat/uncertain,,n/a,False
+E. faecium,Aminoglycosides,3.06,0.37,8.3,rising,6,-1.713143,-3.896364,-0.292,declining,-1.31,declining,True
+E. faecium,Fluoroquinolones,-0.0,-0.89,1.37,flat/uncertain,6,-0.232,-1.366226,0.480909,flat/uncertain,-0.16,flat/uncertain,False
+E. faecium,Glycopeptides,1.41,0.95,2.51,rising,6,1.419714,0.947692,2.53,rising,1.4,rising,False
+E. faecium,Linezolid,1.85,0.11,6.22,rising,6,0.446857,0.06,1.001875,rising,0.4,rising,False
+K. pneumoniae,3GC/4GC cephalosporins,0.55,-2.76,4.97,flat/uncertain,5,4.195,-6.30875,21.873125,flat/uncertain,0.13,flat/uncertain,False
+K. pneumoniae,Aminoglycosides,1.53,-3.52,6.66,flat/uncertain,5,1.182,-3.03,9.18,flat/uncertain,-1.24,flat/uncertain,False
+K. pneumoniae,Carbapenems,0.52,-4.81,6.19,flat/uncertain,5,1.376,-3.337143,5.51,flat/uncertain,-0.55,flat/uncertain,False
+K. pneumoniae,Fluoroquinolones,-4.14,-12.83,5.15,flat/uncertain,5,3.324,-5.02,9.41,flat/uncertain,,n/a,False
+K. pneumoniae,Polymyxins,-20.64,-69.01,0.47,flat/uncertain,4,-20.638,-69.01,0.47,flat/uncertain,,n/a,False
+P. aeruginosa,3GC/4GC cephalosporins,1.83,-1.94,3.86,flat/uncertain,7,-0.16541,-0.715887,1.062182,flat/uncertain,-0.21,flat/uncertain,False
+P. aeruginosa,Aminoglycosides,2.65,0.37,4.26,rising,7,-1.383934,-1.774958,-0.402895,declining,-1.41,declining,True
+P. aeruginosa,Carbapenems,2.63,-1.27,6.19,flat/uncertain,7,0.795738,0.625417,0.973415,rising,0.89,rising,True
+P. aeruginosa,Fluoroquinolones,-1.37,-7.07,0.8,flat/uncertain,7,0.724795,-0.718793,4.565,flat/uncertain,0.4,flat/uncertain,False
+P. aeruginosa,Pip-tazo,6.38,-1.33,14.99,flat/uncertain,5,1.035,-1.37125,4.384375,flat/uncertain,,n/a,False
+P. aeruginosa,Polymyxins,-11.94,-21.88,0.45,flat/uncertain,7,-1.818443,-3.857561,0.502444,flat/uncertain,-2.02,declining,False
+S. aureus,Fluoroquinolones,-4.67,-10.55,6.09,flat/uncertain,6,0.695143,-5.635846,5.692468,flat/uncertain,0.04,flat/uncertain,False
+S. aureus,Glycopeptides,-9.88,-19.02,3.31,flat/uncertain,7,-8.514549,-18.594444,5.120244,flat/uncertain,-11.04,flat/uncertain,False
+S. aureus,Linezolid,-1.04,-5.37,4.47,flat/uncertain,6,0.458,-5.311176,4.58,flat/uncertain,0.04,flat/uncertain,False
+S. aureus,Tigecycline,-9.0,-21.36,6.55,flat/uncertain,7,-8.593443,-21.340732,4.775625,flat/uncertain,-11.57,flat/uncertain,False
